@@ -1,0 +1,2429 @@
+"date","home","away","home_score","away_score"
+2015-03-05,"Brisbane","South Sydney",6,36
+2015-03-06,"Parramatta","Manly",42,12
+2015-03-07,"Newcastle","Warriors",24,14
+2015-03-07,"Gold Coast","Wests Tigers",18,19
+2015-03-07,"North Qld","Sydney",4,28
+2015-03-08,"Penrith","Canterbury",24,18
+2015-03-08,"Cronulla","Canberra",20,24
+2015-03-09,"St Geo Illa","Melbourne",4,12
+2015-03-13,"Canterbury","Parramatta",32,12
+2015-03-13,"Cronulla","Brisbane",2,10
+2015-03-14,"Penrith","Gold Coast",40,0
+2015-03-14,"Manly","Melbourne",24,22
+2015-03-14,"North Qld","Newcastle",14,16
+2015-03-15,"South Sydney","Sydney",34,26
+2015-03-15,"Canberra","Warriors",6,18
+2015-03-16,"Wests Tigers","St Geo Illa",22,4
+2015-03-20,"Manly","Canterbury",12,16
+2015-03-20,"Brisbane","North Qld",44,22
+2015-03-21,"Warriors","Parramatta",29,16
+2015-03-21,"Canberra","St Geo Illa",20,22
+2015-03-21,"Melbourne","Cronulla",36,18
+2015-03-22,"South Sydney","Wests Tigers",20,6
+2015-03-22,"Gold Coast","Newcastle",18,20
+2015-03-23,"Sydney","Penrith",20,12
+2015-03-27,"Parramatta","South Sydney",29,16
+2015-03-27,"Wests Tigers","Canterbury",24,25
+2015-03-28,"Newcastle","Penrith",26,14
+2015-03-28,"Cronulla","Gold Coast",22,24
+2015-03-28,"St Geo Illa","Manly",12,4
+2015-03-29,"Warriors","Brisbane",16,24
+2015-03-29,"Sydney","Canberra",34,6
+2015-03-30,"North Qld","Melbourne",18,17
+2015-04-03,"Canterbury","South Sydney",17,18
+2015-04-03,"Gold Coast","Brisbane",16,26
+2015-04-04,"Manly","Canberra",16,29
+2015-04-04,"Newcastle","St Geo Illa",0,13
+2015-04-05,"Sydney","Cronulla",12,20
+2015-04-06,"Parramatta","Wests Tigers",6,22
+2015-04-06,"Melbourne","Warriors",30,14
+2015-04-06,"Penrith","North Qld",10,30
+2015-04-10,"Brisbane","Sydney",22,18
+2015-04-10,"Cronulla","Newcastle",22,6
+2015-04-11,"Parramatta","Gold Coast",16,38
+2015-04-11,"Warriors","Wests Tigers",32,22
+2015-04-11,"Penrith","Manly",22,12
+2015-04-12,"Canberra","Melbourne",10,14
+2015-04-12,"St Geo Illa","Canterbury",31,6
+2015-04-13,"South Sydney","North Qld",12,30
+2015-04-17,"Canterbury","Manly",28,16
+2015-04-17,"St Geo Illa","Brisbane",12,10
+2015-04-18,"Gold Coast","Penrith",32,6
+2015-04-18,"North Qld","Warriors",28,24
+2015-04-18,"Melbourne","Sydney",17,16
+2015-04-19,"Wests Tigers","Canberra",22,30
+2015-04-19,"Newcastle","Parramatta",22,28
+2015-04-20,"Cronulla","South Sydney",18,10
+2015-04-24,"Canterbury","Wests Tigers",14,38
+2015-04-25,"Warriors","Gold Coast",28,32
+2015-04-25,"Newcastle","North Qld",24,26
+2015-04-25,"Sydney","St Geo Illa",12,14
+2015-04-25,"Melbourne","Manly",10,12
+2015-04-25,"Brisbane","Parramatta",28,16
+2015-04-26,"Penrith","Cronulla",26,18
+2015-04-26,"South Sydney","Canberra",22,30
+2015-05-08,"Brisbane","Penrith",8,5
+2015-05-08,"Sydney","Wests Tigers",36,4
+2015-05-09,"Canberra","Gold Coast",56,16
+2015-05-09,"Cronulla","Warriors",16,20
+2015-05-09,"North Qld","Canterbury",23,16
+2015-05-10,"Manly","Newcastle",30,10
+2015-05-10,"Parramatta","Melbourne",10,28
+2015-05-11,"South Sydney","St Geo Illa",16,10
+2015-05-15,"Canterbury","Sydney",10,24
+2015-05-15,"North Qld","Brisbane",31,20
+2015-05-16,"Parramatta","Warriors",13,17
+2015-05-16,"Gold Coast","Cronulla",22,23
+2015-05-16,"Melbourne","South Sydney",16,12
+2015-05-17,"St Geo Illa","Canberra",32,18
+2015-05-17,"Newcastle","Wests Tigers",22,12
+2015-05-18,"Manly","Penrith",10,11
+2015-05-22,"South Sydney","Parramatta",14,12
+2015-05-23,"Wests Tigers","North Qld",0,8
+2015-05-24,"Canberra","Canterbury",34,41
+2015-05-25,"Newcastle","Brisbane",18,31
+2015-05-29,"Penrith","Parramatta",20,26
+2015-05-30,"Gold Coast","South Sydney",16,22
+2015-05-30,"Canberra","Brisbane",12,24
+2015-05-30,"North Qld","Manly",18,14
+2015-05-31,"Warriors","Newcastle",24,20
+2015-05-31,"St Geo Illa","Cronulla",42,6
+2015-06-01,"Sydney","Melbourne",24,2
+2015-06-05,"Brisbane","Manly",44,10
+2015-06-05,"Wests Tigers","Gold Coast",20,27
+2015-06-06,"Newcastle","Canberra",22,44
+2015-06-06,"South Sydney","Warriors",36,4
+2015-06-06,"Penrith","Melbourne",0,20
+2015-06-07,"Cronulla","Sydney",10,4
+2015-06-08,"Canterbury","St Geo Illa",29,16
+2015-06-08,"Parramatta","North Qld",30,36
+2015-06-12,"Wests Tigers","South Sydney",34,6
+2015-06-13,"Warriors","Sydney",21,25
+2015-06-14,"Gold Coast","Canterbury",28,14
+2015-06-15,"Melbourne","Parramatta",22,26
+2015-06-19,"Manly","Wests Tigers",30,20
+2015-06-20,"Canberra","North Qld",20,21
+2015-06-20,"Gold Coast","Warriors",14,36
+2015-06-20,"Canterbury","Penrith",24,12
+2015-06-21,"Newcastle","Cronulla",28,30
+2015-06-21,"Melbourne","Brisbane",12,14
+2015-06-22,"St Geo Illa","Sydney",14,19
+2015-06-26,"Brisbane","Newcastle",44,22
+2015-06-26,"South Sydney","Manly",20,8
+2015-06-27,"Warriors","Canberra",30,8
+2015-06-27,"North Qld","Cronulla",18,24
+2015-06-27,"Parramatta","St Geo Illa",16,12
+2015-06-28,"Sydney","Gold Coast",20,10
+2015-06-28,"Wests Tigers","Penrith",12,35
+2015-06-29,"Canterbury","Melbourne",20,4
+2015-07-03,"Penrith","South Sydney",20,6
+2015-07-04,"St Geo Illa","North Qld",12,18
+2015-07-05,"Manly","Cronulla",28,16
+2015-07-06,"Wests Tigers","Parramatta",16,28
+2015-07-10,"Canberra","Newcastle",36,22
+2015-07-11,"Penrith","Sydney",4,24
+2015-07-11,"Canterbury","Brisbane",8,16
+2015-07-12,"Warriors","Melbourne",28,14
+2015-07-12,"Cronulla","St Geo Illa",28,8
+2015-07-13,"Gold Coast","Manly",6,38
+2015-07-17,"Melbourne","Penrith",52,10
+2015-07-17,"Parramatta","Canterbury",4,28
+2015-07-18,"Canberra","Cronulla",20,21
+2015-07-18,"Newcastle","Gold Coast",30,2
+2015-07-18,"St Geo Illa","South Sydney",8,24
+2015-07-19,"Sydney","Warriors",24,0
+2015-07-19,"Brisbane","Wests Tigers",42,16
+2015-07-20,"Manly","North Qld",12,30
+2015-07-24,"Brisbane","Gold Coast",34,0
+2015-07-24,"Wests Tigers","Sydney",8,33
+2015-07-25,"Warriors","Manly",12,32
+2015-07-25,"Melbourne","St Geo Illa",22,4
+2015-07-25,"South Sydney","Newcastle",52,6
+2015-07-26,"Penrith","Canberra",24,34
+2015-07-26,"Canterbury","Cronulla",16,18
+2015-07-27,"North Qld","Parramatta",46,4
+2015-07-31,"Sydney","Canterbury",38,28
+2015-07-31,"Wests Tigers","Melbourne",34,16
+2015-08-01,"Warriors","Cronulla",14,18
+2015-08-01,"North Qld","Canberra",32,24
+2015-08-01,"Manly","Brisbane",44,14
+2015-08-02,"St Geo Illa","Newcastle",46,24
+2015-08-02,"South Sydney","Penrith",20,16
+2015-08-03,"Gold Coast","Parramatta",24,14
+2015-08-07,"Brisbane","Canterbury",16,18
+2015-08-07,"Manly","South Sydney",28,8
+2015-08-08,"Warriors","St Geo Illa",0,36
+2015-08-08,"Cronulla","North Qld",30,18
+2015-08-08,"Parramatta","Penrith",10,4
+2015-08-09,"Melbourne","Gold Coast",36,14
+2015-08-09,"Newcastle","Sydney",22,38
+2015-08-10,"Canberra","Wests Tigers",18,20
+2015-08-13,"North Qld","South Sydney",18,31
+2015-08-14,"Brisbane","St Geo Illa",32,6
+2015-08-15,"Wests Tigers","Newcastle",18,24
+2015-08-15,"Penrith","Warriors",24,10
+2015-08-15,"Sydney","Parramatta",28,18
+2015-08-16,"Canberra","Manly",24,26
+2015-08-16,"Canterbury","Gold Coast",36,14
+2015-08-17,"Cronulla","Melbourne",2,30
+2015-08-20,"St Geo Illa","Penrith",19,12
+2015-08-21,"South Sydney","Canterbury",18,32
+2015-08-22,"Cronulla","Wests Tigers",40,18
+2015-08-22,"Warriors","North Qld",16,50
+2015-08-22,"Sydney","Brisbane",12,10
+2015-08-23,"Gold Coast","Canberra",28,12
+2015-08-23,"Manly","Parramatta",16,20
+2015-08-24,"Melbourne","Newcastle",6,20
+2015-08-27,"South Sydney","Brisbane",12,47
+2015-08-28,"Manly","Sydney",10,46
+2015-08-29,"Parramatta","Cronulla",28,35
+2015-08-29,"Newcastle","Canterbury",18,20
+2015-08-29,"Melbourne","North Qld",14,6
+2015-08-30,"Wests Tigers","Warriors",50,16
+2015-08-30,"Gold Coast","St Geo Illa",28,26
+2015-08-31,"Canberra","Penrith",34,18
+2015-09-03,"Brisbane","Melbourne",8,15
+2015-09-04,"Sydney","South Sydney",30,0
+2015-09-05,"Penrith","Newcastle",30,12
+2015-09-05,"St Geo Illa","Wests Tigers",32,30
+2015-09-05,"North Qld","Gold Coast",42,12
+2015-09-06,"Parramatta","Canberra",24,28
+2015-09-06,"Cronulla","Manly",12,14
+2015-09-06,"Canterbury","Warriors",26,22
+2015-09-11,"Sydney","Melbourne",18,20
+2015-09-12,"Canterbury","St Geo Illa",11,10
+2015-09-12,"Brisbane","North Qld",16,12
+2015-09-13,"Cronulla","South Sydney",28,12
+2015-09-18,"Sydney","Canterbury",38,12
+2015-09-19,"North Qld","Cronulla",39,0
+2015-09-25,"Brisbane","Sydney",31,12
+2015-09-26,"Melbourne","North Qld",12,32
+2015-10-04,"Brisbane","North Qld",16,17
+2016-03-03,"Parramatta","Brisbane",4,17
+2016-03-04,"Manly","Canterbury",6,28
+2016-03-05,"Canberra","Penrith",30,22
+2016-03-05,"Wests Tigers","Warriors",34,26
+2016-03-05,"North Qld","Cronulla",20,14
+2016-03-06,"Sydney","South Sydney",10,42
+2016-03-06,"Gold Coast","Newcastle",30,12
+2016-03-07,"Melbourne","St Geo Illa",18,16
+2016-03-10,"Penrith","Canterbury",16,18
+2016-03-11,"Brisbane","Warriors",25,10
+2016-03-12,"Canberra","Sydney",21,20
+2016-03-12,"South Sydney","Newcastle",48,6
+2016-03-12,"Parramatta","North Qld",20,16
+2016-03-13,"Cronulla","St Geo Illa",30,2
+2016-03-13,"Melbourne","Gold Coast",34,16
+2016-03-14,"Wests Tigers","Manly",36,22
+2016-03-17,"North Qld","Sydney",40,0
+2016-03-18,"Canterbury","Parramatta",6,20
+2016-03-19,"Newcastle","Canberra",24,24
+2016-03-19,"Penrith","Brisbane",23,22
+2016-03-19,"Gold Coast","Wests Tigers",30,18
+2016-03-20,"Warriors","Melbourne",14,21
+2016-03-20,"St Geo Illa","South Sydney",8,6
+2016-03-21,"Manly","Cronulla",22,12
+2016-03-25,"South Sydney","Canterbury",12,42
+2016-03-25,"Brisbane","North Qld",21,20
+2016-03-26,"Canberra","Gold Coast",20,24
+2016-03-26,"Sydney","Manly",20,22
+2016-03-27,"St Geo Illa","Penrith",14,12
+2016-03-28,"Warriors","Newcastle",40,18
+2016-03-28,"Wests Tigers","Parramatta",0,8
+2016-03-28,"Cronulla","Melbourne",14,6
+2016-03-31,"Manly","South Sydney",12,16
+2016-04-01,"Gold Coast","Brisbane",16,24
+2016-04-02,"Melbourne","Newcastle",18,14
+2016-04-02,"Wests Tigers","Cronulla",26,34
+2016-04-02,"North Qld","St Geo Illa",36,0
+2016-04-03,"Sydney","Warriors",28,32
+2016-04-03,"Parramatta","Penrith",18,20
+2016-04-03,"Canterbury","Canberra",8,22
+2016-04-07,"Brisbane","St Geo Illa",26,0
+2016-04-08,"South Sydney","Sydney",10,17
+2016-04-09,"Parramatta","Canberra",36,6
+2016-04-09,"Warriors","Manly",18,34
+2016-04-09,"Penrith","North Qld",18,23
+2016-04-10,"Cronulla","Gold Coast",25,20
+2016-04-10,"Newcastle","Wests Tigers",18,16
+2016-04-11,"Melbourne","Canterbury",12,18
+2016-04-14,"Manly","Parramatta",10,22
+2016-04-15,"North Qld","South Sydney",44,18
+2016-04-16,"Gold Coast","St Geo Illa",14,19
+2016-04-16,"Canterbury","Warriors",20,24
+2016-04-16,"Brisbane","Newcastle",53,0
+2016-04-17,"Canberra","Cronulla",16,40
+2016-04-17,"Wests Tigers","Melbourne",18,19
+2016-04-18,"Sydney","Penrith",16,20
+2016-04-22,"Brisbane","South Sydney",30,8
+2016-04-23,"Canterbury","Gold Coast",21,20
+2016-04-23,"Canberra","Wests Tigers",60,6
+2016-04-23,"North Qld","Parramatta",32,16
+2016-04-24,"Cronulla","Penrith",20,18
+2016-04-25,"Newcastle","Manly",10,26
+2016-04-25,"St Geo Illa","Sydney",20,18
+2016-04-25,"Melbourne","Warriors",42,0
+2016-04-28,"South Sydney","Wests Tigers",22,30
+2016-04-29,"Parramatta","Canterbury",20,12
+2016-04-30,"Penrith","Canberra",19,18
+2016-04-30,"Sydney","Newcastle",38,0
+2016-04-30,"Manly","North Qld",18,34
+2016-05-01,"Warriors","St Geo Illa",26,10
+2016-05-01,"Gold Coast","Melbourne",0,38
+2016-05-01,"Cronulla","Brisbane",30,28
+2016-05-12,"St Geo Illa","Canberra",16,12
+2016-05-13,"Parramatta","South Sydney",20,22
+2016-05-14,"Penrith","Warriors",30,18
+2016-05-14,"Melbourne","North Qld",15,14
+2016-05-14,"Manly","Brisbane",6,30
+2016-05-15,"Newcastle","Cronulla",0,62
+2016-05-15,"Wests Tigers","Canterbury",4,36
+2016-05-16,"Gold Coast","Sydney",26,6
+2016-05-19,"South Sydney","St Geo Illa",34,24
+2016-05-20,"North Qld","Brisbane",19,18
+2016-05-21,"Wests Tigers","Newcastle",20,12
+2016-05-21,"Warriors","Canberra",12,38
+2016-05-21,"Cronulla","Manly",20,12
+2016-05-22,"Penrith","Gold Coast",24,28
+2016-05-22,"Canterbury","Sydney",32,20
+2016-05-23,"Parramatta","Melbourne",6,18
+2016-05-27,"Brisbane","Wests Tigers",18,19
+2016-05-28,"St Geo Illa","North Qld",14,10
+2016-05-29,"Canberra","Canterbury",32,20
+2016-05-30,"Newcastle","Parramatta",18,20
+2016-06-03,"Canberra","Manly",30,18
+2016-06-04,"Warriors","Brisbane",36,18
+2016-06-04,"North Qld","Newcastle",46,16
+2016-06-04,"Melbourne","Penrith",24,6
+2016-06-05,"Sydney","Wests Tigers",32,18
+2016-06-05,"South Sydney","Gold Coast",28,29
+2016-06-06,"Canterbury","Cronulla",18,20
+2016-06-09,"Brisbane","Canberra",26,18
+2016-06-10,"Wests Tigers","South Sydney",30,14
+2016-06-11,"Newcastle","Warriors",14,50
+2016-06-11,"Parramatta","Gold Coast",22,12
+2016-06-11,"Sydney","Melbourne",0,46
+2016-06-12,"Manly","Penrith",24,31
+2016-06-13,"St Geo Illa","Canterbury",16,34
+2016-06-13,"Cronulla","North Qld",13,10
+2016-06-17,"South Sydney","Parramatta",12,30
+2016-06-18,"St Geo Illa","Melbourne",20,10
+2016-06-19,"Warriors","Sydney",12,10
+2016-06-20,"Gold Coast","Manly",30,10
+2016-06-24,"Penrith","South Sydney",28,26
+2016-06-25,"Newcastle","St Geo Illa",18,30
+2016-06-25,"Cronulla","Warriors",19,18
+2016-06-25,"Canterbury","Brisbane",40,14
+2016-06-26,"Gold Coast","Canberra",22,30
+2016-06-26,"Melbourne","Wests Tigers",29,20
+2016-06-27,"North Qld","Manly",30,26
+2016-06-30,"Sydney","Canterbury",20,24
+2016-07-01,"Brisbane","Melbourne",6,48
+2016-07-02,"Warriors","Gold Coast",27,18
+2016-07-02,"Wests Tigers","Penrith",34,26
+2016-07-02,"Cronulla","Parramatta",34,24
+2016-07-03,"Canberra","Newcastle",29,25
+2016-07-03,"South Sydney","North Qld",0,20
+2016-07-04,"Manly","St Geo Illa",36,6
+2016-07-08,"Parramatta","Sydney",22,18
+2016-07-09,"Canterbury","Wests Tigers",32,22
+2016-07-10,"Penrith","Cronulla",10,26
+2016-07-11,"Canberra","North Qld",26,12
+2016-07-15,"St Geo Illa","Gold Coast",12,32
+2016-07-16,"Manly","Warriors",15,14
+2016-07-16,"South Sydney","Brisbane",10,30
+2016-07-17,"Newcastle","Melbourne",16,20
+2016-07-17,"Penrith","Parramatta",22,18
+2016-07-18,"Sydney","Cronulla",20,32
+2016-07-21,"North Qld","Canterbury",36,0
+2016-07-22,"Brisbane","Penrith",12,31
+2016-07-23,"Canberra","Warriors",26,22
+2016-07-23,"Gold Coast","Parramatta",34,14
+2016-07-23,"Melbourne","Sydney",26,10
+2016-07-24,"Cronulla","Newcastle",36,4
+2016-07-24,"St Geo Illa","Wests Tigers",12,25
+2016-07-25,"South Sydney","Manly",12,20
+2016-07-28,"Sydney","Brisbane",32,16
+2016-07-29,"Canterbury","St Geo Illa",13,10
+2016-07-30,"Warriors","Penrith",20,16
+2016-07-30,"Parramatta","Wests Tigers",8,23
+2016-07-30,"North Qld","Melbourne",8,16
+2016-07-31,"South Sydney","Canberra",4,54
+2016-07-31,"Manly","Newcastle",36,16
+2016-08-01,"Gold Coast","Cronulla",18,18
+2016-08-04,"St Geo Illa","Brisbane",8,12
+2016-08-05,"Parramatta","Manly",10,9
+2016-08-06,"Newcastle","Canterbury",14,28
+2016-08-06,"Cronulla","Canberra",14,30
+2016-08-06,"Melbourne","South Sydney",15,14
+2016-08-07,"Gold Coast","Warriors",14,24
+2016-08-07,"Wests Tigers","North Qld",26,14
+2016-08-08,"Penrith","Sydney",38,18
+2016-08-11,"Canterbury","Manly",20,16
+2016-08-12,"Brisbane","Parramatta",38,16
+2016-08-13,"Wests Tigers","Gold Coast",18,19
+2016-08-13,"Warriors","South Sydney",22,41
+2016-08-13,"St Geo Illa","Cronulla",32,18
+2016-08-14,"Newcastle","Penrith",6,42
+2016-08-14,"Sydney","North Qld",22,10
+2016-08-15,"Canberra","Melbourne",22,8
+2016-08-18,"Brisbane","Canterbury",20,10
+2016-08-19,"Penrith","Wests Tigers",40,10
+2016-08-20,"Newcastle","Gold Coast",6,26
+2016-08-20,"Manly","Melbourne",18,38
+2016-08-20,"North Qld","Warriors",34,6
+2016-08-21,"Canberra","Parramatta",28,18
+2016-08-21,"Sydney","St Geo Illa",42,6
+2016-08-22,"South Sydney","Cronulla",12,6
+2016-08-25,"Canterbury","North Qld",16,24
+2016-08-26,"Melbourne","Brisbane",16,26
+2016-08-27,"Manly","Canberra",30,44
+2016-08-27,"Gold Coast","Penrith",14,15
+2016-08-27,"Cronulla","Sydney",37,12
+2016-08-28,"Warriors","Wests Tigers",24,36
+2016-08-28,"Newcastle","South Sydney",12,34
+2016-08-29,"Parramatta","St Geo Illa",30,18
+2016-09-01,"Brisbane","Sydney",24,14
+2016-09-02,"Canterbury","South Sydney",10,28
+2016-09-03,"St Geo Illa","Newcastle",28,26
+2016-09-03,"North Qld","Gold Coast",32,16
+2016-09-03,"Melbourne","Cronulla",26,6
+2016-09-04,"Wests Tigers","Canberra",10,52
+2016-09-04,"Warriors","Parramatta",18,40
+2016-09-04,"Penrith","Manly",36,6
+2016-09-09,"Brisbane","Gold Coast",44,28
+2016-09-10,"Canberra","Cronulla",14,16
+2016-09-10,"Melbourne","North Qld",16,10
+2016-09-11,"Penrith","Canterbury",28,12
+2016-09-16,"North Qld","Brisbane",26,20
+2016-09-17,"Canberra","Penrith",22,12
+2016-09-23,"Cronulla","North Qld",32,20
+2016-09-24,"Melbourne","Canberra",14,12
+2016-10-02,"Cronulla","Melbourne",14,12
+2017-03-02,"Cronulla","Brisbane",18,26
+2017-03-03,"Canterbury","Melbourne",6,12
+2017-03-03,"South Sydney","Wests Tigers",18,34
+2017-03-04,"St Geo Illa","Penrith",42,10
+2017-03-04,"North Qld","Canberra",20,16
+2017-03-04,"Gold Coast","Sydney",18,32
+2017-03-05,"Warriors","Newcastle",26,22
+2017-03-05,"Manly","Parramatta",12,20
+2017-03-09,"Sydney","Canterbury",28,24
+2017-03-10,"Warriors","Melbourne",10,26
+2017-03-10,"Brisbane","North Qld",20,21
+2017-03-11,"Newcastle","Gold Coast",34,26
+2017-03-11,"Manly","South Sydney",18,38
+2017-03-11,"Canberra","Cronulla",16,42
+2017-03-12,"Wests Tigers","Penrith",2,36
+2017-03-12,"St Geo Illa","Parramatta",16,34
+2017-03-16,"Melbourne","Brisbane",14,12
+2017-03-17,"Canterbury","Warriors",24,12
+2017-03-17,"Gold Coast","Parramatta",26,14
+2017-03-18,"Newcastle","South Sydney",18,24
+2017-03-18,"Penrith","Sydney",12,14
+2017-03-18,"North Qld","Manly",8,30
+2017-03-19,"Canberra","Wests Tigers",46,6
+2017-03-19,"Cronulla","St Geo Illa",10,16
+2017-03-23,"South Sydney","Sydney",6,20
+2017-03-24,"Penrith","Newcastle",40,0
+2017-03-24,"Brisbane","Canberra",13,12
+2017-03-25,"Manly","Canterbury",36,0
+2017-03-25,"Parramatta","Cronulla",6,20
+2017-03-25,"Gold Coast","North Qld",26,32
+2017-03-26,"Wests Tigers","Melbourne",14,22
+2017-03-26,"St Geo Illa","Warriors",26,12
+2017-03-30,"Canterbury","Brisbane",10,7
+2017-03-31,"Sydney","Manly",12,18
+2017-03-31,"North Qld","South Sydney",20,6
+2017-04-01,"Cronulla","Newcastle",19,18
+2017-04-01,"Canberra","Parramatta",30,18
+2017-04-01,"Melbourne","Penrith",28,6
+2017-04-02,"Warriors","Gold Coast",28,22
+2017-04-02,"Wests Tigers","St Geo Illa",6,28
+2017-04-06,"Brisbane","Sydney",32,8
+2017-04-07,"Newcastle","Canterbury",12,22
+2017-04-07,"Penrith","South Sydney",20,21
+2017-04-08,"Manly","St Geo Illa",10,35
+2017-04-08,"Gold Coast","Canberra",16,42
+2017-04-08,"North Qld","Wests Tigers",16,26
+2017-04-09,"Warriors","Parramatta",22,10
+2017-04-09,"Melbourne","Cronulla",2,11
+2017-04-14,"Canterbury","South Sydney",24,9
+2017-04-14,"Newcastle","Sydney",6,24
+2017-04-14,"Brisbane","Gold Coast",24,22
+2017-04-15,"Manly","Melbourne",26,30
+2017-04-15,"Canberra","Warriors",20,8
+2017-04-15,"St Geo Illa","North Qld",28,22
+2017-04-16,"Penrith","Cronulla",2,28
+2017-04-17,"Parramatta","Wests Tigers",26,22
+2017-04-21,"Canberra","Manly",18,20
+2017-04-21,"South Sydney","Brisbane",24,25
+2017-04-22,"Parramatta","Penrith",18,12
+2017-04-22,"North Qld","Newcastle",24,12
+2017-04-22,"Cronulla","Gold Coast",12,16
+2017-04-23,"Wests Tigers","Canterbury",18,12
+2017-04-25,"Sydney","St Geo Illa",13,12
+2017-04-25,"Melbourne","Warriors",20,14
+2017-04-27,"Brisbane","Penrith",32,18
+2017-04-28,"South Sydney","Manly",8,46
+2017-04-28,"North Qld","Parramatta",6,26
+2017-04-29,"Gold Coast","Newcastle",38,8
+2017-04-29,"Canterbury","Canberra",16,10
+2017-04-29,"Wests Tigers","Cronulla",16,22
+2017-04-30,"Warriors","Sydney",14,13
+2017-04-30,"St Geo Illa","Melbourne",22,34
+2017-05-11,"Canterbury","North Qld",14,30
+2017-05-12,"St Geo Illa","Cronulla",14,18
+2017-05-12,"Wests Tigers","South Sydney",8,28
+2017-05-13,"Penrith","Warriors",36,28
+2017-05-13,"Melbourne","Gold Coast",36,38
+2017-05-13,"Manly","Brisbane",14,24
+2017-05-14,"Newcastle","Canberra",34,20
+2017-05-14,"Sydney","Parramatta",48,10
+2017-05-18,"Cronulla","North Qld",18,14
+2017-05-19,"Warriors","St Geo Illa",14,30
+2017-05-19,"Brisbane","Wests Tigers",36,0
+2017-05-20,"Gold Coast","Manly",10,30
+2017-05-20,"Parramatta","Canberra",16,22
+2017-05-21,"Newcastle","Penrith",20,30
+2017-05-21,"Canterbury","Sydney",18,24
+2017-05-21,"South Sydney","Melbourne",6,14
+2017-05-26,"South Sydney","Parramatta",16,22
+2017-05-27,"Warriors","Brisbane",28,10
+2017-05-27,"Cronulla","Canterbury",9,8
+2017-05-28,"Canberra","Sydney",24,16
+2017-06-02,"Melbourne","Newcastle",40,12
+2017-06-02,"Parramatta","Warriors",32,24
+2017-06-03,"St Geo Illa","Wests Tigers",16,12
+2017-06-03,"Sydney","Brisbane",18,16
+2017-06-03,"North Qld","Gold Coast",20,8
+2017-06-04,"Manly","Canberra",21,20
+2017-06-04,"Canterbury","Penrith",0,38
+2017-06-08,"Cronulla","Melbourne",13,18
+2017-06-09,"Manly","Newcastle",18,14
+2017-06-09,"Brisbane","South Sydney",24,18
+2017-06-10,"Gold Coast","Warriors",12,34
+2017-06-10,"Penrith","Canberra",24,20
+2017-06-10,"Parramatta","North Qld",6,32
+2017-06-11,"Wests Tigers","Sydney",18,40
+2017-06-12,"Canterbury","St Geo Illa",16,2
+2017-06-16,"South Sydney","Gold Coast",36,20
+2017-06-17,"Melbourne","North Qld",23,22
+2017-06-17,"Cronulla","Wests Tigers",24,22
+2017-06-18,"Parramatta","St Geo Illa",24,10
+2017-06-23,"Warriors","Canterbury",21,14
+2017-06-23,"Wests Tigers","Gold Coast",14,26
+2017-06-24,"North Qld","Penrith",14,12
+2017-06-24,"Canberra","Brisbane",20,30
+2017-06-24,"Sydney","Melbourne",25,24
+2017-06-25,"St Geo Illa","Newcastle",32,28
+2017-06-25,"Cronulla","Manly",18,35
+2017-06-29,"Parramatta","Canterbury",13,12
+2017-06-30,"Gold Coast","St Geo Illa",20,10
+2017-06-30,"Brisbane","Melbourne",12,42
+2017-07-01,"Sydney","Cronulla",12,44
+2017-07-01,"Manly","Warriors",26,22
+2017-07-01,"Canberra","North Qld",18,31
+2017-07-02,"Newcastle","Wests Tigers",12,33
+2017-07-02,"South Sydney","Penrith",42,14
+2017-07-07,"Sydney","South Sydney",14,12
+2017-07-08,"Penrith","Manly",16,8
+2017-07-08,"Melbourne","Parramatta",6,22
+2017-07-09,"Canterbury","Newcastle",20,18
+2017-07-14,"Warriors","Penrith",22,34
+2017-07-14,"Canberra","St Geo Illa",18,14
+2017-07-15,"Newcastle","Brisbane",22,34
+2017-07-15,"Gold Coast","Cronulla",30,10
+2017-07-16,"Manly","Wests Tigers",28,16
+2017-07-16,"South Sydney","North Qld",10,23
+2017-07-20,"Brisbane","Canterbury",42,12
+2017-07-21,"Sydney","Newcastle",28,4
+2017-07-21,"Cronulla","South Sydney",26,12
+2017-07-22,"Penrith","Gold Coast",24,16
+2017-07-22,"Canberra","Melbourne",14,20
+2017-07-22,"North Qld","Warriors",24,12
+2017-07-23,"St Geo Illa","Manly",52,22
+2017-07-23,"Wests Tigers","Parramatta",16,17
+2017-07-27,"Penrith","Canterbury",16,8
+2017-07-28,"Warriors","Cronulla",12,26
+2017-07-28,"Parramatta","Brisbane",28,14
+2017-07-29,"Newcastle","St Geo Illa",21,14
+2017-07-29,"South Sydney","Canberra",18,32
+2017-07-29,"Sydney","North Qld",22,16
+2017-07-30,"Melbourne","Manly",40,6
+2017-07-30,"Gold Coast","Wests Tigers",4,26
+2017-08-03,"Canterbury","Parramatta",4,20
+2017-08-04,"St Geo Illa","South Sydney",24,26
+2017-08-04,"North Qld","Melbourne",8,26
+2017-08-05,"Newcastle","Warriors",26,10
+2017-08-05,"Gold Coast","Brisbane",0,54
+2017-08-05,"Cronulla","Canberra",12,30
+2017-08-06,"Manly","Sydney",36,18
+2017-08-06,"Penrith","Wests Tigers",28,14
+2017-08-10,"South Sydney","Canterbury",28,14
+2017-08-11,"Parramatta","Newcastle",10,29
+2017-08-11,"Brisbane","Cronulla",32,10
+2017-08-12,"St Geo Illa","Gold Coast",42,16
+2017-08-12,"Melbourne","Sydney",16,13
+2017-08-12,"Penrith","North Qld",24,16
+2017-08-13,"Warriors","Canberra",16,36
+2017-08-13,"Wests Tigers","Manly",30,26
+2017-08-17,"Parramatta","Gold Coast",30,8
+2017-08-18,"South Sydney","Warriors",36,18
+2017-08-18,"Brisbane","St Geo Illa",24,12
+2017-08-19,"Newcastle","Melbourne",12,44
+2017-08-19,"Sydney","Wests Tigers",22,18
+2017-08-19,"North Qld","Cronulla",16,26
+2017-08-20,"Canberra","Penrith",22,26
+2017-08-20,"Canterbury","Manly",30,16
+2017-08-24,"Brisbane","Parramatta",34,52
+2017-08-25,"Canberra","Newcastle",46,28
+2017-08-25,"Wests Tigers","North Qld",14,22
+2017-08-26,"Gold Coast","Canterbury",14,26
+2017-08-26,"Melbourne","South Sydney",64,6
+2017-08-26,"Cronulla","Sydney",14,16
+2017-08-27,"Warriors","Manly",21,22
+2017-08-27,"Penrith","St Geo Illa",14,16
+2017-08-31,"North Qld","Brisbane",10,20
+2017-09-01,"Parramatta","South Sydney",22,16
+2017-09-02,"Sydney","Gold Coast",20,16
+2017-09-02,"Manly","Penrith",28,12
+2017-09-02,"Melbourne","Canberra",32,6
+2017-09-03,"Newcastle","Cronulla",18,26
+2017-09-03,"St Geo Illa","Canterbury",20,26
+2017-09-03,"Wests Tigers","Warriors",28,16
+2017-09-08,"Sydney","Brisbane",24,22
+2017-09-09,"Melbourne","Parramatta",18,16
+2017-09-09,"Manly","Penrith",10,22
+2017-09-10,"Cronulla","North Qld",14,15
+2017-09-15,"Brisbane","Penrith",13,6
+2017-09-16,"Parramatta","North Qld",16,24
+2017-09-22,"Melbourne","Brisbane",30,0
+2017-09-23,"Sydney","North Qld",16,29
+2017-10-01,"Melbourne","North Qld",34,6
+2018-03-08,"St Geo Illa","Brisbane",34,12
+2018-03-09,"Newcastle","Manly",19,18
+2018-03-09,"North Qld","Cronulla",20,14
+2018-03-10,"Wests Tigers","Sydney",10,8
+2018-03-10,"South Sydney","Warriors",20,32
+2018-03-10,"Canterbury","Melbourne",18,36
+2018-03-11,"Penrith","Parramatta",24,14
+2018-03-11,"Gold Coast","Canberra",30,28
+2018-03-15,"Cronulla","St Geo Illa",16,20
+2018-03-16,"Sydney","Canterbury",30,12
+2018-03-16,"Brisbane","North Qld",24,20
+2018-03-17,"Warriors","Gold Coast",20,8
+2018-03-17,"Penrith","South Sydney",18,14
+2018-03-17,"Melbourne","Wests Tigers",8,10
+2018-03-18,"Manly","Parramatta",54,0
+2018-03-18,"Canberra","Newcastle",28,30
+2018-03-22,"Melbourne","North Qld",30,14
+2018-03-23,"Canterbury","Penrith",20,18
+2018-03-23,"Wests Tigers","Brisbane",7,9
+2018-03-24,"Canberra","Warriors",19,20
+2018-03-24,"South Sydney","Manly",34,6
+2018-03-24,"Parramatta","Cronulla",4,14
+2018-03-25,"Gold Coast","St Geo Illa",8,54
+2018-03-25,"Sydney","Newcastle",38,8
+2018-03-29,"North Qld","Penrith",14,33
+2018-03-30,"South Sydney","Canterbury",20,16
+2018-03-30,"Cronulla","Melbourne",14,4
+2018-03-31,"Sydney","Warriors",6,30
+2018-03-31,"Manly","Canberra",32,16
+2018-04-01,"St Geo Illa","Newcastle",30,12
+2018-04-01,"Brisbane","Gold Coast",14,26
+2018-04-02,"Wests Tigers","Parramatta",30,20
+2018-04-05,"Canberra","Canterbury",26,10
+2018-04-06,"Cronulla","Sydney",10,28
+2018-04-06,"St Geo Illa","South Sydney",16,12
+2018-04-07,"Wests Tigers","Melbourne",11,10
+2018-04-07,"Warriors","North Qld",22,12
+2018-04-07,"Newcastle","Brisbane",15,10
+2018-04-08,"Gold Coast","Manly",32,20
+2018-04-08,"Parramatta","Penrith",6,12
+2018-04-12,"Sydney","South Sydney",14,26
+2018-04-13,"Melbourne","Newcastle",40,14
+2018-04-13,"St Geo Illa","Cronulla",40,20
+2018-04-14,"Warriors","Brisbane",18,27
+2018-04-14,"North Qld","Canterbury",10,27
+2018-04-14,"Canberra","Parramatta",18,2
+2018-04-15,"Penrith","Gold Coast",35,12
+2018-04-15,"Manly","Wests Tigers",12,38
+2018-04-19,"Canterbury","Sydney",0,6
+2018-04-20,"Warriors","St Geo Illa",20,12
+2018-04-20,"Brisbane","Melbourne",20,34
+2018-04-21,"South Sydney","Canberra",42,22
+2018-04-21,"Wests Tigers","Newcastle",20,22
+2018-04-21,"North Qld","Gold Coast",26,14
+2018-04-22,"Parramatta","Manly",44,10
+2018-04-22,"Cronulla","Penrith",26,22
+2018-04-25,"St Geo Illa","Sydney",24,8
+2018-04-25,"Melbourne","Warriors",50,10
+2018-04-26,"South Sydney","Brisbane",20,24
+2018-04-27,"Manly","Newcastle",12,18
+2018-04-27,"Penrith","Canterbury",22,14
+2018-04-28,"Gold Coast","Cronulla",9,10
+2018-04-28,"North Qld","Canberra",8,18
+2018-04-29,"Parramatta","Wests Tigers",24,22
+2018-05-03,"Brisbane","Canterbury",22,20
+2018-05-04,"Newcastle","South Sydney",18,36
+2018-05-04,"Penrith","North Qld",20,26
+2018-05-05,"Canberra","Gold Coast",32,18
+2018-05-05,"Warriors","Wests Tigers",26,4
+2018-05-05,"Cronulla","Parramatta",22,20
+2018-05-06,"St Geo Illa","Melbourne",34,14
+2018-05-06,"Sydney","Manly",22,20
+2018-05-10,"Wests Tigers","North Qld",20,12
+2018-05-11,"Newcastle","Penrith",18,29
+2018-05-11,"Canterbury","Parramatta",20,12
+2018-05-12,"Warriors","Sydney",0,32
+2018-05-12,"Melbourne","Gold Coast",28,14
+2018-05-12,"Manly","Brisbane",38,24
+2018-05-13,"South Sydney","St Geo Illa",24,10
+2018-05-13,"Canberra","Cronulla",16,24
+2018-05-17,"Penrith","Wests Tigers",16,2
+2018-05-18,"Parramatta","Warriors",14,24
+2018-05-18,"Brisbane","Sydney",28,22
+2018-05-19,"Gold Coast","Newcastle",33,26
+2018-05-19,"North Qld","South Sydney",19,20
+2018-05-19,"Melbourne","Manly",4,24
+2018-05-20,"St Geo Illa","Canberra",25,18
+2018-05-20,"Cronulla","Canterbury",22,16
+2018-05-24,"Brisbane","Parramatta",18,10
+2018-05-25,"Canberra","Manly",21,20
+2018-05-25,"North Qld","Melbourne",6,7
+2018-05-26,"Sydney","Gold Coast",34,14
+2018-05-26,"Warriors","South Sydney",10,30
+2018-05-26,"Penrith","St Geo Illa",28,2
+2018-05-27,"Newcastle","Cronulla",10,48
+2018-05-27,"Wests Tigers","Canterbury",14,10
+2018-05-31,"Manly","North Qld",12,26
+2018-06-01,"South Sydney","Cronulla",22,14
+2018-06-02,"Parramatta","Newcastle",4,30
+2018-06-03,"Sydney","Wests Tigers",16,14
+2018-06-08,"Canberra","Penrith",22,23
+2018-06-08,"Gold Coast","South Sydney",16,18
+2018-06-09,"Manly","Warriors",14,34
+2018-06-09,"Newcastle","Sydney",16,18
+2018-06-09,"Parramatta","North Qld",20,14
+2018-06-10,"Cronulla","Wests Tigers",24,16
+2018-06-10,"Melbourne","Brisbane",32,16
+2018-06-11,"Canterbury","St Geo Illa",16,18
+2018-06-14,"Parramatta","South Sydney",24,42
+2018-06-15,"North Qld","Warriors",16,23
+2018-06-15,"Sydney","Penrith",32,6
+2018-06-16,"Canterbury","Gold Coast",10,32
+2018-06-16,"St Geo Illa","Manly",32,8
+2018-06-16,"Cronulla","Brisbane",16,20
+2018-06-17,"Newcastle","Melbourne",10,28
+2018-06-17,"Wests Tigers","Canberra",12,48
+2018-06-28,"St Geo Illa","Parramatta",20,18
+2018-06-29,"Warriors","Cronulla",15,18
+2018-06-29,"Sydney","Melbourne",8,9
+2018-06-30,"Penrith","Manly",10,18
+2018-06-30,"Newcastle","Canterbury",16,36
+2018-06-30,"Brisbane","Canberra",26,22
+2018-07-01,"Wests Tigers","Gold Coast",12,30
+2018-07-01,"South Sydney","North Qld",21,20
+2018-07-05,"Melbourne","St Geo Illa",52,30
+2018-07-06,"Penrith","Warriors",36,4
+2018-07-07,"Canterbury","Canberra",28,32
+2018-07-08,"Gold Coast","Brisbane",0,34
+2018-07-13,"Penrith","Cronulla",12,24
+2018-07-13,"Newcastle","Parramatta",18,16
+2018-07-14,"Canterbury","South Sydney",6,24
+2018-07-14,"Manly","Melbourne",13,14
+2018-07-14,"Canberra","North Qld",38,12
+2018-07-15,"Brisbane","Warriors",6,26
+2018-07-15,"St Geo Illa","Wests Tigers",16,20
+2018-07-15,"Gold Coast","Sydney",12,20
+2018-07-19,"Parramatta","Canterbury",14,8
+2018-07-20,"Cronulla","Canberra",28,24
+2018-07-20,"Brisbane","Penrith",50,18
+2018-07-21,"Newcastle","Gold Coast",30,24
+2018-07-21,"Wests Tigers","South Sydney",22,6
+2018-07-21,"North Qld","St Geo Illa",10,24
+2018-07-22,"Warriors","Melbourne",6,12
+2018-07-22,"Manly","Sydney",24,56
+2018-07-26,"Brisbane","Cronulla",12,10
+2018-07-27,"North Qld","Newcastle",20,18
+2018-07-27,"Canterbury","Wests Tigers",16,4
+2018-07-28,"Manly","Penrith",24,28
+2018-07-28,"South Sydney","Parramatta",26,20
+2018-07-28,"Melbourne","Canberra",44,10
+2018-07-29,"Gold Coast","Warriors",36,12
+2018-07-29,"Sydney","St Geo Illa",36,18
+2018-08-02,"Canterbury","Brisbane",36,22
+2018-08-03,"Newcastle","Wests Tigers",16,25
+2018-08-03,"South Sydney","Melbourne",30,20
+2018-08-04,"St Geo Illa","Warriors",12,18
+2018-08-04,"Parramatta","Gold Coast",28,12
+2018-08-04,"Sydney","North Qld",26,20
+2018-08-05,"Cronulla","Manly",32,33
+2018-08-05,"Penrith","Canberra",40,31
+2018-08-09,"North Qld","Brisbane",34,30
+2018-08-10,"Warriors","Newcastle",20,4
+2018-08-10,"South Sydney","Sydney",14,18
+2018-08-11,"Gold Coast","Penrith",16,17
+2018-08-11,"Manly","Canterbury",18,6
+2018-08-11,"Parramatta","St Geo Illa",40,4
+2018-08-12,"Canberra","Wests Tigers",20,22
+2018-08-12,"Melbourne","Cronulla",14,17
+2018-08-16,"Brisbane","South Sydney",38,18
+2018-08-17,"Manly","Gold Coast",34,42
+2018-08-17,"Melbourne","Parramatta",20,4
+2018-08-18,"Penrith","Newcastle",12,20
+2018-08-18,"Wests Tigers","St Geo Illa",10,20
+2018-08-18,"Cronulla","North Qld",28,16
+2018-08-19,"Canterbury","Warriors",27,26
+2018-08-19,"Canberra","Sydney",14,12
+2018-08-23,"Wests Tigers","Manly",22,20
+2018-08-24,"Warriors","Penrith",36,16
+2018-08-24,"North Qld","Parramatta",44,6
+2018-08-25,"Canberra","South Sydney",24,12
+2018-08-25,"Gold Coast","Melbourne",8,10
+2018-08-25,"Sydney","Brisbane",8,22
+2018-08-26,"Cronulla","Newcastle",38,12
+2018-08-26,"St Geo Illa","Canterbury",0,38
+2018-08-30,"South Sydney","Wests Tigers",51,10
+2018-08-31,"Warriors","Canberra",20,16
+2018-08-31,"Melbourne","Penrith",16,22
+2018-09-01,"Newcastle","St Geo Illa",14,24
+2018-09-01,"Gold Coast","North Qld",26,30
+2018-09-01,"Parramatta","Sydney",10,44
+2018-09-02,"Canterbury","Cronulla",18,30
+2018-09-02,"Brisbane","Manly",48,16
+2018-09-07,"Melbourne","South Sydney",29,28
+2018-09-08,"Penrith","Warriors",27,12
+2018-09-08,"Sydney","Cronulla",21,12
+2018-09-09,"Brisbane","St Geo Illa",18,48
+2018-09-14,"Cronulla","Penrith",21,20
+2018-09-15,"South Sydney","St Geo Illa",13,12
+2018-09-21,"Melbourne","Cronulla",22,6
+2018-09-22,"Sydney","South Sydney",12,4
+2018-09-30,"Sydney","Melbourne",21,6
+2019-03-14,"Melbourne","Brisbane",22,12
+2019-03-15,"Newcastle","Cronulla",14,8
+2019-03-15,"Sydney","South Sydney",16,26
+2019-03-16,"Warriors","Canterbury",40,6
+2019-03-16,"Wests Tigers","Manly",20,6
+2019-03-16,"North Qld","St Geo Illa",24,12
+2019-03-17,"Penrith","Parramatta",12,20
+2019-03-17,"Gold Coast","Canberra",0,21
+2019-03-21,"St Geo Illa","South Sydney",18,34
+2019-03-22,"Canberra","Melbourne",10,22
+2019-03-22,"Brisbane","North Qld",29,10
+2019-03-23,"Cronulla","Gold Coast",20,6
+2019-03-23,"Newcastle","Penrith",14,16
+2019-03-23,"Manly","Sydney",18,26
+2019-03-24,"Canterbury","Parramatta",16,36
+2019-03-24,"Wests Tigers","Warriors",34,6
+2019-03-28,"Brisbane","St Geo Illa",24,25
+2019-03-29,"Canberra","Newcastle",17,10
+2019-03-29,"Parramatta","Sydney",18,32
+2019-03-30,"Manly","Warriors",46,12
+2019-03-30,"North Qld","Cronulla",16,42
+2019-03-30,"Penrith","Melbourne",2,32
+2019-03-31,"Wests Tigers","Canterbury",8,22
+2019-03-31,"South Sydney","Gold Coast",28,20
+2019-04-04,"Sydney","Brisbane",36,4
+2019-04-05,"Warriors","Gold Coast",26,10
+2019-04-05,"Penrith","Wests Tigers",9,8
+2019-04-06,"Manly","South Sydney",13,12
+2019-04-06,"North Qld","Canberra",12,30
+2019-04-06,"Parramatta","Cronulla",24,12
+2019-04-07,"Melbourne","Canterbury",18,16
+2019-04-07,"Newcastle","St Geo Illa",12,13
+2019-04-11,"Brisbane","Wests Tigers",16,22
+2019-04-12,"Gold Coast","Penrith",30,24
+2019-04-12,"North Qld","Melbourne",12,18
+2019-04-13,"South Sydney","Warriors",28,24
+2019-04-13,"Newcastle","Manly",18,26
+2019-04-13,"Cronulla","Sydney",16,30
+2019-04-14,"St Geo Illa","Canterbury",40,4
+2019-04-14,"Canberra","Parramatta",19,0
+2019-04-18,"Cronulla","Penrith",24,20
+2019-04-19,"Canterbury","South Sydney",6,14
+2019-04-19,"Melbourne","Sydney",20,21
+2019-04-20,"Warriors","North Qld",10,17
+2019-04-20,"St Geo Illa","Manly",12,10
+2019-04-21,"Gold Coast","Newcastle",38,14
+2019-04-21,"Canberra","Brisbane",26,22
+2019-04-22,"Parramatta","Wests Tigers",51,6
+2019-04-25,"Sydney","St Geo Illa",20,10
+2019-04-25,"Melbourne","Warriors",13,12
+2019-04-26,"Canterbury","North Qld",24,12
+2019-04-26,"Penrith","South Sydney",18,22
+2019-04-27,"Wests Tigers","Gold Coast",30,14
+2019-04-27,"Brisbane","Cronulla",29,6
+2019-04-28,"Manly","Canberra",24,20
+2019-04-28,"Newcastle","Parramatta",28,14
+2019-05-02,"South Sydney","Brisbane",38,6
+2019-05-03,"North Qld","Gold Coast",28,14
+2019-05-03,"Cronulla","Melbourne",20,18
+2019-05-04,"Canberra","Penrith",30,12
+2019-05-04,"Manly","Canterbury",18,10
+2019-05-04,"Sydney","Wests Tigers",42,12
+2019-05-05,"Warriors","Newcastle",18,36
+2019-05-05,"Parramatta","St Geo Illa",32,18
+2019-05-09,"Gold Coast","Cronulla",18,26
+2019-05-10,"Wests Tigers","Penrith",30,4
+2019-05-10,"Manly","Brisbane",10,26
+2019-05-11,"Canterbury","Newcastle",10,22
+2019-05-11,"Warriors","St Geo Illa",26,18
+2019-05-11,"Melbourne","Parramatta",64,10
+2019-05-12,"Sydney","Canberra",30,24
+2019-05-12,"South Sydney","North Qld",32,16
+2019-05-16,"Melbourne","Wests Tigers",24,22
+2019-05-17,"Penrith","Warriors",10,30
+2019-05-17,"Brisbane","Sydney",15,10
+2019-05-18,"Gold Coast","Canterbury",16,22
+2019-05-18,"North Qld","Parramatta",17,10
+2019-05-18,"Canberra","South Sydney",12,16
+2019-05-19,"St Geo Illa","Newcastle",12,45
+2019-05-19,"Cronulla","Manly",14,24
+2019-05-23,"Parramatta","Penrith",10,16
+2019-05-24,"Manly","Gold Coast",18,36
+2019-05-24,"Newcastle","Sydney",38,12
+2019-05-25,"Canberra","North Qld",16,22
+2019-05-25,"Warriors","Brisbane",2,8
+2019-05-25,"South Sydney","Wests Tigers",32,16
+2019-05-26,"Canterbury","Melbourne",6,28
+2019-05-26,"St Geo Illa","Cronulla",9,22
+2019-05-30,"Penrith","Manly",15,12
+2019-05-31,"Parramatta","South Sydney",26,14
+2019-06-01,"Canterbury","Canberra",10,12
+2019-06-02,"Gold Coast","North Qld",4,6
+2019-06-07,"South Sydney","Newcastle",12,20
+2019-06-07,"Wests Tigers","Canberra",0,28
+2019-06-08,"Warriors","Melbourne",10,32
+2019-06-08,"Cronulla","Parramatta",42,22
+2019-06-08,"North Qld","Manly",20,22
+2019-06-09,"Brisbane","Gold Coast",18,26
+2019-06-09,"Penrith","Sydney",19,10
+2019-06-10,"Canterbury","St Geo Illa",12,36
+2019-06-13,"Canberra","Cronulla",22,20
+2019-06-14,"Gold Coast","Warriors",20,24
+2019-06-14,"North Qld","Wests Tigers",26,27
+2019-06-15,"Melbourne","Newcastle",34,4
+2019-06-15,"South Sydney","Penrith",18,19
+2019-06-15,"Parramatta","Brisbane",38,10
+2019-06-16,"Manly","St Geo Illa",34,14
+2019-06-16,"Sydney","Canterbury",38,12
+2019-06-27,"Wests Tigers","South Sydney",14,9
+2019-06-28,"St Geo Illa","North Qld",22,14
+2019-06-28,"Sydney","Melbourne",12,14
+2019-06-29,"Gold Coast","Manly",12,30
+2019-06-29,"Newcastle","Brisbane",26,12
+2019-06-29,"Parramatta","Canberra",22,16
+2019-06-30,"Warriors","Penrith",18,19
+2019-06-30,"Canterbury","Cronulla",14,12
+2019-07-04,"St Geo Illa","Melbourne",14,16
+2019-07-05,"Wests Tigers","Sydney",16,24
+2019-07-06,"Newcastle","Warriors",20,24
+2019-07-07,"Cronulla","Brisbane",22,24
+2019-07-12,"Penrith","Gold Coast",24,2
+2019-07-12,"Newcastle","Canterbury",14,20
+2019-07-13,"South Sydney","Manly",21,20
+2019-07-13,"Brisbane","Warriors",18,18
+2019-07-13,"Melbourne","Cronulla",40,16
+2019-07-14,"Sydney","North Qld",12,15
+2019-07-14,"Wests Tigers","Parramatta",18,30
+2019-07-14,"St Geo Illa","Canberra",14,36
+2019-07-18,"Brisbane","Canterbury",28,6
+2019-07-19,"Warriors","Cronulla",19,18
+2019-07-19,"Penrith","St Geo Illa",40,18
+2019-07-20,"Sydney","Newcastle",48,10
+2019-07-20,"Canberra","Wests Tigers",20,12
+2019-07-20,"North Qld","South Sydney",18,30
+2019-07-21,"Gold Coast","Melbourne",18,38
+2019-07-21,"Manly","Parramatta",36,24
+2019-07-25,"Cronulla","North Qld",16,14
+2019-07-26,"Newcastle","Wests Tigers",26,28
+2019-07-26,"South Sydney","St Geo Illa",20,16
+2019-07-27,"Parramatta","Warriors",24,22
+2019-07-27,"Gold Coast","Brisbane",12,34
+2019-07-27,"Melbourne","Manly",10,11
+2019-07-28,"Canterbury","Sydney",12,20
+2019-07-28,"Penrith","Canberra",18,30
+2019-08-01,"Wests Tigers","North Qld",28,4
+2019-08-02,"Warriors","Canberra",12,46
+2019-08-02,"Brisbane","Melbourne",4,40
+2019-08-03,"Manly","Newcastle",30,6
+2019-08-03,"Canterbury","Penrith",16,8
+2019-08-03,"Cronulla","South Sydney",39,24
+2019-08-04,"Sydney","Gold Coast",58,6
+2019-08-04,"St Geo Illa","Parramatta",4,12
+2019-08-08,"North Qld","Brisbane",14,18
+2019-08-09,"Warriors","Manly",24,16
+2019-08-09,"Penrith","Cronulla",26,20
+2019-08-10,"St Geo Illa","Gold Coast",40,28
+2019-08-10,"Parramatta","Newcastle",20,14
+2019-08-10,"Canterbury","Wests Tigers",18,16
+2019-08-11,"Canberra","Sydney",18,22
+2019-08-11,"South Sydney","Melbourne",16,26
+2019-08-15,"Manly","Wests Tigers",32,12
+2019-08-16,"Gold Coast","Parramatta",12,36
+2019-08-16,"Brisbane","Penrith",24,12
+2019-08-17,"Newcastle","North Qld",42,6
+2019-08-17,"Melbourne","Canberra",18,22
+2019-08-17,"South Sydney","Canterbury",6,14
+2019-08-18,"Sydney","Warriors",42,6
+2019-08-18,"Cronulla","St Geo Illa",18,12
+2019-08-22,"Parramatta","Canterbury",6,12
+2019-08-23,"North Qld","Penrith",24,10
+2019-08-23,"Brisbane","South Sydney",20,22
+2019-08-24,"Cronulla","Warriors",42,16
+2019-08-24,"Wests Tigers","Newcastle",46,4
+2019-08-24,"St Geo Illa","Sydney",12,34
+2019-08-25,"Melbourne","Gold Coast",24,8
+2019-08-25,"Canberra","Manly",14,18
+2019-08-29,"North Qld","Canterbury",15,8
+2019-08-30,"Warriors","South Sydney",10,31
+2019-08-30,"Brisbane","Parramatta",17,16
+2019-08-31,"Newcastle","Gold Coast",38,4
+2019-08-31,"Manly","Melbourne",6,36
+2019-08-31,"Sydney","Penrith",22,6
+2019-09-01,"Cronulla","Canberra",14,15
+2019-09-01,"St Geo Illa","Wests Tigers",14,42
+2019-09-05,"South Sydney","Sydney",16,10
+2019-09-06,"Parramatta","Manly",32,16
+2019-09-06,"Melbourne","North Qld",24,16
+2019-09-07,"Canberra","Warriors",20,24
+2019-09-07,"Canterbury","Brisbane",30,14
+2019-09-07,"Gold Coast","St Geo Illa",16,24
+2019-09-08,"Wests Tigers","Cronulla",8,25
+2019-09-08,"Penrith","Newcastle",54,10
+2019-09-13,"Sydney","South Sydney",30,6
+2019-09-14,"Melbourne","Canberra",10,12
+2019-09-14,"Manly","Cronulla",28,16
+2019-09-15,"Parramatta","Brisbane",58,0
+2019-09-20,"South Sydney","Manly",34,26
+2019-09-21,"Melbourne","Parramatta",32,0
+2019-09-27,"Canberra","South Sydney",16,10
+2019-09-28,"Sydney","Melbourne",14,6
+2019-10-06,"Sydney","Canberra",14,8
+2020-03-12,"Parramatta","Canterbury",8,2
+2020-03-13,"Canberra","Gold Coast",24,6
+2020-03-13,"North Qld","Brisbane",21,28
+2020-03-14,"Newcastle","Warriors",20,0
+2020-03-14,"South Sydney","Cronulla",22,18
+2020-03-14,"Penrith","Sydney",20,14
+2020-03-15,"Manly","Melbourne",4,18
+2020-03-15,"St Geo Illa","Wests Tigers",14,24
+2020-03-19,"Canterbury","North Qld",16,24
+2020-03-20,"St Geo Illa","Penrith",28,32
+2020-03-20,"Brisbane","South Sydney",22,18
+2020-03-21,"Warriors","Canberra",6,20
+2020-03-21,"Sydney","Manly",8,9
+2020-03-21,"Cronulla","Melbourne",10,12
+2020-03-22,"Wests Tigers","Newcastle",24,42
+2020-03-22,"Gold Coast","Parramatta",6,46
+2020-05-28,"Brisbane","Parramatta",6,34
+2020-05-29,"North Qld","Gold Coast",36,6
+2020-05-29,"Sydney","South Sydney",28,12
+2020-05-30,"Warriors","St Geo Illa",18,0
+2020-05-30,"Cronulla","Wests Tigers",16,28
+2020-05-30,"Melbourne","Canberra",6,22
+2020-05-31,"Penrith","Newcastle",14,14
+2020-05-31,"Manly","Canterbury",32,6
+2020-06-04,"Brisbane","Sydney",0,59
+2020-06-05,"Penrith","Warriors",26,0
+2020-06-05,"Melbourne","South Sydney",22,8
+2020-06-06,"Parramatta","Manly",19,16
+2020-06-06,"North Qld","Cronulla",16,26
+2020-06-07,"Canberra","Newcastle",18,34
+2020-06-07,"Gold Coast","Wests Tigers",28,23
+2020-06-08,"Canterbury","St Geo Illa",22,2
+2020-06-11,"Manly","Brisbane",20,18
+2020-06-12,"Warriors","North Qld",37,26
+2020-06-12,"Parramatta","Penrith",16,10
+2020-06-13,"South Sydney","Gold Coast",32,12
+2020-06-13,"Newcastle","Melbourne",12,26
+2020-06-13,"Wests Tigers","Canberra",6,14
+2020-06-14,"St Geo Illa","Cronulla",30,16
+2020-06-15,"Canterbury","Sydney",6,42
+2020-06-18,"Newcastle","Brisbane",27,6
+2020-06-19,"South Sydney","Warriors",40,12
+2020-06-19,"Penrith","Melbourne",21,14
+2020-06-20,"Gold Coast","St Geo Illa",8,20
+2020-06-20,"Wests Tigers","North Qld",36,20
+2020-06-20,"Sydney","Parramatta",24,10
+2020-06-21,"Canberra","Manly",6,14
+2020-06-21,"Cronulla","Canterbury",20,18
+2020-06-25,"Penrith","South Sydney",20,12
+2020-06-26,"Melbourne","Warriors",50,6
+2020-06-26,"Sydney","St Geo Illa",26,12
+2020-06-27,"North Qld","Newcastle",32,20
+2020-06-27,"Brisbane","Gold Coast",12,30
+2020-06-27,"Parramatta","Canberra",25,24
+2020-06-28,"Manly","Cronulla",22,40
+2020-06-28,"Canterbury","Wests Tigers",6,34
+2020-07-02,"Melbourne","Sydney",27,25
+2020-07-03,"Canberra","St Geo Illa",22,16
+2020-07-03,"Parramatta","North Qld",42,4
+2020-07-04,"Gold Coast","Cronulla",10,40
+2020-07-04,"Warriors","Brisbane",26,16
+2020-07-04,"Wests Tigers","Penrith",12,19
+2020-07-05,"Manly","Newcastle",12,14
+2020-07-05,"Canterbury","South Sydney",10,26
+2020-07-09,"North Qld","Sydney",16,42
+2020-07-10,"Gold Coast","Warriors",16,12
+2020-07-10,"South Sydney","Wests Tigers",18,10
+2020-07-11,"Cronulla","Penrith",24,56
+2020-07-11,"Brisbane","Canterbury",26,8
+2020-07-11,"Canberra","Melbourne",14,20
+2020-07-12,"Newcastle","Parramatta",4,10
+2020-07-12,"St Geo Illa","Manly",34,4
+2020-07-16,"Sydney","Canberra",20,24
+2020-07-17,"Melbourne","Gold Coast",42,6
+2020-07-17,"Wests Tigers","Brisbane",48,0
+2020-07-18,"St Geo Illa","Canterbury",28,22
+2020-07-18,"South Sydney","Newcastle",18,20
+2020-07-18,"Manly","Parramatta",22,18
+2020-07-19,"Warriors","Cronulla",10,46
+2020-07-19,"Penrith","North Qld",22,10
+2020-07-23,"Parramatta","Wests Tigers",26,16
+2020-07-24,"North Qld","Manly",12,24
+2020-07-24,"Brisbane","Melbourne",8,46
+2020-07-25,"Warriors","Sydney",10,18
+2020-07-25,"Cronulla","St Geo Illa",28,24
+2020-07-25,"Canberra","South Sydney",18,12
+2020-07-26,"Newcastle","Canterbury",12,18
+2020-07-26,"Gold Coast","Penrith",14,22
+2020-07-30,"St Geo Illa","South Sydney",24,32
+2020-07-31,"Wests Tigers","Warriors",20,26
+2020-07-31,"Brisbane","Cronulla",26,36
+2020-08-01,"Sydney","Gold Coast",18,12
+2020-08-01,"North Qld","Canberra",12,14
+2020-08-01,"Manly","Penrith",12,42
+2020-08-02,"Canterbury","Parramatta",16,18
+2020-08-02,"Melbourne","Newcastle",26,16
+2020-08-06,"St Geo Illa","Sydney",16,24
+2020-08-07,"Manly","Warriors",22,26
+2020-08-07,"South Sydney","Brisbane",28,10
+2020-08-08,"Melbourne","Canterbury",41,10
+2020-08-08,"Newcastle","Wests Tigers",44,4
+2020-08-08,"Penrith","Canberra",28,12
+2020-08-09,"Gold Coast","North Qld",30,10
+2020-08-09,"Cronulla","Parramatta",12,14
+2020-08-13,"Sydney","Melbourne",6,24
+2020-08-14,"Warriors","Penrith",12,18
+2020-08-14,"Parramatta","St Geo Illa",12,14
+2020-08-15,"Cronulla","Gold Coast",30,18
+2020-08-15,"North Qld","South Sydney",30,31
+2020-08-15,"Canberra","Brisbane",36,8
+2020-08-16,"Newcastle","Manly",26,24
+2020-08-16,"Wests Tigers","Canterbury",29,28
+2020-08-20,"Parramatta","Melbourne",14,0
+2020-08-21,"Penrith","Cronulla",38,12
+2020-08-21,"Brisbane","St Geo Illa",24,28
+2020-08-22,"Gold Coast","Canberra",16,36
+2020-08-22,"Wests Tigers","Sydney",16,38
+2020-08-22,"South Sydney","Manly",56,16
+2020-08-23,"Canterbury","Warriors",14,20
+2020-08-23,"Newcastle","North Qld",12,0
+2020-08-27,"Parramatta","South Sydney",0,38
+2020-08-28,"St Geo Illa","Gold Coast",10,14
+2020-08-28,"Sydney","Brisbane",58,12
+2020-08-29,"Warriors","Newcastle",36,6
+2020-08-29,"Cronulla","North Qld",28,12
+2020-08-29,"Penrith","Wests Tigers",30,6
+2020-08-30,"Melbourne","Manly",30,6
+2020-08-30,"Canberra","Canterbury",34,20
+2020-09-03,"Brisbane","Penrith",12,25
+2020-09-04,"Newcastle","Cronulla",38,10
+2020-09-04,"South Sydney","Melbourne",16,22
+2020-09-05,"Canterbury","Gold Coast",14,18
+2020-09-05,"Manly","Wests Tigers",32,34
+2020-09-05,"Canberra","Sydney",6,18
+2020-09-06,"Warriors","Parramatta",18,24
+2020-09-06,"North Qld","St Geo Illa",23,22
+2020-09-10,"Wests Tigers","South Sydney",24,26
+2020-09-11,"Canterbury","Manly",20,32
+2020-09-11,"Penrith","Parramatta",20,2
+2020-09-12,"St Geo Illa","Canberra",8,37
+2020-09-12,"Gold Coast","Brisbane",18,6
+2020-09-12,"Sydney","Newcastle",42,12
+2020-09-13,"Melbourne","North Qld",36,20
+2020-09-13,"Cronulla","Warriors",22,14
+2020-09-17,"South Sydney","Canterbury",16,26
+2020-09-18,"North Qld","Penrith",12,32
+2020-09-18,"Parramatta","Brisbane",26,12
+2020-09-19,"Manly","Gold Coast",24,42
+2020-09-19,"Melbourne","Wests Tigers",50,22
+2020-09-19,"Sydney","Cronulla",34,18
+2020-09-20,"Canberra","Warriors",26,14
+2020-09-20,"Newcastle","St Geo Illa",42,18
+2020-09-24,"Brisbane","North Qld",16,32
+2020-09-25,"Gold Coast","Newcastle",36,6
+2020-09-25,"South Sydney","Sydney",60,8
+2020-09-26,"Canterbury","Penrith",0,42
+2020-09-26,"Cronulla","Canberra",28,38
+2020-09-26,"Wests Tigers","Parramatta",24,28
+2020-09-27,"Warriors","Manly",40,28
+2020-09-27,"St Geo Illa","Melbourne",30,22
+2020-10-02,"Penrith","Sydney",29,28
+2020-10-03,"Canberra","Cronulla",32,20
+2020-10-03,"Melbourne","Parramatta",36,24
+2020-10-04,"South Sydney","Newcastle",46,20
+2020-10-09,"Sydney","Canberra",18,22
+2020-10-10,"Parramatta","South Sydney",24,38
+2020-10-16,"Melbourne","Canberra",30,10
+2020-10-17,"Penrith","South Sydney",20,16
+2020-10-25,"Penrith","Melbourne",20,26
+2021-03-11,"Melbourne","South Sydney",26,18
+2021-03-12,"Newcastle","Canterbury",32,16
+2021-03-12,"Brisbane","Parramatta",16,24
+2021-03-13,"Warriors","Gold Coast",19,6
+2021-03-13,"Sydney","Manly",46,4
+2021-03-13,"Penrith","North Qld",24,0
+2021-03-14,"Canberra","Wests Tigers",30,12
+2021-03-14,"St Geo Illa","Cronulla",18,32
+2021-03-18,"Parramatta","Melbourne",16,12
+2021-03-19,"Warriors","Newcastle",16,20
+2021-03-19,"Gold Coast","Brisbane",28,16
+2021-03-20,"Canterbury","Penrith",0,28
+2021-03-20,"Manly","South Sydney",12,26
+2021-03-20,"North Qld","St Geo Illa",18,25
+2021-03-21,"Wests Tigers","Sydney",6,40
+2021-03-21,"Cronulla","Canberra",10,12
+2021-03-25,"Penrith","Melbourne",12,10
+2021-03-26,"St Geo Illa","Manly",38,12
+2021-03-26,"South Sydney","Sydney",26,16
+2021-03-27,"Canberra","Warriors",31,34
+2021-03-27,"Brisbane","Canterbury",24,0
+2021-03-27,"Parramatta","Cronulla",28,4
+2021-03-28,"Newcastle","Wests Tigers",20,24
+2021-03-28,"North Qld","Gold Coast",8,44
+2021-04-01,"Manly","Penrith",6,46
+2021-04-02,"Canterbury","South Sydney",0,38
+2021-04-02,"Melbourne","Brisbane",40,6
+2021-04-03,"Cronulla","North Qld",48,10
+2021-04-03,"Gold Coast","Canberra",4,20
+2021-04-04,"Newcastle","St Geo Illa",13,22
+2021-04-04,"Sydney","Warriors",32,12
+2021-04-05,"Wests Tigers","Parramatta",22,36
+2021-04-08,"South Sydney","Brisbane",35,6
+2021-04-09,"Warriors","Manly",12,13
+2021-04-09,"Penrith","Canberra",30,10
+2021-04-10,"Gold Coast","Newcastle",42,16
+2021-04-10,"Canterbury","Melbourne",18,52
+2021-04-10,"Sydney","Cronulla",26,18
+2021-04-11,"Wests Tigers","North Qld",30,34
+2021-04-11,"Parramatta","St Geo Illa",12,26
+2021-04-15,"Brisbane","Penrith",12,20
+2021-04-16,"Newcastle","Cronulla",26,22
+2021-04-16,"Melbourne","Sydney",20,4
+2021-04-17,"Manly","Gold Coast",36,0
+2021-04-17,"South Sydney","Wests Tigers",18,14
+2021-04-17,"Canberra","Parramatta",10,35
+2021-04-18,"St Geo Illa","Warriors",14,20
+2021-04-18,"North Qld","Canterbury",30,18
+2021-04-22,"Penrith","Newcastle",24,6
+2021-04-23,"Gold Coast","South Sydney",30,40
+2021-04-23,"Parramatta","Brisbane",46,6
+2021-04-24,"Cronulla","Canterbury",12,18
+2021-04-24,"North Qld","Canberra",26,24
+2021-04-25,"Wests Tigers","Manly",6,40
+2021-04-25,"Sydney","St Geo Illa",34,10
+2021-04-25,"Melbourne","Warriors",42,20
+2021-04-29,"Canberra","South Sydney",20,34
+2021-04-30,"Melbourne","Cronulla",40,14
+2021-04-30,"Brisbane","Gold Coast",36,28
+2021-05-01,"Penrith","Manly",28,16
+2021-05-01,"Canterbury","Parramatta",10,32
+2021-05-01,"Newcastle","Sydney",4,38
+2021-05-02,"Warriors","North Qld",24,20
+2021-05-02,"St Geo Illa","Wests Tigers",8,16
+2021-05-06,"South Sydney","Melbourne",0,50
+2021-05-07,"Penrith","Cronulla",48,0
+2021-05-07,"Parramatta","Sydney",31,18
+2021-05-08,"Canberra","Newcastle",16,24
+2021-05-08,"Wests Tigers","Gold Coast",28,36
+2021-05-08,"North Qld","Brisbane",19,18
+2021-05-09,"Manly","Warriors",38,32
+2021-05-09,"St Geo Illa","Canterbury",32,12
+2021-05-14,"Wests Tigers","Newcastle",36,18
+2021-05-14,"Manly","Brisbane",50,6
+2021-05-15,"Canterbury","Canberra",18,20
+2021-05-15,"Cronulla","South Sydney",22,32
+2021-05-15,"Sydney","North Qld",30,16
+2021-05-16,"Warriors","Parramatta",18,34
+2021-05-16,"Melbourne","St Geo Illa",44,18
+2021-05-16,"Gold Coast","Penrith",12,48
+2021-05-20,"North Qld","Newcastle",36,20
+2021-05-21,"Warriors","Wests Tigers",30,26
+2021-05-21,"Cronulla","St Geo Illa",13,12
+2021-05-22,"Gold Coast","Canterbury",30,20
+2021-05-22,"Sydney","Brisbane",16,34
+2021-05-22,"Canberra","Melbourne",10,34
+2021-05-23,"South Sydney","Penrith",12,56
+2021-05-23,"Parramatta","Manly",6,28
+2021-05-27,"Brisbane","Melbourne",12,40
+2021-05-28,"North Qld","Warriors",29,28
+2021-05-28,"Wests Tigers","St Geo Illa",34,18
+2021-05-29,"Penrith","Canterbury",30,4
+2021-05-29,"South Sydney","Parramatta",38,20
+2021-05-29,"Sydney","Canberra",44,16
+2021-05-30,"Cronulla","Gold Coast",38,10
+2021-05-30,"Newcastle","Manly",18,10
+2021-06-03,"St Geo Illa","Brisbane",52,24
+2021-06-04,"Wests Tigers","Penrith",26,6
+2021-06-05,"Melbourne","Gold Coast",20,14
+2021-06-06,"Newcastle","Parramatta",4,40
+2021-06-11,"Manly","North Qld",50,18
+2021-06-11,"Cronulla","Penrith",19,18
+2021-06-12,"Gold Coast","Sydney",34,35
+2021-06-12,"South Sydney","Newcastle",24,10
+2021-06-12,"Canberra","Brisbane",38,16
+2021-06-13,"Warriors","Melbourne",16,42
+2021-06-13,"Parramatta","Wests Tigers",40,12
+2021-06-14,"Canterbury","St Geo Illa",28,6
+2021-06-17,"Brisbane","South Sydney",0,46
+2021-06-18,"North Qld","Cronulla",24,26
+2021-06-18,"Penrith","Sydney",38,12
+2021-06-19,"Newcastle","Warriors",10,6
+2021-06-19,"St Geo Illa","Canberra",22,20
+2021-06-19,"Melbourne","Wests Tigers",66,16
+2021-06-20,"Parramatta","Canterbury",36,10
+2021-06-20,"Gold Coast","Manly",24,56
+2021-07-01,"Sydney","Melbourne",0,46
+2021-07-02,"Warriors","St Geo Illa",18,19
+2021-07-02,"Penrith","Parramatta",13,12
+2021-07-03,"Canterbury","Manly",0,66
+2021-07-03,"Canberra","Gold Coast",6,44
+2021-07-03,"Newcastle","North Qld",38,0
+2021-07-04,"Brisbane","Cronulla",26,18
+2021-07-04,"Wests Tigers","South Sydney",22,38
+2021-07-08,"Manly","Canberra",16,30
+2021-07-09,"South Sydney","North Qld",46,18
+2021-07-10,"Canterbury","Sydney",16,22
+2021-07-11,"Cronulla","Warriors",20,12
+2021-07-16,"Gold Coast","Parramatta",8,26
+2021-07-16,"Manly","St Geo Illa",32,18
+2021-07-17,"North Qld","Sydney",18,34
+2021-07-17,"Canberra","Cronulla",34,18
+2021-07-17,"Melbourne","Newcastle",48,4
+2021-07-18,"Warriors","Penrith",16,30
+2021-07-18,"Brisbane","Wests Tigers",24,42
+2021-07-18,"South Sydney","Canterbury",32,24
+2021-07-22,"Parramatta","Canberra",10,12
+2021-07-23,"Sydney","Newcastle",28,8
+2021-07-23,"North Qld","Melbourne",16,20
+2021-07-24,"South Sydney","Warriors",60,22
+2021-07-24,"Manly","Wests Tigers",44,24
+2021-07-24,"Penrith","Brisbane",18,12
+2021-07-25,"St Geo Illa","Gold Coast",10,32
+2021-07-25,"Canterbury","Cronulla",24,44
+2021-07-29,"Sydney","Parramatta",28,0
+2021-07-30,"Wests Tigers","Warriors",16,18
+2021-07-30,"Brisbane","North Qld",37,18
+2021-08-01,"Newcastle","Canberra",34,24
+2021-08-01,"Melbourne","Penrith",37,10
+2021-08-01,"St Geo Illa","South Sydney",14,50
+2021-08-02,"Canterbury","Gold Coast",6,34
+2021-08-02,"Cronulla","Manly",22,40
+2021-08-05,"Newcastle","Brisbane",28,20
+2021-08-06,"Canberra","St Geo Illa",20,12
+2021-08-06,"Parramatta","South Sydney",12,40
+2021-08-07,"Warriors","Cronulla",18,16
+2021-08-07,"Sydney","Penrith",14,20
+2021-08-07,"Manly","Melbourne",18,28
+2021-08-08,"Canterbury","Wests Tigers",16,28
+2021-08-08,"Gold Coast","North Qld",36,14
+2021-08-12,"Melbourne","Canberra",26,16
+2021-08-13,"St Geo Illa","Penrith",16,34
+2021-08-13,"Brisbane","Sydney",20,21
+2021-08-14,"South Sydney","Gold Coast",36,6
+2021-08-14,"North Qld","Wests Tigers",16,24
+2021-08-14,"Manly","Parramatta",56,10
+2021-08-15,"Warriors","Canterbury",24,10
+2021-08-15,"Cronulla","Newcastle",14,16
+2021-08-19,"Gold Coast","Melbourne",20,34
+2021-08-20,"Canberra","Manly",18,19
+2021-08-20,"Penrith","South Sydney",25,12
+2021-08-21,"Wests Tigers","Cronulla",20,50
+2021-08-21,"Canterbury","Newcastle",16,22
+2021-08-21,"Parramatta","North Qld",32,16
+2021-08-22,"St Geo Illa","Sydney",22,40
+2021-08-22,"Brisbane","Warriors",24,22
+2021-08-26,"Newcastle","Gold Coast",15,14
+2021-08-27,"Warriors","Canberra",16,28
+2021-08-27,"Sydney","South Sydney",12,54
+2021-08-28,"St Geo Illa","North Qld",26,38
+2021-08-28,"Cronulla","Brisbane",24,16
+2021-08-28,"Melbourne","Parramatta",10,22
+2021-08-29,"Manly","Canterbury",36,18
+2021-08-29,"Penrith","Wests Tigers",30,16
+2021-09-02,"Canberra","Sydney",16,40
+2021-09-03,"Cronulla","Melbourne",16,28
+2021-09-03,"Parramatta","Penrith",6,40
+2021-09-04,"Brisbane","Newcastle",35,22
+2021-09-04,"North Qld","Manly",18,46
+2021-09-04,"South Sydney","St Geo Illa",20,16
+2021-09-05,"Gold Coast","Warriors",44,0
+2021-09-05,"Wests Tigers","Canterbury",0,38
+2021-09-10,"Melbourne","Manly",40,12
+2021-09-11,"Sydney","Gold Coast",25,24
+2021-09-11,"Penrith","South Sydney",10,16
+2021-09-12,"Parramatta","Newcastle",28,20
+2021-09-17,"Manly","Sydney",42,6
+2021-09-18,"Penrith","Parramatta",8,6
+2021-09-24,"South Sydney","Manly",36,16
+2021-09-25,"Melbourne","Penrith",6,10
+2021-10-03,"Penrith","South Sydney",14,12
+2022-03-10,"Penrith","Manly",28,6
+2022-03-11,"Canberra","Cronulla",24,19
+2022-03-11,"Brisbane","South Sydney",11,4
+2022-03-12,"Sydney","Newcastle",6,20
+2022-03-12,"Warriors","St Geo Illa",16,28
+2022-03-12,"Wests Tigers","Melbourne",16,26
+2022-03-13,"Parramatta","Gold Coast",32,28
+2022-03-13,"North Qld","Canterbury",4,6
+2022-03-17,"Melbourne","South Sydney",15,14
+2022-03-18,"St Geo Illa","Penrith",16,20
+2022-03-18,"Sydney","Manly",26,12
+2022-03-19,"Gold Coast","Warriors",20,18
+2022-03-19,"Cronulla","Parramatta",18,16
+2022-03-19,"North Qld","Canberra",26,6
+2022-03-20,"Newcastle","Wests Tigers",26,4
+2022-03-20,"Canterbury","Brisbane",10,16
+2022-03-24,"St Geo Illa","Cronulla",12,36
+2022-03-25,"Wests Tigers","Warriors",12,16
+2022-03-25,"South Sydney","Sydney",28,16
+2022-03-26,"Penrith","Newcastle",38,20
+2022-03-26,"Melbourne","Parramatta",24,28
+2022-03-26,"Canberra","Gold Coast",24,22
+2022-03-27,"Brisbane","North Qld",12,38
+2022-03-27,"Manly","Canterbury",13,12
+2022-03-31,"Gold Coast","Wests Tigers",8,6
+2022-04-01,"Cronulla","Newcastle",18,0
+2022-04-01,"Penrith","South Sydney",26,12
+2022-04-02,"Warriors","Brisbane",20,6
+2022-04-02,"Manly","Canberra",25,6
+2022-04-02,"North Qld","Sydney",4,28
+2022-04-03,"Melbourne","Canterbury",44,0
+2022-04-03,"Parramatta","St Geo Illa",48,14
+2022-04-07,"Newcastle","Manly",6,30
+2022-04-08,"Warriors","North Qld",25,24
+2022-04-08,"Brisbane","Sydney",20,24
+2022-04-09,"Canberra","Melbourne",16,30
+2022-04-09,"South Sydney","St Geo Illa",24,12
+2022-04-09,"Gold Coast","Parramatta",20,26
+2022-04-10,"Cronulla","Wests Tigers",30,4
+2022-04-10,"Canterbury","Penrith",12,32
+2022-04-14,"Canberra","North Qld",12,18
+2022-04-15,"South Sydney","Canterbury",36,16
+2022-04-15,"Penrith","Brisbane",40,12
+2022-04-16,"Manly","Gold Coast",26,18
+2022-04-16,"Melbourne","Cronulla",34,18
+2022-04-17,"Sydney","Warriors",22,14
+2022-04-17,"St Geo Illa","Newcastle",21,16
+2022-04-18,"Parramatta","Wests Tigers",20,21
+2022-04-21,"Cronulla","Manly",34,22
+2022-04-22,"Brisbane","Canterbury",34,14
+2022-04-23,"North Qld","Gold Coast",30,4
+2022-04-23,"Wests Tigers","South Sydney",23,22
+2022-04-24,"Newcastle","Parramatta",2,39
+2022-04-24,"Penrith","Canberra",36,6
+2022-04-25,"St Geo Illa","Sydney",14,12
+2022-04-25,"Melbourne","Warriors",70,10
+2022-04-28,"Brisbane","Cronulla",16,7
+2022-04-29,"Gold Coast","Penrith",4,18
+2022-04-29,"South Sydney","Manly",40,22
+2022-04-30,"Warriors","Canberra",21,20
+2022-04-30,"Canterbury","Sydney",16,12
+2022-04-30,"Parramatta","North Qld",4,35
+2022-05-01,"Newcastle","Melbourne",2,50
+2022-05-01,"St Geo Illa","Wests Tigers",12,6
+2022-05-05,"South Sydney","Brisbane",12,32
+2022-05-06,"Canberra","Canterbury",14,4
+2022-05-06,"Penrith","Parramatta",20,22
+2022-05-07,"Manly","Wests Tigers",36,22
+2022-05-07,"Sydney","Gold Coast",44,16
+2022-05-07,"North Qld","Newcastle",36,16
+2022-05-08,"Melbourne","St Geo Illa",42,6
+2022-05-08,"Cronulla","Warriors",29,10
+2022-05-13,"Canterbury","Newcastle",6,16
+2022-05-13,"Manly","Brisbane",0,38
+2022-05-14,"Warriors","South Sydney",30,32
+2022-05-14,"Gold Coast","St Geo Illa",20,16
+2022-05-14,"Melbourne","Penrith",6,32
+2022-05-15,"Cronulla","Canberra",10,30
+2022-05-15,"Sydney","Parramatta",31,24
+2022-05-15,"Wests Tigers","North Qld",12,36
+2022-05-19,"Newcastle","Brisbane",12,36
+2022-05-20,"Wests Tigers","Canterbury",36,22
+2022-05-20,"Parramatta","Manly",22,20
+2022-05-21,"St Geo Illa","Warriors",24,18
+2022-05-21,"North Qld","Melbourne",36,6
+2022-05-21,"Sydney","Penrith",12,32
+2022-05-22,"South Sydney","Canberra",12,32
+2022-05-22,"Gold Coast","Cronulla",18,25
+2022-05-26,"Melbourne","Manly",28,8
+2022-05-27,"Penrith","North Qld",22,0
+2022-05-27,"Brisbane","Gold Coast",35,24
+2022-05-28,"Warriors","Newcastle",16,24
+2022-05-28,"South Sydney","Wests Tigers",44,18
+2022-05-28,"Cronulla","Sydney",16,36
+2022-05-29,"Canterbury","St Geo Illa",24,34
+2022-05-29,"Canberra","Parramatta",20,28
+2022-06-02,"Gold Coast","North Qld",6,32
+2022-06-03,"Penrith","Canterbury",30,18
+2022-06-04,"Manly","Warriors",44,12
+2022-06-05,"Canberra","Sydney",22,16
+2022-06-10,"North Qld","St Geo Illa",31,12
+2022-06-11,"Gold Coast","South Sydney",16,30
+2022-06-11,"Sydney","Melbourne",18,26
+2022-06-11,"Brisbane","Canberra",24,18
+2022-06-12,"Wests Tigers","Manly",4,30
+2022-06-12,"Newcastle","Penrith",6,42
+2022-06-12,"Warriors","Cronulla",16,38
+2022-06-13,"Canterbury","Parramatta",34,4
+2022-06-16,"St Geo Illa","South Sydney",32,12
+2022-06-17,"Manly","North Qld",26,28
+2022-06-17,"Melbourne","Brisbane",32,20
+2022-06-18,"Cronulla","Gold Coast",18,10
+2022-06-18,"Warriors","Penrith",6,40
+2022-06-18,"Parramatta","Sydney",26,16
+2022-06-19,"Canberra","Newcastle",20,18
+2022-06-19,"Canterbury","Wests Tigers",36,12
+2022-06-30,"Manly","Melbourne",36,30
+2022-07-01,"Newcastle","Gold Coast",38,12
+2022-07-01,"Penrith","Sydney",26,18
+2022-07-02,"Canterbury","Cronulla",6,18
+2022-07-02,"North Qld","Brisbane",40,26
+2022-07-02,"South Sydney","Parramatta",30,12
+2022-07-03,"Warriors","Wests Tigers",22,2
+2022-07-03,"St Geo Illa","Canberra",12,10
+2022-07-07,"Cronulla","Melbourne",28,6
+2022-07-08,"Newcastle","South Sydney",28,40
+2022-07-09,"Wests Tigers","Parramatta",20,28
+2022-07-10,"Brisbane","St Geo Illa",32,18
+2022-07-15,"North Qld","Cronulla",12,26
+2022-07-15,"Parramatta","Warriors",28,18
+2022-07-16,"Sydney","St Geo Illa",54,26
+2022-07-16,"Manly","Newcastle",42,12
+2022-07-16,"Gold Coast","Brisbane",12,16
+2022-07-17,"Wests Tigers","Penrith",16,18
+2022-07-17,"Melbourne","Canberra",16,20
+2022-07-17,"Canterbury","South Sydney",28,36
+2022-07-21,"Parramatta","Brisbane",14,36
+2022-07-22,"St Geo Illa","Manly",20,6
+2022-07-22,"Newcastle","Sydney",12,42
+2022-07-23,"Canberra","Warriors",26,14
+2022-07-23,"Penrith","Cronulla",20,10
+2022-07-23,"South Sydney","Melbourne",24,12
+2022-07-24,"Canterbury","Gold Coast",36,26
+2022-07-24,"North Qld","Wests Tigers",27,26
+2022-07-28,"Manly","Sydney",10,20
+2022-07-29,"Warriors","Melbourne",12,24
+2022-07-29,"Parramatta","Penrith",34,10
+2022-07-30,"Gold Coast","Canberra",24,36
+2022-07-30,"Cronulla","South Sydney",21,20
+2022-07-30,"Brisbane","Wests Tigers",18,32
+2022-07-31,"Newcastle","Canterbury",10,24
+2022-07-31,"St Geo Illa","North Qld",8,34
+2022-08-04,"Sydney","Brisbane",34,16
+2022-08-05,"Melbourne","Gold Coast",32,14
+2022-08-05,"Manly","Parramatta",20,36
+2022-08-06,"South Sydney","Warriors",48,10
+2022-08-06,"Canberra","Penrith",6,26
+2022-08-06,"Cronulla","St Geo Illa",24,18
+2022-08-07,"Canterbury","North Qld",14,28
+2022-08-07,"Wests Tigers","Newcastle",10,14
+2022-08-11,"Penrith","Melbourne",0,16
+2022-08-12,"Warriors","Canterbury",42,18
+2022-08-12,"Parramatta","South Sydney",0,26
+2022-08-13,"Sydney","North Qld",32,18
+2022-08-13,"Wests Tigers","Cronulla",12,36
+2022-08-13,"Brisbane","Newcastle",28,10
+2022-08-14,"Canberra","St Geo Illa",24,22
+2022-08-14,"Gold Coast","Manly",44,24
+2022-08-18,"South Sydney","Penrith",22,26
+2022-08-19,"North Qld","Warriors",48,4
+2022-08-19,"Brisbane","Melbourne",12,60
+2022-08-20,"Parramatta","Canterbury",42,6
+2022-08-20,"Manly","Cronulla",6,40
+2022-08-20,"Sydney","Wests Tigers",72,6
+2022-08-21,"St Geo Illa","Gold Coast",46,26
+2022-08-21,"Newcastle","Canberra",22,28
+2022-08-25,"Brisbane","Parramatta",6,53
+2022-08-26,"Penrith","Warriors",46,12
+2022-08-26,"Melbourne","Sydney",14,18
+2022-08-27,"Canberra","Manly",48,6
+2022-08-27,"Cronulla","Canterbury",16,0
+2022-08-27,"South Sydney","North Qld",20,10
+2022-08-28,"Wests Tigers","St Geo Illa",22,24
+2022-08-28,"Gold Coast","Newcastle",36,26
+2022-09-01,"Parramatta","Melbourne",22,14
+2022-09-02,"Canterbury","Manly",21,20
+2022-09-02,"Sydney","South Sydney",26,16
+2022-09-03,"Warriors","Gold Coast",26,27
+2022-09-03,"St Geo Illa","Brisbane",22,12
+2022-09-03,"North Qld","Penrith",38,8
+2022-09-04,"Newcastle","Cronulla",16,38
+2022-09-04,"Wests Tigers","Canberra",10,56
+2022-09-09,"Penrith","Parramatta",27,8
+2022-09-10,"Melbourne","Canberra",20,28
+2022-09-10,"Cronulla","North Qld",30,32
+2022-09-11,"Sydney","South Sydney",14,30
+2022-09-16,"Parramatta","Canberra",40,4
+2022-09-17,"Cronulla","South Sydney",12,38
+2022-09-23,"North Qld","Parramatta",20,24
+2022-09-24,"Penrith","South Sydney",32,12
+2022-10-02,"Penrith","Parramatta",28,12
+2023-03-02,"Parramatta","Melbourne",12,16
+2023-03-03,"Warriors","Newcastle",20,12
+2023-03-03,"Penrith","Brisbane",12,13
+2023-03-04,"Manly","Canterbury",31,6
+2023-03-04,"North Qld","Canberra",19,18
+2023-03-04,"Cronulla","South Sydney",18,27
+2023-03-05,"Dolphins","Sydney",28,18
+2023-03-05,"Wests Tigers","Gold Coast",10,22
+2023-03-09,"Penrith","South Sydney",16,10
+2023-03-10,"Parramatta","Cronulla",26,30
+2023-03-10,"Brisbane","North Qld",28,16
+2023-03-11,"Sydney","Warriors",20,12
+2023-03-11,"Dolphins","Canberra",20,14
+2023-03-11,"Melbourne","Canterbury",12,26
+2023-03-12,"Wests Tigers","Newcastle",12,14
+2023-03-12,"St Geo Illa","Gold Coast",32,18
+2023-03-16,"Manly","Parramatta",34,30
+2023-03-17,"Newcastle","Dolphins",20,36
+2023-03-17,"Sydney","South Sydney",20,18
+2023-03-18,"Gold Coast","Melbourne",38,34
+2023-03-18,"North Qld","Warriors",12,26
+2023-03-18,"Brisbane","St Geo Illa",40,18
+2023-03-19,"Canterbury","Wests Tigers",26,22
+2023-03-19,"Canberra","Cronulla",24,20
+2023-03-23,"Parramatta","Penrith",17,16
+2023-03-24,"Melbourne","Wests Tigers",24,12
+2023-03-24,"Dolphins","Brisbane",12,18
+2023-03-25,"North Qld","Gold Coast",24,12
+2023-03-25,"South Sydney","Manly",13,12
+2023-03-26,"Warriors","Canterbury",16,14
+2023-03-26,"Newcastle","Canberra",24,14
+2023-03-26,"St Geo Illa","Cronulla",8,40
+2023-03-30,"Sydney","Parramatta",28,20
+2023-03-31,"Canberra","Penrith",12,53
+2023-03-31,"South Sydney","Melbourne",10,18
+2023-04-01,"Manly","Newcastle",32,32
+2023-04-01,"St Geo Illa","Dolphins",38,12
+2023-04-01,"Brisbane","Wests Tigers",46,12
+2023-04-02,"Cronulla","Warriors",30,32
+2023-04-02,"Canterbury","North Qld",15,14
+2023-04-06,"Melbourne","Sydney",28,8
+2023-04-07,"Canterbury","South Sydney",16,50
+2023-04-07,"North Qld","Dolphins",22,32
+2023-04-08,"Penrith","Manly",44,12
+2023-04-08,"Brisbane","Canberra",14,20
+2023-04-09,"Gold Coast","St Geo Illa",20,18
+2023-04-09,"Newcastle","Warriors",34,24
+2023-04-10,"Wests Tigers","Parramatta",22,28
+2023-04-13,"Dolphins","South Sydney",14,36
+2023-04-14,"Cronulla","Sydney",22,12
+2023-04-14,"Manly","Melbourne",18,8
+2023-04-15,"Warriors","North Qld",22,14
+2023-04-15,"Newcastle","Penrith",15,16
+2023-04-15,"Gold Coast","Brisbane",26,43
+2023-04-16,"Canberra","St Geo Illa",20,14
+2023-04-16,"Parramatta","Canterbury",30,4
+2023-04-20,"South Sydney","Penrith",20,18
+2023-04-21,"Parramatta","Brisbane",16,26
+2023-04-22,"Canterbury","Cronulla",20,33
+2023-04-22,"North Qld","Newcastle",18,16
+2023-04-23,"Dolphins","Gold Coast",28,26
+2023-04-23,"Wests Tigers","Manly",16,22
+2023-04-25,"Sydney","St Geo Illa",27,26
+2023-04-25,"Melbourne","Warriors",30,22
+2023-04-27,"Cronulla","North Qld",44,6
+2023-04-28,"Parramatta","Newcastle",43,12
+2023-04-28,"Brisbane","South Sydney",6,32
+2023-04-29,"Canberra","Dolphins",31,30
+2023-04-29,"Manly","Gold Coast",10,26
+2023-04-29,"Penrith","Wests Tigers",8,12
+2023-04-30,"Warriors","Sydney",0,14
+2023-04-30,"St Geo Illa","Canterbury",16,18
+2023-05-05,"Canterbury","Canberra",30,34
+2023-05-05,"Manly","Brisbane",6,32
+2023-05-06,"Warriors","Penrith",6,18
+2023-05-06,"Cronulla","Dolphins",16,36
+2023-05-06,"Melbourne","South Sydney",12,28
+2023-05-07,"Wests Tigers","St Geo Illa",18,16
+2023-05-07,"Sydney","North Qld",6,20
+2023-05-07,"Gold Coast","Parramatta",26,24
+2023-05-11,"Melbourne","Brisbane",24,16
+2023-05-12,"Canterbury","Warriors",12,24
+2023-05-12,"Penrith","Sydney",48,4
+2023-05-13,"South Sydney","Wests Tigers",20,0
+2023-05-13,"North Qld","St Geo Illa",42,22
+2023-05-13,"Canberra","Parramatta",26,18
+2023-05-14,"Newcastle","Gold Coast",46,26
+2023-05-14,"Manly","Cronulla",14,20
+2023-05-18,"Brisbane","Penrith",4,15
+2023-05-19,"St Geo Illa","Sydney",24,22
+2023-05-19,"South Sydney","Parramatta",16,36
+2023-05-20,"Cronulla","Newcastle",26,6
+2023-05-20,"Wests Tigers","North Qld",66,18
+2023-05-20,"Dolphins","Melbourne",16,24
+2023-05-21,"Canterbury","Gold Coast",20,18
+2023-05-21,"Canberra","Manly",14,42
+2023-05-25,"Dolphins","St Geo Illa",26,12
+2023-05-26,"Parramatta","North Qld",24,16
+2023-05-27,"Warriors","Brisbane",22,26
+2023-05-27,"South Sydney","Canberra",26,33
+2023-05-28,"Newcastle","Manly",28,18
+2023-06-02,"Wests Tigers","Canberra",19,20
+2023-06-03,"Warriors","Dolphins",30,8
+2023-06-03,"Gold Coast","South Sydney",28,46
+2023-06-03,"Cronulla","Brisbane",12,20
+2023-06-04,"Sydney","Canterbury",25,24
+2023-06-04,"North Qld","Melbourne",45,20
+2023-06-04,"Penrith","St Geo Illa",26,18
+2023-06-08,"Gold Coast","Wests Tigers",28,12
+2023-06-09,"Canberra","Warriors",14,36
+2023-06-09,"Manly","Dolphins",58,18
+2023-06-10,"St Geo Illa","South Sydney",36,30
+2023-06-10,"Brisbane","Newcastle",24,20
+2023-06-10,"Sydney","Penrith",6,30
+2023-06-11,"Melbourne","Cronulla",54,10
+2023-06-12,"Canterbury","Parramatta",12,34
+2023-06-16,"North Qld","Penrith",27,23
+2023-06-17,"Newcastle","Sydney",16,18
+2023-06-17,"Parramatta","Manly",34,4
+2023-06-17,"Wests Tigers","Melbourne",6,28
+2023-06-18,"Cronulla","Canterbury",48,10
+2023-06-23,"St Geo Illa","Warriors",18,48
+2023-06-24,"Dolphins","Parramatta",20,48
+2023-06-24,"Penrith","Newcastle",20,12
+2023-06-24,"Melbourne","Manly",24,6
+2023-06-25,"Brisbane","Gold Coast",12,18
+2023-06-25,"South Sydney","North Qld",6,31
+2023-06-25,"Sydney","Canberra",18,20
+2023-06-29,"Cronulla","St Geo Illa",52,16
+2023-06-30,"Warriors","South Sydney",6,28
+2023-06-30,"Melbourne","Penrith",16,34
+2023-07-01,"Canberra","Gold Coast",26,22
+2023-07-01,"North Qld","Wests Tigers",74,0
+2023-07-01,"Brisbane","Dolphins",24,16
+2023-07-02,"Canterbury","Newcastle",0,66
+2023-07-02,"Manly","Sydney",18,16
+2023-07-06,"Wests Tigers","Cronulla",12,36
+2023-07-07,"St Geo Illa","Canberra",26,36
+2023-07-08,"Parramatta","Warriors",10,46
+2023-07-08,"South Sydney","Canterbury",32,36
+2023-07-09,"Gold Coast","Dolphins",21,23
+2023-07-14,"Newcastle","Wests Tigers",34,18
+2023-07-15,"Canterbury","Brisbane",24,44
+2023-07-15,"Manly","North Qld",8,19
+2023-07-15,"Sydney","Melbourne",16,30
+2023-07-16,"Warriors","Cronulla",44,12
+2023-07-16,"Dolphins","Penrith",14,24
+2023-07-16,"Parramatta","Gold Coast",25,24
+2023-07-20,"St Geo Illa","Wests Tigers",18,14
+2023-07-21,"Warriors","Canberra",21,20
+2023-07-21,"South Sydney","Brisbane",20,36
+2023-07-22,"Gold Coast","Sydney",18,36
+2023-07-22,"Newcastle","Melbourne",26,18
+2023-07-22,"North Qld","Parramatta",24,16
+2023-07-23,"Penrith","Canterbury",44,18
+2023-07-23,"Cronulla","Manly",26,30
+2023-07-27,"Brisbane","Sydney",32,10
+2023-07-28,"Wests Tigers","South Sydney",18,32
+2023-07-28,"Melbourne","Parramatta",46,16
+2023-07-29,"Canberra","Newcastle",6,28
+2023-07-29,"St Geo Illa","Manly",18,24
+2023-07-29,"Penrith","Cronulla",28,0
+2023-07-30,"Canterbury","Dolphins",23,22
+2023-07-30,"Gold Coast","North Qld",22,13
+2023-08-03,"Sydney","Manly",26,16
+2023-08-04,"Gold Coast","Warriors",18,28
+2023-08-04,"Penrith","Melbourne",26,6
+2023-08-05,"North Qld","Brisbane",14,30
+2023-08-05,"Dolphins","Newcastle",28,30
+2023-08-05,"South Sydney","Cronulla",16,26
+2023-08-06,"Parramatta","St Geo Illa",26,20
+2023-08-06,"Canberra","Wests Tigers",22,18
+2023-08-10,"Manly","Penrith",12,24
+2023-08-11,"Cronulla","Gold Coast",36,6
+2023-08-11,"Brisbane","Parramatta",54,10
+2023-08-12,"South Sydney","St Geo Illa",26,14
+2023-08-12,"Wests Tigers","Warriors",22,30
+2023-08-12,"Sydney","Dolphins",30,14
+2023-08-13,"Melbourne","Canberra",48,2
+2023-08-13,"Newcastle","Canterbury",42,6
+2023-08-17,"North Qld","Cronulla",12,32
+2023-08-18,"Warriors","Manly",29,22
+2023-08-18,"Parramatta","Sydney",12,34
+2023-08-19,"Wests Tigers","Dolphins",24,23
+2023-08-19,"Gold Coast","Penrith",14,40
+2023-08-19,"St Geo Illa","Melbourne",28,38
+2023-08-20,"Newcastle","South Sydney",29,10
+2023-08-20,"Canberra","Canterbury",36,24
+2023-08-24,"Penrith","Parramatta",18,32
+2023-08-25,"Warriors","St Geo Illa",18,6
+2023-08-25,"Dolphins","North Qld",10,34
+2023-08-26,"Melbourne","Gold Coast",37,16
+2023-08-26,"Sydney","Wests Tigers",32,8
+2023-08-26,"Canberra","Brisbane",18,29
+2023-08-27,"Canterbury","Manly",24,42
+2023-08-27,"Newcastle","Cronulla",32,6
+2023-08-31,"Brisbane","Melbourne",22,32
+2023-09-01,"Manly","Wests Tigers",54,12
+2023-09-01,"South Sydney","Sydney",12,26
+2023-09-02,"Dolphins","Warriors",34,10
+2023-09-02,"Penrith","North Qld",44,12
+2023-09-02,"St Geo Illa","Newcastle",12,32
+2023-09-03,"Gold Coast","Canterbury",34,30
+2023-09-03,"Cronulla","Canberra",24,6
+2023-09-08,"Brisbane","Melbourne",26,0
+2023-09-09,"Penrith","Warriors",32,6
+2023-09-09,"Cronulla","Sydney",12,13
+2023-09-10,"Newcastle","Canberra",30,28
+2023-09-15,"Melbourne","Sydney",18,13
+2023-09-16,"Warriors","Newcastle",40,10
+2023-09-22,"Penrith","Melbourne",38,4
+2023-09-23,"Brisbane","Warriors",42,12
+2023-10-01,"Penrith","Brisbane",26,24
+2024-03-02,"Manly","South Sydney",36,24
+2024-03-02,"Sydney","Brisbane",20,10
+2024-03-07,"Newcastle","Canberra",12,28
+2024-03-08,"Warriors","Cronulla",12,16
+2024-03-08,"Melbourne","Penrith",8,0
+2024-03-02,"Parramatta","Canterbury",26,8
+2024-03-02,"Gold Coast","St Geo Illa",4,28
+2024-03-03,"Dolphins","North Qld",18,43
+2024-03-14,"Brisbane","South Sydney",28,18
+2024-03-15,"Cronulla","Canterbury",25,6
+2024-03-15,"Penrith","Parramatta",26,18
+2024-03-16,"Canberra","Wests Tigers",32,12
+2024-03-16,"North Qld","Newcastle",21,20
+2024-03-16,"Melbourne","Warriors",30,26
+2024-03-17,"Manly","Sydney",21,14
+2024-03-17,"Dolphins","St Geo Illa",38,0
+2024-03-21,"Penrith","Brisbane",34,12
+2024-03-22,"Warriors","Canberra",18,10
+2024-03-22,"Sydney","South Sydney",48,6
+2024-03-23,"Canterbury","Gold Coast",32,0
+2024-03-23,"St Geo Illa","North Qld",24,46
+2024-03-23,"Wests Tigers","Cronulla",32,6
+2024-03-24,"Parramatta","Manly",28,24
+2024-03-24,"Newcastle","Melbourne",14,12
+2024-03-28,"Sydney","Penrith",16,22
+2024-03-29,"South Sydney","Canterbury",20,16
+2024-03-29,"Brisbane","North Qld",38,12
+2024-03-30,"St Geo Illa","Manly",20,12
+2024-03-30,"Gold Coast","Dolphins",14,30
+2024-03-31,"Warriors","Newcastle",20,12
+2024-03-31,"Cronulla","Canberra",36,22
+2024-04-01,"Parramatta","Wests Tigers",16,17
+2024-04-04,"Melbourne","Brisbane",34,32
+2024-04-05,"Canterbury","Sydney",30,26
+2024-04-05,"Newcastle","St Geo Illa",30,10
+2024-04-06,"South Sydney","Warriors",4,34
+2024-04-06,"Manly","Penrith",32,18
+2024-04-06,"Dolphins","Wests Tigers",26,16
+2024-04-07,"North Qld","Gold Coast",35,22
+2024-04-07,"Canberra","Parramatta",41,8
+2024-04-11,"Newcastle","Sydney",20,22
+2024-04-12,"Melbourne","Canterbury",16,14
+2024-04-12,"Brisbane","Dolphins",28,14
+2024-04-13,"Warriors","Manly",22,22
+2024-04-13,"Parramatta","North Qld",27,20
+2024-04-13,"South Sydney","Cronulla",22,34
+2024-04-14,"Wests Tigers","St Geo Illa",12,24
+2024-04-14,"Canberra","Gold Coast",21,20
+2024-04-18,"Sydney","Melbourne",12,18
+2024-04-19,"St Geo Illa","Warriors",30,12
+2024-04-19,"Parramatta","Dolphins",16,44
+2024-04-20,"Penrith","Wests Tigers",22,6
+2024-04-20,"Gold Coast","Manly",30,34
+2024-04-20,"Brisbane","Canberra",34,10
+2024-04-21,"Canterbury","Newcastle",36,12
+2024-04-21,"Cronulla","North Qld",42,6
+2024-04-25,"Warriors","Gold Coast",24,27
+2024-04-25,"St Geo Illa","Sydney",18,60
+2024-04-25,"Melbourne","South Sydney",54,20
+2024-04-26,"Manly","Parramatta",32,18
+2024-04-27,"Wests Tigers","Brisbane",10,34
+2024-04-27,"North Qld","Penrith",20,26
+2024-04-28,"Dolphins","Newcastle",14,18
+2024-04-28,"Canberra","Cronulla",0,40
+2024-05-02,"South Sydney","Penrith",12,42
+2024-05-03,"Manly","Canberra",24,26
+2024-05-03,"Brisbane","Sydney",18,40
+2024-05-04,"Canterbury","Wests Tigers",22,14
+2024-05-04,"Gold Coast","Melbourne",20,22
+2024-05-04,"North Qld","Dolphins",26,28
+2024-05-05,"Newcastle","Warriors",14,8
+2024-05-05,"Cronulla","St Geo Illa",20,10
+2024-05-09,"Dolphins","Manly",30,24
+2024-05-10,"Penrith","Canterbury",16,10
+2024-05-10,"Parramatta","Brisbane",14,30
+2024-05-11,"Wests Tigers","Newcastle",14,20
+2024-05-11,"St Geo Illa","South Sydney",28,14
+2024-05-11,"Melbourne","Cronulla",18,25
+2024-05-12,"Sydney","Warriors",38,18
+2024-05-12,"Gold Coast","North Qld",20,18
+2024-05-17,"Canberra","Canterbury",24,20
+2024-05-17,"Manly","Brisbane",12,13
+2024-05-18,"Gold Coast","Newcastle",24,28
+2024-05-18,"Cronulla","Sydney",38,30
+2024-05-18,"South Sydney","North Qld",22,28
+2024-05-19,"Warriors","Penrith",22,20
+2024-05-19,"Melbourne","Parramatta",48,16
+2024-05-19,"Wests Tigers","Dolphins",12,24
+2024-05-23,"Canterbury","St Geo Illa",44,12
+2024-05-24,"North Qld","Wests Tigers",42,28
+2024-05-24,"Manly","Melbourne",26,20
+2024-05-25,"Canberra","Sydney",16,44
+2024-05-25,"Cronulla","Penrith",0,42
+2024-05-25,"South Sydney","Parramatta",42,26
+2024-05-26,"Brisbane","Gold Coast",34,36
+2024-05-26,"Warriors","Dolphins",24,20
+2024-05-30,"Parramatta","Cronulla",34,22
+2024-05-31,"Newcastle","Canterbury",2,32
+2024-06-01,"Penrith","St Geo Illa",10,22
+2024-06-01,"Dolphins","Canberra",25,26
+2024-06-02,"Sydney","North Qld",16,18
+2024-06-07,"St Geo Illa","Wests Tigers",56,14
+2024-06-08,"Gold Coast","South Sydney",12,46
+2024-06-08,"North Qld","Warriors",12,42
+2024-06-08,"Brisbane","Cronulla",12,22
+2024-06-09,"Melbourne","Newcastle",36,28
+2024-06-09,"Penrith","Manly",32,22
+2024-06-10,"Canterbury","Parramatta",22,18
+2024-06-13,"Cronulla","Dolphins",28,30
+2024-06-14,"Canberra","North Qld",16,34
+2024-06-14,"South Sydney","Brisbane",22,12
+2024-06-15,"Wests Tigers","Gold Coast",18,10
+2024-06-15,"Warriors","Melbourne",24,38
+2024-06-15,"Parramatta","Sydney",18,28
+2024-06-16,"Manly","St Geo Illa",30,14
+2024-06-16,"Newcastle","Penrith",18,26
+2024-06-21,"Dolphins","Melbourne",24,30
+2024-06-22,"Gold Coast","Warriors",66,6
+2024-06-22,"Sydney","Canterbury",26,8
+2024-06-22,"South Sydney","Manly",14,0
+2024-06-23,"Wests Tigers","Canberra",48,24
+2024-06-28,"Canterbury","Cronulla",15,14
+2024-06-29,"Warriors","Brisbane",32,16
+2024-06-29,"Newcastle","Parramatta",34,26
+2024-06-29,"Melbourne","Canberra",16,6
+2024-06-30,"St Geo Illa","Dolphins",26,6
+2024-06-30,"Penrith","North Qld",6,16
+2024-06-30,"Sydney","Wests Tigers",40,6
+2024-07-04,"Parramatta","South Sydney",16,32
+2024-07-05,"Cronulla","Gold Coast",16,20
+2024-07-05,"Brisbane","Penrith",6,14
+2024-07-06,"Canterbury","Warriors",13,12
+2024-07-06,"Wests Tigers","Melbourne",28,40
+2024-07-06,"North Qld","Manly",20,21
+2024-07-07,"Sydney","St Geo Illa",42,12
+2024-07-07,"Canberra","Newcastle",12,16
+2024-07-11,"Dolphins","South Sydney",36,28
+2024-07-12,"Cronulla","Wests Tigers",58,6
+2024-07-13,"Gold Coast","Parramatta",24,16
+2024-07-13,"Brisbane","St Geo Illa",26,30
+2024-07-14,"Manly","Newcastle",44,6
+2024-07-19,"Canberra","Warriors",20,18
+2024-07-20,"South Sydney","Wests Tigers",42,28
+2024-07-20,"Newcastle","Brisbane",14,30
+2024-07-20,"Melbourne","Sydney",24,8
+2024-07-21,"Penrith","Dolphins",28,26
+2024-07-21,"Manly","Gold Coast",38,8
+2024-07-21,"North Qld","Canterbury",20,18
+2024-07-26,"Warriors","Wests Tigers",28,16
+2024-07-26,"Parramatta","Melbourne",14,32
+2024-07-27,"Brisbane","Canterbury",16,41
+2024-07-27,"North Qld","Cronulla",30,22
+2024-07-27,"Sydney","Manly",34,30
+2024-07-28,"St Geo Illa","Penrith",10,46
+2024-07-28,"Dolphins","Gold Coast",14,21
+2024-07-28,"Canberra","South Sydney",32,12
+2024-08-01,"Wests Tigers","North Qld",30,48
+2024-08-02,"Warriors","Parramatta",20,30
+2024-08-02,"Dolphins","Sydney",34,40
+2024-08-03,"Gold Coast","Brisbane",46,18
+2024-08-03,"Melbourne","St Geo Illa",16,18
+2024-08-03,"Cronulla","South Sydney",20,6
+2024-08-04,"Penrith","Newcastle",22,14
+2024-08-04,"Canterbury","Canberra",22,18
+2024-08-08,"South Sydney","Melbourne",16,28
+2024-08-09,"Gold Coast","Cronulla",0,44
+2024-08-09,"Parramatta","Penrith",34,36
+2024-08-10,"Canberra","Manly",24,46
+2024-08-10,"North Qld","Brisbane",18,42
+2024-08-10,"St Geo Illa","Canterbury",10,28
+2024-08-11,"Dolphins","Warriors",34,32
+2024-08-11,"Newcastle","Wests Tigers",34,18
+2024-08-15,"Penrith","Melbourne",22,24
+2024-08-16,"Manly","Warriors",24,10
+2024-08-16,"Sydney","Parramatta",38,14
+2024-08-17,"Canterbury","Dolphins",30,10
+2024-08-17,"North Qld","Canberra",42,4
+2024-08-17,"Wests Tigers","South Sydney",18,16
+2024-08-18,"St Geo Illa","Gold Coast",32,16
+2024-08-18,"Cronulla","Newcastle",19,18
+2024-08-22,"Wests Tigers","Manly",34,26
+2024-08-23,"Warriors","Canterbury",18,34
+2024-08-23,"Brisbane","Parramatta",30,24
+2024-08-24,"Canberra","Penrith",22,18
+2024-08-24,"Melbourne","Dolphins",48,6
+2024-08-24,"South Sydney","Newcastle",16,36
+2024-08-25,"Gold Coast","Sydney",22,48
+2024-08-25,"St Geo Illa","Cronulla",10,38
+2024-08-29,"North Qld","Melbourne",38,30
+2024-08-30,"Canterbury","Manly",22,34
+2024-08-30,"Penrith","South Sydney",34,12
+2024-08-31,"Parramatta","St Geo Illa",44,40
+2024-08-31,"Dolphins","Brisbane",40,6
+2024-08-31,"Cronulla","Warriors",28,30
+2024-09-01,"Newcastle","Gold Coast",36,14
+2024-09-01,"Sydney","Canberra",12,14
+2024-09-05,"Brisbane","Melbourne",12,50
+2024-09-06,"Wests Tigers","Parramatta",26,60
+2024-09-06,"South Sydney","Sydney",28,36
+2024-09-07,"St Geo Illa","Canberra",24,26
+2024-09-07,"Canterbury","North Qld",6,44
+2024-09-07,"Penrith","Gold Coast",18,12
+2024-09-08,"Manly","Cronulla",20,40
+2024-09-08,"Newcastle","Dolphins",14,6
+2024-09-13,"Penrith","Sydney",30,10
+2024-09-14,"Melbourne","Cronulla",37,10
+2024-09-14,"North Qld","Newcastle",28,16
+2024-09-15,"Canterbury","Manly",22,24
+2024-09-20,"Cronulla","North Qld",26,18
+2024-09-21,"Sydney","Manly",40,16
+2024-09-27,"Melbourne","Sydney",48,18
+2024-09-28,"Penrith","Cronulla",26,6
+2024-10-06,"Melbourne","Penrith",6,14
+2025-03-01,"Canberra","Warriors",30,8
+2025-03-01,"Penrith","Cronulla",28,22
+2025-03-06,"Sydney","Brisbane",14,50
+2025-03-07,"Wests Tigers","Newcastle",8,10
+2025-03-07,"South Sydney","Dolphins",16,14
+2025-03-01,"St Geo Illa","Canterbury",20,28
+2025-03-01,"Manly","North Qld",42,12
+2025-03-02,"Melbourne","Parramatta",56,18
+2025-03-13,"Newcastle","Dolphins",26,12
+2025-03-14,"Warriors","Manly",36,16
+2025-03-14,"Penrith","Sydney",32,38
+2025-03-15,"St Geo Illa","South Sydney",24,25
+2025-03-15,"North Qld","Cronulla",12,36
+2025-03-15,"Canberra","Brisbane",32,22
+2025-03-16,"Parramatta","Wests Tigers",6,32
+2025-03-16,"Canterbury","Gold Coast",40,24
+2025-03-20,"Melbourne","Penrith",30,24
+2025-03-21,"Warriors","Sydney",14,6
+2025-03-21,"Brisbane","North Qld",26,16
+2025-03-22,"Cronulla","South Sydney",27,12
+2025-03-22,"Dolphins","Wests Tigers",18,30
+2025-03-22,"Gold Coast","Newcastle",26,6
+2025-03-23,"Parramatta","Canterbury",8,16
+2025-03-23,"Manly","Canberra",40,12
+2025-03-27,"South Sydney","Penrith",28,18
+2025-03-28,"Sydney","Gold Coast",12,30
+2025-03-28,"Dolphins","Brisbane",12,20
+2025-03-29,"St Geo Illa","Melbourne",14,8
+2025-03-29,"North Qld","Canberra",30,20
+2025-03-29,"Cronulla","Canterbury",6,20
+2025-03-30,"Manly","Parramatta",26,12
+2025-03-30,"Wests Tigers","Warriors",24,26
+2025-04-03,"Canberra","Cronulla",24,20
+2025-04-04,"Penrith","North Qld",18,22
+2025-04-04,"South Sydney","Sydney",20,14
+2025-04-05,"Parramatta","St Geo Illa",23,22
+2025-04-05,"Gold Coast","Dolphins",10,36
+2025-04-05,"Brisbane","Wests Tigers",46,24
+2025-04-06,"Manly","Melbourne",24,48
+2025-04-06,"Canterbury","Newcastle",20,0
+2025-04-10,"Dolphins","Penrith",30,12
+2025-04-11,"St Geo Illa","Gold Coast",38,16
+2025-04-11,"Brisbane","Sydney",16,26
+2025-04-12,"Cronulla","Manly",24,18
+2025-04-12,"South Sydney","North Qld",16,24
+2025-04-12,"Parramatta","Canberra",12,50
+2025-04-13,"Melbourne","Warriors",42,14
+2025-04-13,"Newcastle","Wests Tigers",4,20
+2025-04-17,"Manly","St Geo Illa",18,20
+2025-04-18,"Canterbury","South Sydney",32,0
+2025-04-18,"Dolphins","Melbourne",42,22
+2025-04-19,"Warriors","Brisbane",20,18
+2025-04-19,"Sydney","Penrith",12,40
+2025-04-20,"Gold Coast","Canberra",20,30
+2025-04-20,"Newcastle","Cronulla",14,34
+2025-04-21,"Wests Tigers","Parramatta",22,38
+2025-04-24,"Brisbane","Canterbury",42,18
+2025-04-25,"Sydney","St Geo Illa",46,18
+2025-04-25,"Warriors","Newcastle",26,12
+2025-04-25,"Melbourne","South Sydney",24,16
+2025-04-26,"North Qld","Gold Coast",50,18
+2025-04-26,"Penrith","Manly",10,26
+2025-04-27,"Canberra","Dolphins",40,28
+2025-04-27,"Wests Tigers","Cronulla",20,18
+2025-05-02,"Cronulla","Parramatta",28,18
+2025-05-02,"Sydney","Dolphins",36,26
+2025-05-03,"South Sydney","Newcastle",4,30
+2025-05-03,"Warriors","North Qld",30,26
+2025-05-03,"Wests Tigers","St Geo Illa",34,28
+2025-05-04,"Gold Coast","Canterbury",18,38
+2025-05-04,"Penrith","Brisbane",32,8
+2025-05-04,"Melbourne","Canberra",18,20
+2025-05-08,"Parramatta","Dolphins",16,20
+2025-05-09,"Newcastle","Gold Coast",20,24
+2025-05-09,"South Sydney","Brisbane",22,14
+2025-05-10,"Canberra","Canterbury",20,32
+2025-05-10,"St Geo Illa","Warriors",14,15
+2025-05-10,"North Qld","Penrith",30,30
+2025-05-11,"Melbourne","Wests Tigers",64,0
+2025-05-11,"Manly","Cronulla",14,30
+2025-05-16,"Newcastle","Parramatta",6,28
+2025-05-16,"Canterbury","Sydney",24,20
+2025-05-17,"Dolphins","Warriors",12,16
+2025-05-17,"North Qld","Manly",6,24
+2025-05-17,"Cronulla","Melbourne",31,26
+2025-05-18,"Brisbane","St Geo Illa",26,30
+2025-05-18,"Canberra","Gold Coast",40,24
+2025-05-18,"Wests Tigers","South Sydney",12,22
+2025-05-22,"Canterbury","Dolphins",8,44
+2025-05-23,"Parramatta","Manly",30,10
+2025-05-24,"Penrith","Newcastle",6,25
+2025-05-24,"Sydney","Cronulla",42,16
+2025-05-25,"Warriors","Canberra",10,16
+2025-05-30,"St Geo Illa","Newcastle",20,6
+2025-05-31,"Gold Coast","Melbourne",16,28
+2025-05-31,"North Qld","Wests Tigers",32,28
+2025-05-31,"Manly","Brisbane",34,6
+2025-06-01,"South Sydney","Warriors",30,36
+2025-06-01,"Penrith","Parramatta",18,10
+2025-06-01,"Sydney","Canberra",24,26
+2025-06-05,"Newcastle","Manly",26,22
+2025-06-06,"Melbourne","North Qld",38,14
+2025-06-06,"Dolphins","St Geo Illa",56,6
+2025-06-07,"Cronulla","Warriors",10,40
+2025-06-07,"Brisbane","Gold Coast",44,14
+2025-06-08,"Canberra","South Sydney",36,12
+2025-06-08,"Wests Tigers","Penrith",14,18
+2025-06-09,"Canterbury","Parramatta",30,12
+2025-06-12,"Cronulla","St Geo Illa",30,18
+2025-06-13,"Gold Coast","Manly",28,8
+2025-06-14,"Newcastle","Sydney",8,12
+2025-06-14,"North Qld","Dolphins",4,58
+2025-06-15,"South Sydney","Canterbury",18,24
+2025-06-20,"Wests Tigers","Canberra",12,16
+2025-06-21,"Warriors","Penrith",18,28
+2025-06-21,"Dolphins","Newcastle",20,26
+2025-06-21,"South Sydney","Melbourne",24,25
+2025-06-22,"Brisbane","Cronulla",34,28
+2025-06-22,"Sydney","North Qld",42,8
+2025-06-22,"Parramatta","Gold Coast",36,20
+2025-06-26,"Penrith","Canterbury",8,6
+2025-06-27,"Manly","Wests Tigers",28,10
+2025-06-27,"Newcastle","Canberra",18,22
+2025-06-28,"Brisbane","Warriors",26,12
+2025-06-28,"St Geo Illa","Parramatta",34,20
+2025-06-28,"Dolphins","South Sydney",50,28
+2025-06-29,"Melbourne","Cronulla",30,6
+2025-06-29,"Gold Coast","North Qld",24,30
+2025-07-04,"Canterbury","Brisbane",18,22
+2025-07-05,"Canberra","St Geo Illa",28,24
+2025-07-05,"North Qld","Melbourne",20,26
+2025-07-06,"Sydney","Wests Tigers",28,30
+2025-07-06,"Manly","South Sydney",30,12
+2025-07-11,"Cronulla","Dolphins",24,12
+2025-07-12,"Newcastle","Melbourne",14,32
+2025-07-12,"St Geo Illa","Sydney",24,31
+2025-07-12,"North Qld","Canterbury",8,12
+2025-07-13,"Warriors","Wests Tigers",34,14
+2025-07-13,"Parramatta","Penrith",10,32
+2025-07-13,"Gold Coast","Brisbane",14,26
+2025-07-17,"Dolphins","North Qld",43,24
+2025-07-18,"Cronulla","Sydney",31,18
+2025-07-18,"Penrith","South Sydney",30,10
+2025-07-19,"Canberra","Parramatta",40,16
+2025-07-19,"Canterbury","St Geo Illa",20,18
+2025-07-19,"Melbourne","Manly",16,18
+2025-07-20,"Wests Tigers","Gold Coast",21,20
+2025-07-20,"Newcastle","Warriors",15,20
+2025-07-24,"Sydney","Melbourne",30,34
+2025-07-25,"North Qld","St Geo Illa",38,32
+2025-07-25,"Brisbane","Parramatta",20,22
+2025-07-26,"Warriors","Gold Coast",16,24
+2025-07-26,"Penrith","Wests Tigers",36,2
+2025-07-26,"South Sydney","Cronulla",12,14
+2025-07-27,"Canberra","Newcastle",44,18
+2025-07-27,"Canterbury","Manly",42,4
+2025-07-31,"Parramatta","Melbourne",10,16
+2025-08-01,"Warriors","Dolphins",18,20
+2025-08-01,"Brisbane","South Sydney",60,14
+2025-08-02,"Gold Coast","Penrith",26,30
+2025-08-02,"St Geo Illa","Canberra",18,12
+2025-08-02,"Manly","Sydney",4,20
+2025-08-03,"Wests Tigers","Canterbury",28,14
+2025-08-03,"Cronulla","North Qld",32,12
+2025-08-07,"Melbourne","Brisbane",22,2
+2025-08-08,"Newcastle","Penrith",12,48
+2025-08-08,"Canberra","Manly",28,12
+2025-08-09,"St Geo Illa","Cronulla",22,14
+2025-08-09,"Dolphins","Sydney",12,64
+2025-08-09,"Canterbury","Warriors",32,14
+2025-08-10,"Gold Coast","South Sydney",18,20
+2025-08-10,"Parramatta","North Qld",19,18
+2025-08-14,"Penrith","Melbourne",18,22
+2025-08-15,"Warriors","St Geo Illa",14,10
+2025-08-15,"Sydney","Canterbury",32,12
+2025-08-16,"Cronulla","Gold Coast",54,22
+2025-08-16,"Brisbane","Dolphins",38,28
+2025-08-16,"South Sydney","Parramatta",20,16
+2025-08-17,"Wests Tigers","Manly",26,12
+2025-08-17,"North Qld","Newcastle",38,4
+2025-08-21,"South Sydney","St Geo Illa",40,0
+2025-08-22,"Penrith","Canberra",16,20
+2025-08-22,"Melbourne","Canterbury",20,14
+2025-08-23,"Manly","Dolphins",58,30
+2025-08-23,"Gold Coast","Warriors",18,32
+2025-08-23,"Parramatta","Sydney",30,10
+2025-08-24,"Newcastle","Brisbane",12,46
+2025-08-24,"Wests Tigers","North Qld",28,34
+2025-08-28,"Canterbury","Penrith",28,4
+2025-08-29,"Warriors","Parramatta",22,26
+2025-08-29,"Melbourne","Sydney",10,40
+2025-08-30,"Canberra","Wests Tigers",24,10
+2025-08-30,"St Geo Illa","Manly",24,40
+2025-08-30,"North Qld","Brisbane",30,38
+2025-08-31,"Cronulla","Newcastle",40,16
+2025-08-31,"Dolphins","Gold Coast",36,30
+2025-09-04,"Brisbane","Melbourne",30,14
+2025-09-05,"Manly","Warriors",27,26
+2025-09-05,"Sydney","South Sydney",36,6
+2025-09-06,"St Geo Illa","Penrith",20,40
+2025-09-06,"Gold Coast","Wests Tigers",36,28
+2025-09-06,"Canterbury","Cronulla",6,24
+2025-09-07,"Dolphins","Canberra",62,24
+2025-09-07,"Parramatta","Newcastle",66,10
+2025-09-12,"Melbourne","Canterbury",26,18
+2025-09-13,"Warriors","Penrith",8,24
+2025-09-13,"Cronulla","Sydney",20,10
+2025-09-14,"Canberra","Brisbane",28,29
+2025-09-20,"Canberra","Cronulla",12,32
+2025-09-21,"Canterbury","Penrith",26,46
+2025-09-26,"Melbourne","Cronulla",22,14
+2025-09-28,"Brisbane","Penrith",16,14
+2025-10-05,"Melbourne","Brisbane",22,26
+2026-02-28,"Newcastle","North Qld",28,18
+2026-02-28,"Canterbury","St Geo Illa",15,14
+2026-03-05,"Melbourne","Parramatta",52,4
+2026-03-06,"Warriors","Sydney",42,18
+2026-03-06,"Brisbane","Penrith",0,26
+2026-03-07,"Cronulla","Gold Coast",50,10
+2026-03-07,"Manly","Canberra",28,29
+2026-03-08,"Dolphins","South Sydney",30,40
+2026-03-12,"Brisbane","Parramatta",32,40
+2026-03-13,"Warriors","Canberra",40,6
+2026-03-13,"Sydney","South Sydney",26,18
+2026-03-14,"Wests Tigers","North Qld",44,16
+2026-03-14,"St Geo Illa","Melbourne",20,46
+2026-03-14,"Penrith","Cronulla",26,6
+2026-03-15,"Manly","Newcastle",16,36
+2026-03-15,"Dolphins","Gold Coast",18,14
+2026-03-19,"Canberra","Canterbury",10,14
+2026-03-20,"Sydney","Penrith",4,40
+2026-03-20,"Melbourne","Brisbane",14,18
+2026-03-21,"Newcastle","Warriors",12,38
+2026-03-21,"Cronulla","Dolphins",10,38
+2026-03-21,"South Sydney","Wests Tigers",20,16
+2026-03-22,"Parramatta","St Geo Illa",30,20
+2026-03-22,"North Qld","Gold Coast",30,16
+2026-03-26,"Manly","Sydney",16,33
+2026-03-27,"Warriors","Wests Tigers",14,32
+2026-03-27,"Brisbane","Dolphins",26,12
+2026-03-28,"Canterbury","Newcastle",16,24
+2026-03-28,"Penrith","Parramatta",48,20
+2026-03-28,"North Qld","Melbourne",28,24
+2026-03-29,"Canberra","Cronulla",22,34
+2026-03-29,"Gold Coast","St Geo Illa",22,14
+2026-04-02,"Dolphins","Manly",18,52
+2026-04-03,"South Sydney","Canterbury",32,24
+2026-04-03,"Penrith","Melbourne",50,10
+2026-04-04,"St Geo Illa","North Qld",0,32
+2026-04-04,"Gold Coast","Brisbane",12,26
+2026-04-05,"Cronulla","Warriors",36,22
+2026-04-05,"Newcastle","Canberra",32,12
+2026-04-06,"Parramatta","Wests Tigers",20,22
+2026-04-09,"Canterbury","Penrith",32,16
+2026-04-10,"St Geo Illa","Manly",18,28
+2026-04-10,"Brisbane","North Qld",31,35
+2026-04-11,"South Sydney","Canberra",34,36
+2026-04-11,"Cronulla","Sydney",22,34
+2026-04-11,"Melbourne","Warriors",14,38
+2026-04-12,"Parramatta","Gold Coast",10,52
+2026-04-12,"Wests Tigers","Newcastle",42,22
+2026-04-16,"North Qld","Manly",6,38
+2026-04-17,"Canberra","Melbourne",26,22
+2026-04-17,"Dolphins","Penrith",22,23
+2026-04-18,"Warriors","Gold Coast",28,20
+2026-04-18,"South Sydney","St Geo Illa",30,12
+2026-04-18,"Wests Tigers","Brisbane",20,21
+2026-04-19,"Sydney","Newcastle",38,24
+2026-04-19,"Parramatta","Canterbury",38,20
+2026-04-23,"Wests Tigers","Canberra",33,14
+2026-04-24,"North Qld","Cronulla",46,34
+2026-04-24,"Brisbane","Canterbury",32,12
+2026-04-25,"St Geo Illa","Sydney",16,62
+2026-04-25,"Warriors","Dolphins",20,18
+2026-04-25,"Melbourne","South Sydney",6,48
+2026-04-26,"Newcastle","Penrith",12,44
+2026-04-26,"Manly","Parramatta",33,18
+2026-05-01,"Canterbury","North Qld",12,28
+2026-05-01,"Dolphins","Melbourne",28,10
+2026-05-02,"Gold Coast","Canberra",12,28
+2026-05-02,"Parramatta","Warriors",14,36
+2026-05-02,"Sydney","Brisbane",38,24
+2026-05-03,"Newcastle","South Sydney",42,38
+2026-05-03,"Cronulla","Wests Tigers",52,10
+2026-05-03,"Penrith","Manly",18,16
+2026-05-07,"Dolphins","Canterbury",44,12
+2026-05-08,"Sydney","Gold Coast",28,12
+2026-05-08,"North Qld","Parramatta",30,33
+2026-05-09,"St Geo Illa","Newcastle",10,44
+2026-05-09,"South Sydney","Cronulla",36,12
+2026-05-09,"Manly","Brisbane",32,4
+2026-05-10,"Melbourne","Wests Tigers",44,16
+2026-05-10,"Canberra","Penrith",18,30
+2026-05-15,"Cronulla","Canterbury",38,16
+2026-05-15,"South Sydney","Dolphins",10,32
+2026-05-16,"Wests Tigers","Manly",18,46
+2026-05-16,"Sydney","North Qld",12,18
+2026-05-16,"Parramatta","Melbourne",8,34
+2026-05-17,"Gold Coast","Newcastle",12,36
+2026-05-17,"Warriors","Brisbane",42,12
+2026-05-17,"Penrith","St Geo Illa",28,6
+2026-05-21,"Canberra","Dolphins",22,30
+2026-05-22,"Canterbury","Melbourne",30,20
+2026-05-23,"St Geo Illa","Warriors",12,30
+2026-05-23,"Manly","Gold Coast",12,10
+2026-05-24,"North Qld","South Sydney",30,18
+2026-05-29,"Cronulla","Manly",28,22
+2026-05-30,"Newcastle","Parramatta",28,22
+2026-05-30,"Wests Tigers","Canterbury",22,16
+2026-05-30,"Melbourne","Sydney",18,4
+2026-05-31,"Brisbane","St Geo Illa",26,30
+2026-05-31,"Canberra","North Qld",26,12
+2026-05-31,"Penrith","Warriors",20,18
+2026-06-04,"Manly","South Sydney",28,14
+2026-06-05,"Melbourne","Newcastle",32,30
+2026-06-05,"Canberra","Sydney",0,26
+2026-06-06,"North Qld","Dolphins",14,40
+2026-06-06,"Brisbane","Gold Coast",23,28
+2026-06-07,"Wests Tigers","Penrith",0,68
+2026-06-07,"Cronulla","St Geo Illa",34,12
+2026-06-08,"Canterbury","Parramatta",14,12
+2026-06-11,"South Sydney","Brisbane",48,6
+2026-06-12,"Dolphins","Sydney",48,10
+2026-06-13,"Warriors","Cronulla",8,10
+2026-06-13,"Parramatta","Canberra",15,12
+2026-06-14,"Wests Tigers","Gold Coast",36,28
+2026-06-19,"Newcastle","St Geo Illa",22,20
+2026-06-20,"Wests Tigers","Dolphins",22,36
+2026-06-20,"Gold Coast","Penrith",19,18
+2026-06-20,"Canterbury","Manly",13,12
+2026-06-21,"Warriors","North Qld",38,20
+2026-06-21,"Melbourne","Canberra",42,20
+2026-06-21,"Sydney","Cronulla",27,8
+2026-06-25,"Parramatta","South Sydney",12,32
+2026-06-26,"Gold Coast","Canterbury",12,30
+2026-06-26,"Brisbane","Sydney",18,24
+2026-06-27,"Dolphins","Warriors",26,24
+2026-06-27,"North Qld","Penrith",26,12
+2026-06-27,"Manly","Melbourne",30,4
+2026-06-28,"Canberra","St Geo Illa",24,16
+2026-06-28,"Newcastle","Wests Tigers",12,6
+2026-07-03,"Penrith","South Sydney",36,14
+2026-07-04,"St Geo Illa","Wests Tigers",24,10
+2026-07-04,"Brisbane","Cronulla",16,28
+2026-07-05,"Parramatta","Manly",23,14
+2026-07-05,"Newcastle","Dolphins",13,12
+2026-07-10,"Wests Tigers","Warriors",6,32
+2026-07-11,"Dolphins","Cronulla",0,66
+2026-07-11,"Canterbury","Canberra",16,40
+2026-07-11,"Sydney","Parramatta",28,12
+2026-07-12,"South Sydney","Newcastle",26,24
+2026-07-12,"Manly","North Qld",18,19
+2026-07-12,"Melbourne","Gold Coast",22,18
+2026-07-16,"Penrith","Brisbane",12,14
+2026-07-17,"Cronulla","Newcastle",20,18
+2026-07-17,"Sydney","Melbourne",14,6
+2026-07-18,"Canberra","South Sydney",34,24
+2026-07-18,"Warriors","St Geo Illa",20,12
+2026-07-18,"Canterbury","Wests Tigers",32,0
+2026-07-19,"Gold Coast","Manly",38,32
+2026-07-19,"Dolphins","North Qld",36,16
+2026-07-23,"Parramatta","Penrith",18,24
+2026-07-24,"Newcastle","Sydney",22,23
+2026-07-24,"South Sydney","Melbourne",28,26
+2026-07-25,"Canberra","Wests Tigers",56,10
+2026-07-25,"Canterbury","Warriors",18,6
+2026-07-25,"North Qld","Brisbane",18,10
+2026-07-26,"St Geo Illa","Gold Coast",18,38
+2026-07-26,"Manly","Cronulla",12,48
+2026-07-30,"North Qld","Sydney",12,82
+2026-07-31,"St Geo Illa","Dolphins",22,28
+2026-07-31,"Melbourne","Canterbury",22,36
+2026-08-01,"Gold Coast","Warriors",6,42
+2026-08-01,"Penrith","Canberra",42,18
+2026-08-01,"Brisbane","Newcastle",6,30
+2026-08-02,"Cronulla","South Sydney",32,16
+2026-08-02,"Wests Tigers","Parramatta",13,16
+2026-08-06,"Gold Coast","North Qld",8,30
+2026-08-07,"Warriors","Penrith",28,12
+2026-08-07,"Sydney","Canterbury",20,18
+2026-08-08,"Melbourne","Manly",42,20
+2026-08-08,"Dolphins","Brisbane",40,32
+2026-08-08,"South Sydney","Parramatta",28,24
+2026-08-09,"Canberra","Newcastle",24,30
+2026-08-09,"St Geo Illa","Cronulla",24,16
+2026-08-13,"Penrith","Sydney",6,12
+2026-08-14,"Manly","Dolphins",0,22
+2026-08-14,"Canterbury","South Sydney",6,22
+2026-08-15,"Cronulla","Canberra",20,24
+2026-08-15,"Parramatta","North Qld",32,30
+2026-08-15,"Brisbane","Warriors",6,40
+2026-08-16,"Newcastle","Gold Coast",36,26
+2026-08-16,"Wests Tigers","St Geo Illa",22,24
+2026-08-20,"Melbourne","Penrith",14,22
+2026-08-21,"Canberra","Brisbane",30,34
+2026-08-21,"Dolphins","Parramatta",34,16
+2026-08-22,"Newcastle","Manly",24,44
+2026-08-22,"South Sydney","Warriors",26,45
+2026-08-22,"St Geo Illa","Canterbury",14,44
+2026-08-23,"Gold Coast","Cronulla",22,30
+2026-08-23,"Sydney","Wests Tigers",24,25
+2026-08-27,"Brisbane","Melbourne",20,46
+2026-08-28,"Manly","St Geo Illa",44,10
+2026-08-28,"Penrith","Canterbury",24,10
+2026-08-29,"Gold Coast","South Sydney",22,42
+2026-08-29,"Sydney","Dolphins",12,26
+2026-08-29,"North Qld","Wests Tigers",24,10
+2026-08-30,"Warriors","Newcastle",46,32
+2026-08-30,"Parramatta","Cronulla",38,18
+2026-09-03,"Canterbury","Brisbane",20,34
+2026-09-04,"Gold Coast","Dolphins",20,24
+2026-09-04,"South Sydney","Sydney",50,20
+2026-09-05,"Warriors","Manly",31,30
+2026-09-05,"North Qld","Canberra",30,50
+2026-09-05,"Cronulla","Melbourne",20,24
+2026-09-06,"St Geo Illa","Parramatta",24,22
+2026-09-06,"Penrith","Wests Tigers",38,10
+2026-09-11,"South Sydney","Newcastle",10,20
+2026-09-12,"Warriors","Dolphins",16,26
+2026-09-12,"Cronulla","North Qld",26,16
+2026-09-13,"Penrith","Sydney",19,12
+2026-09-19,"Sydney","Cronulla",46,10
+2026-09-20,"Warriors","Newcastle",10,12
+2026-09-25,"Dolphins","Sydney",20,36
+2026-09-27,"Penrith","Newcastle",14,22
+2026-10-04,"Sydney","Newcastle",19,18
