@@ -79,7 +79,7 @@ def card(row, result=None, final=None):
     else:
         center='— : —'; subtitle='Forecast unavailable'
         detail='<div class="tip"><span class="tag">No tip yet</span><br><span class="muted">Not enough NRL history for one of these teams. Perth Bears forecasts will become available once there is match data.</span></div>'
-    st.markdown(f'''<div class="match"><div class="meta">{esc(meta)}</div><div class="scoreboard"><div class="team">{esc(name(h))}<div class="sub">Home</div></div><div style="text-align:center"><div class="score">{center}</div><div class="sub">{subtitle}</div></div><div class="team right">{esc(name(a))}<div class="sub">Away</div></div>{detail}</div>''',unsafe_allow_html=True)
+    st.markdown(f'''<div class="match"><div class="meta">{esc(meta)}</div><div class="scoreboard"><div class="team">{esc(name(h))}<div class="sub">Home</div></div><div style="text-align:center"><div class="score">{center}</div><div class="sub">{subtitle}</div></div><div class="team right">{esc(name(a))}<div class="sub">Away</div></div></div>{detail}</div>''',unsafe_allow_html=True)
 
 st.markdown('<div class="eyebrow">LEAGUE PREDICT • NRL</div>',unsafe_allow_html=True)
 st.title('Your next game, made clearer.')
