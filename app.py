@@ -5,6 +5,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 from engine import train, features
+from try_scorers import load_projections
 
 st.set_page_config(page_title='League Predict • NRL', page_icon='🏉', layout='wide')
 st.markdown('''<style>
@@ -81,6 +82,33 @@ def card(row, result=None, final=None):
         detail='<div class="tip"><span class="tag">No tip yet</span><br><span class="muted">Not enough NRL history for one of these teams. Perth Bears forecasts will become available once there is match data.</span></div>'
     st.markdown(f'''<div class="match"><div class="meta">{esc(meta)}</div><div class="scoreboard"><div class="team">{esc(name(h))}<div class="sub">Home</div></div><div style="text-align:center"><div class="score">{center}</div><div class="sub">{subtitle}</div></div><div class="team right">{esc(name(a))}<div class="sub">Away</div></div></div>{detail}</div>''',unsafe_allow_html=True)
 
+@st.cache_data(show_spinner=False)
+def scorer_data():
+    return load_projections(ROOT)
+
+def scorer_panel(row):
+    with st.expander('Anytime try scorers · 10,000 simulations'):
+        st.caption('Chance of scoring at least one try, IF SELECTED. Based on 2026 NRL appearances and tries, matched to the published 2027 squads. These are season-rate estimates, not confirmed match-day tips.')
+        try:
+            projections,info=scorer_data()
+        except Exception:
+            st.info('Player forecasts are temporarily unavailable. Match forecasts are unaffected.')
+            return
+        for team in [row['home'],row['away']]:
+            st.markdown(f"**{name(team)}**")
+            candidates=projections.get(team,[])
+            if not candidates:
+                st.info('No players with sufficient verified 2026 data for this squad.')
+                continue
+            for p in candidates[:3]:
+                st.markdown(f"**{p['player']} — {p['probability']:.0%}**")
+                st.progress(p['probability'])
+                st.caption(f"{p['tries']} tries in {p['games']} appearances (2026) · scored in {p['hits']:,} of 10,000 simulated appearances")
+            with st.expander(f'All available {name(team)} players'):
+                st.dataframe(pd.DataFrame([{'Player':p['player'],'Anytime chance':f"{p['probability']:.0%}",'2026 tries':p['tries'],'2026 games':p['games']} for p in candidates]),hide_index=True,use_container_width=True)
+        st.caption('Season-rate baseline: the same player has the same estimate across fixtures. Opponent defence, position, minutes, injuries and selection probability are not modelled. Squad snapshot: '+info['checked']+'. Players with fewer than five appearances or unclear squad membership are omitted.')
+        st.markdown('[2026 player stats](https://leagueunlimited.com/stats/players/?competition=1&season=30&sort=Apps) · [2027 squad source]('+info['source']+')')
+
 st.markdown('<div class="eyebrow">LEAGUE PREDICT • NRL</div>',unsafe_allow_html=True)
 st.title('Your next game, made clearer.')
 st.write('Pick a round. See projected scores, win chances and the games with a clearer favourite.')
@@ -115,7 +143,9 @@ with tab_draw:
             best,_=max(supported,key=lambda x:x[1]); title,_,chance=pick(*best,predictions[best]['p'])
             st.success(f'Best-supported pick in this view: {title} · {chance:.0%} model estimate')
         else:st.info('No clear winner tip in this view. A close game is a valid forecast.')
-        for _,row in rows.iterrows():card(row,predictions.get((row.home,row.away)))
+        for _,row in rows.iterrows():
+            card(row,predictions.get((row.home,row.away)))
+            scorer_panel(row)
 with tab_builder:
     st.subheader('Compare any two teams')
     st.caption('A hypothetical matchup, separate from the official draw.')
@@ -126,6 +156,7 @@ with tab_builder:
         try:
             with st.spinner('Preparing forecast…'): pred,metrics=forecast(d,((home,away),))
             card({'home':home,'away':away,'date':pd.Timestamp.now(),'venue':'Hypothetical matchup'},pred.get((home,away)))
+            scorer_panel({'home':home,'away':away})
         except Exception:st.error('This forecast is temporarily unavailable. Please try again.')
 with tab_results:
     st.subheader('Recent results')
@@ -139,7 +170,8 @@ with tab_results:
 with st.expander('How to read these forecasts'):
     st.write('Win chances are model estimates, not verified betting hit rates. A 60% estimate still allows a substantial chance of losing. “Best-supported” compares only games in your selected view.')
     st.write('Scores are rounded averages from a separate scoring model. They are not exact-score bets and can disagree with the winner model in close games. A tip appears only when a team reaches a 60% estimated win chance; 70% is labelled a stronger lean.')
-    st.write('These are early form-based forecasts. Team lists, injuries, transfers, weather, venue advantage, golden point and bookmaker prices are not separately modelled. No player or try-scorer tips are offered without player data. No odds comparison means no claim of betting value.')
+    st.write('These are early form-based forecasts. Team lists, injuries, transfers, weather, venue advantage, golden point and bookmaker prices are not separately modelled. Anytime try-scorer estimates use a separate 2026 player model, conditional on playing. No odds comparison means no claim of betting value.')
+    st.write('Try scorers: each player receives 10,000 Gamma-Poisson simulations using 2026 tries and appearances. A five-appearance league-average prior reduces small-sample extremes. We count simulations with one or more tries, not total simulated tries. These estimates have not been backtested or calibrated; more simulations do not guarantee accuracy. They assume a similar role and playing time to 2026, and are not opponent-adjusted. Multiple players can score, so their chances do not sum to 100%.')
     if metrics:
         st.write(f"Historical check: {metrics['accuracy']:.1%} correct winners across {metrics['test_matches']} held-out matches. This is past overall performance, not a tested hit rate for the tips above or a guarantee for 2027.")
     st.caption('Draw snapshot: official NRL 2027 schedule, checked 16 Dec 2026. Fixtures may change. Tips are optional research, never guaranteed wins.')

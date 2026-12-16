@@ -1,0 +1,4578 @@
+{
+  "season": 2026,
+  "checked": "2026-12-16",
+  "players": [
+    {
+      "player": "Mathew Croker",
+      "club_2026": "Newcastle Knights",
+      "games": 28,
+      "starts": 28,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Daly Cherry-Evans",
+      "club_2026": "Sydney Roosters",
+      "games": 27,
+      "starts": 27,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Dominic Young",
+      "club_2026": "Newcastle Knights",
+      "games": 27,
+      "starts": 27,
+      "tries": 23,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Naufahu Whyte",
+      "club_2026": "Sydney Roosters",
+      "games": 27,
+      "starts": 27,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Greg Marzhew",
+      "club_2026": "Newcastle Knights",
+      "games": 27,
+      "starts": 27,
+      "tries": 25,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Siua Wong",
+      "club_2026": "Sydney Roosters",
+      "games": 27,
+      "starts": 26,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Dane Gagai",
+      "club_2026": "Newcastle Knights",
+      "games": 26,
+      "starts": 26,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Moses Leota",
+      "club_2026": "Penrith Panthers",
+      "games": 26,
+      "starts": 26,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jamayne Isaako",
+      "club_2026": "Dolphins",
+      "games": 26,
+      "starts": 26,
+      "tries": 23,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Connor Watson",
+      "club_2026": "Sydney Roosters",
+      "games": 26,
+      "starts": 5,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Nat Butcher",
+      "club_2026": "Sydney Roosters",
+      "games": 26,
+      "starts": 9,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Erin Clark",
+      "club_2026": "Warriors",
+      "games": 26,
+      "starts": 26,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Will Kennedy",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 26,
+      "starts": 26,
+      "tries": 11,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Billy Burns",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 26,
+      "starts": 12,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Lindsay Smith",
+      "club_2026": "Penrith Panthers",
+      "games": 26,
+      "starts": 24,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Fletcher Sharpe",
+      "club_2026": "Newcastle Knights",
+      "games": 26,
+      "starts": 26,
+      "tries": 13,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Thomas Jenkins",
+      "club_2026": "Penrith Panthers",
+      "games": 26,
+      "starts": 26,
+      "tries": 30,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Salesi Foketi",
+      "club_2026": "Sydney Roosters",
+      "games": 26,
+      "starts": 11,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Tyson Frizell",
+      "club_2026": "Newcastle Knights",
+      "games": 25,
+      "starts": 6,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Scott Sorensen",
+      "club_2026": "Penrith Panthers",
+      "games": 25,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Coen Hess",
+      "club_2026": "North Queensland Cowboys",
+      "games": 25,
+      "starts": 9,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Morgan Knowles",
+      "club_2026": "Dolphins",
+      "games": 25,
+      "starts": 25,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Phoenix Crossland",
+      "club_2026": "Newcastle Knights",
+      "games": 25,
+      "starts": 25,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Scott Drinkwater",
+      "club_2026": "North Queensland Cowboys",
+      "games": 25,
+      "starts": 25,
+      "tries": 10,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Wayde Egan",
+      "club_2026": "Warriors",
+      "games": 25,
+      "starts": 25,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Isaiah Papali'i",
+      "club_2026": "Penrith Panthers",
+      "games": 25,
+      "starts": 24,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Keaon Koloamatangi",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 25,
+      "starts": 23,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Herbie Farnworth",
+      "club_2026": "Dolphins",
+      "games": 25,
+      "starts": 25,
+      "tries": 15,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Tevita Tatola",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 25,
+      "starts": 23,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Sandon Smith",
+      "club_2026": "Newcastle Knights",
+      "games": 25,
+      "starts": 22,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Heilum Luki",
+      "club_2026": "North Queensland Cowboys",
+      "games": 25,
+      "starts": 25,
+      "tries": 11,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Tom Gilbert",
+      "club_2026": "Dolphins",
+      "games": 25,
+      "starts": 13,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jacob Laban",
+      "club_2026": "Warriors",
+      "games": 25,
+      "starts": 21,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jaxon Purdue",
+      "club_2026": "North Queensland Cowboys",
+      "games": 25,
+      "starts": 25,
+      "tries": 10,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jason Taumalolo",
+      "club_2026": "North Queensland Cowboys",
+      "games": 24,
+      "starts": 23,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Joseph Tapine",
+      "club_2026": "Canberra Raiders",
+      "games": 24,
+      "starts": 24,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jake Trbojevic",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 24,
+      "starts": 24,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Cody Walker",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 24,
+      "starts": 23,
+      "tries": 9,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Josh King",
+      "club_2026": "Melbourne Storm",
+      "games": 24,
+      "starts": 24,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Valentine Holmes",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 24,
+      "starts": 24,
+      "tries": 10,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack Williams",
+      "club_2026": "Parramatta Eels",
+      "games": 24,
+      "starts": 24,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Stefano Utoikamanu",
+      "club_2026": "Melbourne Storm",
+      "games": 24,
+      "starts": 24,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Bailey Hayward",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 24,
+      "starts": 20,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jaeman Salmon",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 24,
+      "starts": 24,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Phillip Sami",
+      "club_2026": "Gold Coast Titans",
+      "games": 24,
+      "starts": 24,
+      "tries": 15,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Lachlan Hubner",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 24,
+      "starts": 3,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jake Clifford",
+      "club_2026": "North Queensland Cowboys",
+      "games": 24,
+      "starts": 24,
+      "tries": 9,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Moeaki Fotuaika",
+      "club_2026": "Gold Coast Titans",
+      "games": 24,
+      "starts": 16,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Kaeo Weekes",
+      "club_2026": "Canberra Raiders",
+      "games": 24,
+      "starts": 24,
+      "tries": 14,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Connelly Lemuelu",
+      "club_2026": "Dolphins",
+      "games": 24,
+      "starts": 21,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Thomas Hazelton",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 24,
+      "starts": 7,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Fonua Pole",
+      "club_2026": "Wests Tigers",
+      "games": 24,
+      "starts": 18,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Ata Mariota",
+      "club_2026": "Canberra Raiders",
+      "games": 24,
+      "starts": 13,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Tomas Chester",
+      "club_2026": "North Queensland Cowboys",
+      "games": 24,
+      "starts": 24,
+      "tries": 11,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Xavier Willison",
+      "club_2026": "Brisbane Broncos",
+      "games": 24,
+      "starts": 20,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jake Simpkin",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 24,
+      "starts": 8,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Brian To'o",
+      "club_2026": "Penrith Panthers",
+      "games": 24,
+      "starts": 24,
+      "tries": 16,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Sualauvi Faalogo",
+      "club_2026": "Melbourne Storm",
+      "games": 24,
+      "starts": 24,
+      "tries": 18,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Hamish Stewart",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 24,
+      "starts": 18,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Tallyn Da Silva",
+      "club_2026": "Parramatta Eels",
+      "games": 24,
+      "starts": 10,
+      "tries": 12,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Kulikefu Finefeuiaki",
+      "club_2026": "Dolphins",
+      "games": 24,
+      "starts": 23,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jermaine McEwen",
+      "club_2026": "Newcastle Knights",
+      "games": 24,
+      "starts": 24,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Robert Toia",
+      "club_2026": "Sydney Roosters",
+      "games": 24,
+      "starts": 24,
+      "tries": 15,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Keano Kini",
+      "club_2026": "Gold Coast Titans",
+      "games": 24,
+      "starts": 24,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Lachlan Galvin",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 24,
+      "starts": 24,
+      "tries": 10,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Cooper Clarke",
+      "club_2026": "Melbourne Storm",
+      "games": 24,
+      "starts": 13,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Damien Cook",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 23,
+      "starts": 21,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Addin Fonua-Blake",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 23,
+      "starts": 20,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "James Fisher-Harris",
+      "club_2026": "Warriors",
+      "games": 23,
+      "starts": 23,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Dylan Edwards",
+      "club_2026": "Penrith Panthers",
+      "games": 23,
+      "starts": 23,
+      "tries": 12,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Nathan Cleary",
+      "club_2026": "Penrith Panthers",
+      "games": 23,
+      "starts": 22,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Siosifa Talakai",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 23,
+      "starts": 3,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Alex Seyfarth",
+      "club_2026": "Wests Tigers",
+      "games": 23,
+      "starts": 8,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Tom Starling",
+      "club_2026": "Canberra Raiders",
+      "games": 23,
+      "starts": 15,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Spencer Leniu",
+      "club_2026": "Sydney Roosters",
+      "games": 23,
+      "starts": 9,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Reece Robson",
+      "club_2026": "Sydney Roosters",
+      "games": 23,
+      "starts": 22,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Beau Fermor",
+      "club_2026": "Gold Coast Titans",
+      "games": 23,
+      "starts": 23,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Braydon Trindall",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 23,
+      "starts": 23,
+      "tries": 9,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Terrell May",
+      "club_2026": "Wests Tigers",
+      "games": 23,
+      "starts": 22,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jason Saab",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 23,
+      "starts": 23,
+      "tries": 15,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Teig Wilton",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 23,
+      "starts": 22,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "KL Iro",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 23,
+      "starts": 23,
+      "tries": 12,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Sione Fainu",
+      "club_2026": "Wests Tigers",
+      "games": 23,
+      "starts": 12,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Matt Burton",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 23,
+      "starts": 23,
+      "tries": 9,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Josh Addo-Carr",
+      "club_2026": "Parramatta Eels",
+      "games": 23,
+      "starts": 23,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Ethan Sanders",
+      "club_2026": "Canberra Raiders",
+      "games": 23,
+      "starts": 23,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jesse Colquhoun",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 23,
+      "starts": 19,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Sam Walker",
+      "club_2026": "Sydney Roosters",
+      "games": 23,
+      "starts": 23,
+      "tries": 11,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Griffin Neame",
+      "club_2026": "North Queensland Cowboys",
+      "games": 23,
+      "starts": 9,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Reuben Garrick",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 23,
+      "starts": 23,
+      "tries": 11,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Lehi Hopoate",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 23,
+      "starts": 23,
+      "tries": 19,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Klese Haas",
+      "club_2026": "Gold Coast Titans",
+      "games": 23,
+      "starts": 8,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Billy Phillips",
+      "club_2026": "Penrith Panthers",
+      "games": 23,
+      "starts": 1,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Cooper Bai",
+      "club_2026": "Gold Coast Titans",
+      "games": 23,
+      "starts": 9,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Mark Nawaqanitawase",
+      "club_2026": "Sydney Roosters",
+      "games": 23,
+      "starts": 23,
+      "tries": 22,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Francis Molo",
+      "club_2026": "Dolphins",
+      "games": 22,
+      "starts": 14,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Jamal Fogarty",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 22,
+      "starts": 22,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Dallin Watene-Zelezniak",
+      "club_2026": "Warriors",
+      "games": 22,
+      "starts": 22,
+      "tries": 20,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Alex Johnston",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 22,
+      "starts": 22,
+      "tries": 30,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Dylan Walker",
+      "club_2026": "Parramatta Eels",
+      "games": 22,
+      "starts": 4,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=1&season=30&sort=Apps"
+    },
+    {
+      "player": "Kodi Nikorima",
+      "club_2026": "Dolphins",
+      "games": 22,
+      "starts": 22,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Brian Kelly",
+      "club_2026": "Parramatta Eels",
+      "games": 22,
+      "starts": 22,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Connor Tracey",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 22,
+      "starts": 22,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Reed Mahoney",
+      "club_2026": "North Queensland Cowboys",
+      "games": 22,
+      "starts": 22,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Kurtis Morrin",
+      "club_2026": "Gold Coast Titans",
+      "games": 22,
+      "starts": 6,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Nicho Hynes",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 22,
+      "starts": 22,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Corey Horsburgh",
+      "club_2026": "Canberra Raiders",
+      "games": 22,
+      "starts": 19,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "AJ Brimson",
+      "club_2026": "Gold Coast Titans",
+      "games": 22,
+      "starts": 22,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Chanel Harris-Tavita",
+      "club_2026": "Warriors",
+      "games": 22,
+      "starts": 22,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Trey Mooney",
+      "club_2026": "Newcastle Knights",
+      "games": 22,
+      "starts": 21,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Reuben Cotter",
+      "club_2026": "North Queensland Cowboys",
+      "games": 22,
+      "starts": 22,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Taine Tuaupiki",
+      "club_2026": "Warriors",
+      "games": 22,
+      "starts": 20,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Samuel Healey",
+      "club_2026": "Warriors",
+      "games": 22,
+      "starts": 1,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Hugo Savala",
+      "club_2026": "Sydney Roosters",
+      "games": 22,
+      "starts": 19,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Tallis Duncan",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 22,
+      "starts": 20,
+      "tries": 12,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jayden Campbell",
+      "club_2026": "Gold Coast Titans",
+      "games": 22,
+      "starts": 22,
+      "tries": 12,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jordan Riki",
+      "club_2026": "Brisbane Broncos",
+      "games": 22,
+      "starts": 22,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Ali Leiataua",
+      "club_2026": "Warriors",
+      "games": 22,
+      "starts": 22,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Isaiya Katoa",
+      "club_2026": "Dolphins",
+      "games": 22,
+      "starts": 22,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Josiah Karapani",
+      "club_2026": "Brisbane Broncos",
+      "games": 22,
+      "starts": 22,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Ezra Mam",
+      "club_2026": "Brisbane Broncos",
+      "games": 22,
+      "starts": 19,
+      "tries": 10,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Toby Couchman",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 22,
+      "starts": 20,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Demitric Vaimauga",
+      "club_2026": "Warriors",
+      "games": 22,
+      "starts": 0,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "James Tedesco",
+      "club_2026": "Sydney Roosters",
+      "games": 21,
+      "starts": 21,
+      "tries": 12,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Lindsay Collins",
+      "club_2026": "Sydney Roosters",
+      "games": 21,
+      "starts": 16,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Braidon Burns",
+      "club_2026": "North Queensland Cowboys",
+      "games": 21,
+      "starts": 21,
+      "tries": 16,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Ray Stone",
+      "club_2026": "Dolphins",
+      "games": 21,
+      "starts": 0,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Oregon Kaufusi",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 21,
+      "starts": 4,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Blayke Brailey",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 21,
+      "starts": 21,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Kyle Flanagan",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 21,
+      "starts": 21,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Briton Nikora",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 21,
+      "starts": 18,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Zac Hosking",
+      "club_2026": "Canberra Raiders",
+      "games": 21,
+      "starts": 16,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Thomas Flegler",
+      "club_2026": "Dolphins",
+      "games": 21,
+      "starts": 18,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Tino Fa'asuamaleaui",
+      "club_2026": "Gold Coast Titans",
+      "games": 21,
+      "starts": 21,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Thomas Mikaele",
+      "club_2026": "North Queensland Cowboys",
+      "games": 21,
+      "starts": 9,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Harry Grant",
+      "club_2026": "Melbourne Storm",
+      "games": 21,
+      "starts": 17,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Ben Trbojevic",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 21,
+      "starts": 21,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Kotoni Staggs",
+      "club_2026": "Brisbane Broncos",
+      "games": 21,
+      "starts": 21,
+      "tries": 9,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Haumole Olakau'atu",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 21,
+      "starts": 21,
+      "tries": 9,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Sunia Turuva",
+      "club_2026": "Wests Tigers",
+      "games": 21,
+      "starts": 21,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Chris Randall",
+      "club_2026": "Gold Coast Titans",
+      "games": 21,
+      "starts": 17,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Trent Loiero",
+      "club_2026": "Melbourne Storm",
+      "games": 21,
+      "starts": 20,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Max Plath",
+      "club_2026": "Dolphins",
+      "games": 21,
+      "starts": 13,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Paul Alamoti",
+      "club_2026": "Penrith Panthers",
+      "games": 21,
+      "starts": 21,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Daniel Atkinson",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 21,
+      "starts": 21,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Hamiso Tabuai-Fidow",
+      "club_2026": "Dolphins",
+      "games": 21,
+      "starts": 21,
+      "tries": 14,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Morgan Smithies",
+      "club_2026": "Canberra Raiders",
+      "games": 21,
+      "starts": 10,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Ethan Strange",
+      "club_2026": "Canberra Raiders",
+      "games": 21,
+      "starts": 20,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Harry Hayes",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 21,
+      "starts": 5,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Blaize Talagi",
+      "club_2026": "Penrith Panthers",
+      "games": 21,
+      "starts": 20,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Arama Hau",
+      "club_2026": "Gold Coast Titans",
+      "games": 21,
+      "starts": 17,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jahream Bula",
+      "club_2026": "Wests Tigers",
+      "games": 21,
+      "starts": 21,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Tanner Stowers-Smith",
+      "club_2026": "Warriors",
+      "games": 21,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Leka Halasima",
+      "club_2026": "Warriors",
+      "games": 21,
+      "starts": 18,
+      "tries": 10,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Isaah Yeo",
+      "club_2026": "Penrith Panthers",
+      "games": 20,
+      "starts": 18,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jarome Luai",
+      "club_2026": "Wests Tigers",
+      "games": 20,
+      "starts": 20,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Ben Talty",
+      "club_2026": "Brisbane Broncos",
+      "games": 20,
+      "starts": 2,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Cameron Murray",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 20,
+      "starts": 19,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Victor Radley",
+      "club_2026": "Sydney Roosters",
+      "games": 20,
+      "starts": 20,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Freddy Lussick",
+      "club_2026": "Penrith Panthers",
+      "games": 20,
+      "starts": 17,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Max King",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 20,
+      "starts": 20,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Taniela Paseka",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 20,
+      "starts": 20,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Nick Meaney",
+      "club_2026": "Melbourne Storm",
+      "games": 20,
+      "starts": 20,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Harrison Graham",
+      "club_2026": "Newcastle Knights",
+      "games": 20,
+      "starts": 2,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jacob Preston",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 20,
+      "starts": 19,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Stephen Crichton",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 20,
+      "starts": 20,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jacob Kiraz",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 20,
+      "starts": 20,
+      "tries": 9,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Zac Laybutt",
+      "club_2026": "North Queensland Cowboys",
+      "games": 20,
+      "starts": 19,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Selwyn Cobbo",
+      "club_2026": "Dolphins",
+      "games": 20,
+      "starts": 20,
+      "tries": 18,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Sione Katoa",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 20,
+      "starts": 20,
+      "tries": 19,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Oliver Pascoe",
+      "club_2026": "Gold Coast Titans",
+      "games": 20,
+      "starts": 14,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Ryan Couchman",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 20,
+      "starts": 15,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Casey McLean",
+      "club_2026": "Penrith Panthers",
+      "games": 20,
+      "starts": 20,
+      "tries": 11,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jojo Fifita",
+      "club_2026": "Gold Coast Titans",
+      "games": 20,
+      "starts": 20,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Felise Kaufusi",
+      "club_2026": "Dolphins",
+      "games": 19,
+      "starts": 8,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Apisai Koroisau",
+      "club_2026": "Wests Tigers",
+      "games": 19,
+      "starts": 18,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack Wighton",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 19,
+      "starts": 19,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Cameron McInnes",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 19,
+      "starts": 17,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Nathan Brown",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 19,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Mitchell Moses",
+      "club_2026": "Parramatta Eels",
+      "games": 19,
+      "starts": 19,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Cameron Munster",
+      "club_2026": "Melbourne Storm",
+      "games": 19,
+      "starts": 19,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Soni Luke",
+      "club_2026": "North Queensland Cowboys",
+      "games": 19,
+      "starts": 3,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Josh Kerr",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 19,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Kalyn Ponga",
+      "club_2026": "Newcastle Knights",
+      "games": 19,
+      "starts": 19,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Campbell Graham",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 19,
+      "starts": 19,
+      "tries": 14,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Dylan Lucas",
+      "club_2026": "Newcastle Knights",
+      "games": 19,
+      "starts": 16,
+      "tries": 10,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Enari Tuala",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 19,
+      "starts": 19,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Kitione Kautoga",
+      "club_2026": "Parramatta Eels",
+      "games": 19,
+      "starts": 19,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Matthew Timoko",
+      "club_2026": "Canberra Raiders",
+      "games": 19,
+      "starts": 18,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Ronald Volkman",
+      "club_2026": "Parramatta Eels",
+      "games": 19,
+      "starts": 19,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Alofiana Khan-Pereira",
+      "club_2026": "Warriors",
+      "games": 19,
+      "starts": 18,
+      "tries": 16,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Xavier Savage",
+      "club_2026": "Canberra Raiders",
+      "games": 19,
+      "starts": 19,
+      "tries": 13,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Setu Tu",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 19,
+      "starts": 17,
+      "tries": 10,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Alec MacDonald",
+      "club_2026": "Melbourne Storm",
+      "games": 19,
+      "starts": 3,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Leo Thompson",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 19,
+      "starts": 19,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Tolutau Koula",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 19,
+      "starts": 19,
+      "tries": 9,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Ben Hunt",
+      "club_2026": "Brisbane Broncos",
+      "games": 18,
+      "starts": 8,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack de Belin",
+      "club_2026": "Parramatta Eels",
+      "games": 18,
+      "starts": 16,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Daniel Tupou",
+      "club_2026": "Sydney Roosters",
+      "games": 18,
+      "starts": 18,
+      "tries": 15,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Kurt Mann",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 18,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=2&season=30&sort=Apps"
+    },
+    {
+      "player": "Jahrome Hughes",
+      "club_2026": "Melbourne Storm",
+      "games": 18,
+      "starts": 18,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Luke Garner",
+      "club_2026": "Penrith Panthers",
+      "games": 18,
+      "starts": 8,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jacob Saifiti",
+      "club_2026": "Newcastle Knights",
+      "games": 18,
+      "starts": 17,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jeremy Marshall-King",
+      "club_2026": "Dolphins",
+      "games": 18,
+      "starts": 16,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Euan Aitken",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 18,
+      "starts": 12,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Pasami Saulo",
+      "club_2026": "Newcastle Knights",
+      "games": 18,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Sean Keppie",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 18,
+      "starts": 6,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Luca Moretti",
+      "club_2026": "Parramatta Eels",
+      "games": 18,
+      "starts": 14,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Liam Martin",
+      "club_2026": "Penrith Panthers",
+      "games": 18,
+      "starts": 18,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Patrick Carrigan",
+      "club_2026": "Brisbane Broncos",
+      "games": 18,
+      "starts": 18,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Cory Paix",
+      "club_2026": "Brisbane Broncos",
+      "games": 18,
+      "starts": 18,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Bradman Best",
+      "club_2026": "Newcastle Knights",
+      "games": 18,
+      "starts": 18,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Mathew Feagai",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 18,
+      "starts": 15,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Tyran Wishart",
+      "club_2026": "Melbourne Storm",
+      "games": 18,
+      "starts": 10,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Thomas Cant",
+      "club_2026": "Newcastle Knights",
+      "games": 18,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Tyrell Sloan",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 18,
+      "starts": 16,
+      "tries": 12,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Sean Russell",
+      "club_2026": "Parramatta Eels",
+      "games": 18,
+      "starts": 17,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Billy Smith",
+      "club_2026": "Sydney Roosters",
+      "games": 18,
+      "starts": 18,
+      "tries": 13,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jamie Humphreys",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 18,
+      "starts": 6,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Deine Mariner",
+      "club_2026": "Brisbane Broncos",
+      "games": 18,
+      "starts": 18,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Joe Chan",
+      "club_2026": "Melbourne Storm",
+      "games": 18,
+      "starts": 13,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Cody Hopwood",
+      "club_2026": "Newcastle Knights",
+      "games": 18,
+      "starts": 11,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "William Warbrick",
+      "club_2026": "Melbourne Storm",
+      "games": 18,
+      "starts": 18,
+      "tries": 16,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Loko Jnr Pasifiki Tonga",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 18,
+      "starts": 15,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Fletcher Hunt",
+      "club_2026": "Newcastle Knights",
+      "games": 18,
+      "starts": 13,
+      "tries": 13,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Junior Paulo",
+      "club_2026": "Parramatta Eels",
+      "games": 17,
+      "starts": 13,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Clinton Gutherson",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 17,
+      "starts": 17,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Mitchell Barnett",
+      "club_2026": "Warriors",
+      "games": 17,
+      "starts": 13,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "David Fifita",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 17,
+      "starts": 17,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack Cogger",
+      "club_2026": "Penrith Panthers",
+      "games": 17,
+      "starts": 7,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Brandon Smith",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 17,
+      "starts": 17,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Egan Butcher",
+      "club_2026": "Sydney Roosters",
+      "games": 17,
+      "starts": 5,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Brandon Wakeham",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 17,
+      "starts": 14,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Kelma Tuilagi",
+      "club_2026": "Parramatta Eels",
+      "games": 17,
+      "starts": 14,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Ronaldo Mulitalo",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 17,
+      "starts": 17,
+      "tries": 13,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Payne Haas",
+      "club_2026": "Brisbane Broncos",
+      "games": 17,
+      "starts": 17,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Kobe Hetherington",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 17,
+      "starts": 10,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Adam Pompey",
+      "club_2026": "Warriors",
+      "games": 17,
+      "starts": 16,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Murray Taulagi",
+      "club_2026": "North Queensland Cowboys",
+      "games": 17,
+      "starts": 17,
+      "tries": 11,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Liam Henry",
+      "club_2026": "Penrith Panthers",
+      "games": 17,
+      "starts": 10,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack Howarth",
+      "club_2026": "Melbourne Storm",
+      "games": 17,
+      "starts": 17,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Kurt Donoghoe",
+      "club_2026": "Dolphins",
+      "games": 17,
+      "starts": 0,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jed Stuart",
+      "club_2026": "Canberra Raiders",
+      "games": 17,
+      "starts": 15,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Moses Leo",
+      "club_2026": "Melbourne Storm",
+      "games": 17,
+      "starts": 17,
+      "tries": 11,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Charnze Nicoll-Klokstad",
+      "club_2026": "Warriors",
+      "games": 16,
+      "starts": 14,
+      "tries": 12,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jayden Brailey",
+      "club_2026": "Canberra Raiders",
+      "games": 16,
+      "starts": 5,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Alex Twal",
+      "club_2026": "Wests Tigers",
+      "games": 16,
+      "starts": 16,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Angus Crichton",
+      "club_2026": "Sydney Roosters",
+      "games": 16,
+      "starts": 13,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Sam McIntyre",
+      "club_2026": "North Queensland Cowboys",
+      "games": 16,
+      "starts": 10,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Josh Curran",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 16,
+      "starts": 5,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Emre Guler",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 16,
+      "starts": 11,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Bronson Xerri",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 16,
+      "starts": 14,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Ethan Bullemor",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 16,
+      "starts": 4,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Simi Sasagi",
+      "club_2026": "Canberra Raiders",
+      "games": 16,
+      "starts": 15,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Gehamat Shibasaki",
+      "club_2026": "Brisbane Broncos",
+      "games": 16,
+      "starts": 13,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Samuela Fainu",
+      "club_2026": "Wests Tigers",
+      "games": 16,
+      "starts": 16,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Reece Walsh",
+      "club_2026": "Brisbane Broncos",
+      "games": 16,
+      "starts": 16,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Dylan Egan",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 16,
+      "starts": 16,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack Bostock",
+      "club_2026": "Dolphins",
+      "games": 16,
+      "starts": 16,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jye Gray",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 16,
+      "starts": 13,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Matthew Lodge",
+      "club_2026": "North Queensland Cowboys",
+      "games": 15,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Luke Brooks",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 15,
+      "starts": 15,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Kurt Capewell",
+      "club_2026": "Warriors",
+      "games": 15,
+      "starts": 15,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Viliame Kikau",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 15,
+      "starts": 14,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Matthew Dufty",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 15,
+      "starts": 13,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Moses Suli",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 15,
+      "starts": 15,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Sebastian Kris",
+      "club_2026": "Canberra Raiders",
+      "games": 15,
+      "starts": 14,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jackson Ford",
+      "club_2026": "Warriors",
+      "games": 15,
+      "starts": 13,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jock Madden",
+      "club_2026": "Wests Tigers",
+      "games": 15,
+      "starts": 13,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Dylan Brown",
+      "club_2026": "Newcastle Knights",
+      "games": 15,
+      "starts": 15,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Sitili Tupouniua",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 15,
+      "starts": 6,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jayden Sullivan",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 15,
+      "starts": 7,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Daine Laurie",
+      "club_2026": "Canberra Raiders",
+      "games": 15,
+      "starts": 6,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jordan Samrani",
+      "club_2026": "Parramatta Eels",
+      "games": 15,
+      "starts": 15,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Izack Tago",
+      "club_2026": "Penrith Panthers",
+      "games": 15,
+      "starts": 9,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Owen Pattie",
+      "club_2026": "Canberra Raiders",
+      "games": 15,
+      "starts": 9,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Simione Laiafi",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 15,
+      "starts": 10,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Savelio Tamale",
+      "club_2026": "Canberra Raiders",
+      "games": 15,
+      "starts": 15,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Francis Manuleleua",
+      "club_2026": "Newcastle Knights",
+      "games": 15,
+      "starts": 13,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Adam Reynolds",
+      "club_2026": "Brisbane Broncos",
+      "games": 14,
+      "starts": 14,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Luciano Leilua",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 14,
+      "starts": 8,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Tom Trbojevic",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 14,
+      "starts": 14,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jesse Ramien",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 14,
+      "starts": 14,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jacob Liddle",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 14,
+      "starts": 3,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Toby Rudolf",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 14,
+      "starts": 11,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Adam Doueihi",
+      "club_2026": "Wests Tigers",
+      "games": 14,
+      "starts": 14,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Hudson Young",
+      "club_2026": "Canberra Raiders",
+      "games": 14,
+      "starts": 13,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Clayton Faulalo",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 14,
+      "starts": 13,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Oryn Keeley",
+      "club_2026": "2 clubs",
+      "games": 14,
+      "starts": 9,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Tom Dearden",
+      "club_2026": "North Queensland Cowboys",
+      "games": 14,
+      "starts": 14,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Sam Tuivaiti",
+      "club_2026": "Parramatta Eels",
+      "games": 14,
+      "starts": 6,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Heamasi Makasini",
+      "club_2026": "Wests Tigers",
+      "games": 14,
+      "starts": 12,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Josh Patston",
+      "club_2026": "Gold Coast Titans",
+      "games": 14,
+      "starts": 4,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Josh Papali'i",
+      "club_2026": "Canberra Raiders",
+      "games": 13,
+      "starts": 5,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack Gosiewski",
+      "club_2026": "Brisbane Broncos",
+      "games": 13,
+      "starts": 6,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Te Maire Martin",
+      "club_2026": "Warriors",
+      "games": 13,
+      "starts": 12,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Patrick Herbert",
+      "club_2026": "Wests Tigers",
+      "games": 13,
+      "starts": 12,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Sam Verrills",
+      "club_2026": "Gold Coast Titans",
+      "games": 13,
+      "starts": 9,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Lachlan Ilias",
+      "club_2026": "Gold Coast Titans",
+      "games": 13,
+      "starts": 11,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Harrison Edwards",
+      "club_2026": "2 clubs",
+      "games": 13,
+      "starts": 4,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=3&season=30&sort=Apps"
+    },
+    {
+      "player": "Shawn Blore",
+      "club_2026": "Melbourne Storm",
+      "games": 13,
+      "starts": 8,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Eddie Ieremia-Toeava",
+      "club_2026": "Warriors",
+      "games": 13,
+      "starts": 1,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Brad Schneider",
+      "club_2026": "Dolphins",
+      "games": 13,
+      "starts": 7,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Joash Papali'i",
+      "club_2026": "Parramatta Eels",
+      "games": 13,
+      "starts": 10,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Ashton Ward",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 13,
+      "starts": 13,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Latu Fainu",
+      "club_2026": "Wests Tigers",
+      "games": 13,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Isaiah Iongi",
+      "club_2026": "Parramatta Eels",
+      "games": 13,
+      "starts": 13,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jeral Skelton",
+      "club_2026": "Wests Tigers",
+      "games": 13,
+      "starts": 11,
+      "tries": 8,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Va'a Semu",
+      "club_2026": "Brisbane Broncos",
+      "games": 13,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Royce Hunt",
+      "club_2026": "Wests Tigers",
+      "games": 12,
+      "starts": 0,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Latrell Mitchell",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 12,
+      "starts": 11,
+      "tries": 12,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Corey Waddell",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 12,
+      "starts": 3,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Mawene Hiroti",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 12,
+      "starts": 12,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Hohepa Puru",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 12,
+      "starts": 5,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Will Penisini",
+      "club_2026": "Parramatta Eels",
+      "games": 12,
+      "starts": 12,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Samuel Stonestreet",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 12,
+      "starts": 12,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Cody Ramsey",
+      "club_2026": "Sydney Roosters",
+      "games": 12,
+      "starts": 10,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Lachlan Crouch",
+      "club_2026": "Newcastle Knights",
+      "games": 12,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Brendan Piakura",
+      "club_2026": "Brisbane Broncos",
+      "games": 12,
+      "starts": 11,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Grant Anderson",
+      "club_2026": "Brisbane Broncos",
+      "games": 12,
+      "starts": 12,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Josh Feledy",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 12,
+      "starts": 6,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Kai Pearce-Paul",
+      "club_2026": "Wests Tigers",
+      "games": 12,
+      "starts": 12,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Teancum Brown",
+      "club_2026": "Parramatta Eels",
+      "games": 12,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Siulagi Tuimalatu-Brown",
+      "club_2026": "Melbourne Storm",
+      "games": 12,
+      "starts": 11,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Bronson Garlick",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 11,
+      "starts": 10,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Blake Lawrie",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 11,
+      "starts": 4,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Trent Toelau",
+      "club_2026": "Melbourne Storm",
+      "games": 11,
+      "starts": 7,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Noah Martin",
+      "club_2026": "Canberra Raiders",
+      "games": 11,
+      "starts": 9,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jacob Halangahu",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 11,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Zane Harrison",
+      "club_2026": "Gold Coast Titans",
+      "games": 11,
+      "starts": 11,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Roger Tuivasa-Sheck",
+      "club_2026": "Warriors",
+      "games": 10,
+      "starts": 10,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Bunty Afoa",
+      "club_2026": "Wests Tigers",
+      "games": 10,
+      "starts": 6,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jake Averillo",
+      "club_2026": "Dolphins",
+      "games": 10,
+      "starts": 10,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jesse Arthars",
+      "club_2026": "Brisbane Broncos",
+      "games": 10,
+      "starts": 9,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Tanah Boyd",
+      "club_2026": "Warriors",
+      "games": 10,
+      "starts": 10,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Preston Riki",
+      "club_2026": "Brisbane Broncos",
+      "games": 10,
+      "starts": 8,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Peter Mamouzelos",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 10,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Davvy Moale",
+      "club_2026": "Melbourne Storm",
+      "games": 10,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Ryley Smith",
+      "club_2026": "Parramatta Eels",
+      "games": 10,
+      "starts": 10,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Saxon Pryke",
+      "club_2026": "Parramatta Eels",
+      "games": 10,
+      "starts": 4,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Ativalu Lisati",
+      "club_2026": "Melbourne Storm",
+      "games": 10,
+      "starts": 10,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Thomas Duffy",
+      "club_2026": "Brisbane Broncos",
+      "games": 10,
+      "starts": 7,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jeremiah Nanai",
+      "club_2026": "North Queensland Cowboys",
+      "games": 10,
+      "starts": 8,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Siale Faeamani",
+      "club_2026": "Gold Coast Titans",
+      "games": 10,
+      "starts": 10,
+      "tries": 5,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Lyhkan King-Togia",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 10,
+      "starts": 8,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jethro Rinakama",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 10,
+      "starts": 10,
+      "tries": 7,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Marata Niukore",
+      "club_2026": "Warriors",
+      "games": 9,
+      "starts": 3,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack Hetherington",
+      "club_2026": "Melbourne Storm",
+      "games": 9,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Mitch Kenny",
+      "club_2026": "Penrith Panthers",
+      "games": 9,
+      "starts": 9,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jaiyden Hunt",
+      "club_2026": "Brisbane Broncos",
+      "games": 9,
+      "starts": 6,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Taylan May",
+      "club_2026": "Wests Tigers",
+      "games": 9,
+      "starts": 9,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Aublix Tawha",
+      "club_2026": "Brisbane Broncos",
+      "games": 9,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Christian Tuipulotu",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 9,
+      "starts": 8,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Starford To'a",
+      "club_2026": "Wests Tigers",
+      "games": 9,
+      "starts": 8,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Billy Scott",
+      "club_2026": "Penrith Panthers",
+      "games": 9,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Tony Sukkar",
+      "club_2026": "Wests Tigers",
+      "games": 9,
+      "starts": 7,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jaylan De Groot",
+      "club_2026": "Gold Coast Titans",
+      "games": 9,
+      "starts": 9,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Luke Laulilii",
+      "club_2026": "2 clubs",
+      "games": 9,
+      "starts": 9,
+      "tries": 6,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Joey Walsh",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 9,
+      "starts": 8,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Marcelo Montoya",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 8,
+      "starts": 8,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jaydn Su'A",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 8,
+      "starts": 7,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Samuel Hughes",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 8,
+      "starts": 8,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Manaia Waitere",
+      "club_2026": "Melbourne Storm",
+      "games": 8,
+      "starts": 5,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Latrell Siegwalt",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 8,
+      "starts": 8,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Charlie Guymer",
+      "club_2026": "Parramatta Eels",
+      "games": 8,
+      "starts": 5,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Faaletino Tavana",
+      "club_2026": "Wests Tigers",
+      "games": 8,
+      "starts": 6,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Tevita Naufahu",
+      "club_2026": "Dolphins",
+      "games": 8,
+      "starts": 7,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Corey Jensen",
+      "club_2026": "Brisbane Broncos",
+      "games": 7,
+      "starts": 7,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Adam Elliott",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 7,
+      "starts": 5,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jake Turpin",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 7,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Billy Walters",
+      "club_2026": "Brisbane Broncos",
+      "games": 7,
+      "starts": 5,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Trai Fuller",
+      "club_2026": "Dolphins",
+      "games": 7,
+      "starts": 6,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "John Bateman",
+      "club_2026": "North Queensland Cowboys",
+      "games": 7,
+      "starts": 2,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Lipoi Hopoi",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 7,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Junior Tupou",
+      "club_2026": "2 clubs",
+      "games": 7,
+      "starts": 6,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Kai O'Donnell",
+      "club_2026": "North Queensland Cowboys",
+      "games": 7,
+      "starts": 5,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Niwhai Puru",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 7,
+      "starts": 6,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jonah Pezet",
+      "club_2026": "Parramatta Eels",
+      "games": 7,
+      "starts": 7,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Hayze Perham",
+      "club_2026": "Brisbane Broncos",
+      "games": 7,
+      "starts": 6,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Blake Mozer",
+      "club_2026": "Brisbane Broncos",
+      "games": 7,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack Underhill",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 7,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Joseph Roddy",
+      "club_2026": "Canberra Raiders",
+      "games": 7,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jenson Taumoepeau",
+      "club_2026": "Gold Coast Titans",
+      "games": 6,
+      "starts": 6,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Toni Mataele",
+      "club_2026": "Parramatta Eels",
+      "games": 6,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Edward Kosi",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 6,
+      "starts": 6,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Sean O'Sullivan",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 6,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jack Cole",
+      "club_2026": "Penrith Panthers",
+      "games": 6,
+      "starts": 6,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Heath Mason",
+      "club_2026": "Wests Tigers",
+      "games": 6,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Jonathan Sua",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 6,
+      "starts": 5,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Liam Le Blanc",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 6,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Angus Hinchey",
+      "club_2026": "Melbourne Storm",
+      "games": 6,
+      "starts": 0,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Alekolasimi Jones",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 6,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Sio Siua Taukeiaho",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 5,
+      "starts": 1,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Hame Sele",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 5,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Junior Pauga",
+      "club_2026": "Sydney Roosters",
+      "games": 5,
+      "starts": 4,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Kalani Leuluai-Going",
+      "club_2026": "Penrith Panthers",
+      "games": 5,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Luke Sommerton",
+      "club_2026": "Gold Coast Titans",
+      "games": 5,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Bailey Simonsson",
+      "club_2026": "Parramatta Eels",
+      "games": 5,
+      "starts": 5,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Tommy Talau",
+      "club_2026": "Sydney Roosters",
+      "games": 5,
+      "starts": 4,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Tristan Hope",
+      "club_2026": "Wests Tigers",
+      "games": 5,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=4&season=30&sort=Apps"
+    },
+    {
+      "player": "Ethan Roberts",
+      "club_2026": "Wests Tigers",
+      "games": 5,
+      "starts": 1,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Joshua Rogers",
+      "club_2026": "Brisbane Broncos",
+      "games": 5,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Dean Ieremia",
+      "club_2026": "Gold Coast Titans",
+      "games": 5,
+      "starts": 5,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Matt Nicholson",
+      "club_2026": "Canberra Raiders",
+      "games": 5,
+      "starts": 3,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jacob Webster",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 5,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Ethan King",
+      "club_2026": "North Queensland Cowboys",
+      "games": 5,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Luron Patea",
+      "club_2026": "Penrith Panthers",
+      "games": 5,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Benaiah Ioelu",
+      "club_2026": "Sydney Roosters",
+      "games": 5,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Tui Kamikamica",
+      "club_2026": "Melbourne Storm",
+      "games": 4,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jayden Berrell",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 4,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Matt Doorey",
+      "club_2026": "Parramatta Eels",
+      "games": 4,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Luke Metcalf",
+      "club_2026": "Warriors",
+      "games": 4,
+      "starts": 4,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Brodie Jones",
+      "club_2026": "Newcastle Knights",
+      "games": 4,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jackson Shereb",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 4,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Liam Sutton",
+      "club_2026": "North Queensland Cowboys",
+      "games": 4,
+      "starts": 4,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Solomone Saukuru",
+      "club_2026": "Wests Tigers",
+      "games": 4,
+      "starts": 4,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Josese Lanyon",
+      "club_2026": "Wests Tigers",
+      "games": 4,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Nicholas Lenaz",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 4,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Braden Hamlin-Uele",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 4,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "John Radel",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 4,
+      "starts": 2,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Stanley Huen",
+      "club_2026": "Melbourne Storm",
+      "games": 4,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Apa Twidle",
+      "club_2026": "Parramatta Eels",
+      "games": 4,
+      "starts": 3,
+      "tries": 4,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Luke Hanson",
+      "club_2026": "Warriors",
+      "games": 3,
+      "starts": 3,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Blake Wilson",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 3,
+      "starts": 2,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Max Feagai",
+      "club_2026": "Gold Coast Titans",
+      "games": 3,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Mavrik Geyer",
+      "club_2026": "Wests Tigers",
+      "games": 3,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Wiremu Greig",
+      "club_2026": "North Queensland Cowboys",
+      "games": 3,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Caleb Navale",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 3,
+      "starts": 0,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Blake Steep",
+      "club_2026": "Sydney Roosters",
+      "games": 3,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Araz Nanva",
+      "club_2026": "Parramatta Eels",
+      "games": 3,
+      "starts": 3,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Thomas Fletcher",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 3,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Makaia Tafua",
+      "club_2026": "Warriors",
+      "games": 3,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Morgan Gannon",
+      "club_2026": "Warriors",
+      "games": 3,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Hayden Buchanan",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 3,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jaxen Edgar",
+      "club_2026": "Penrith Panthers",
+      "games": 3,
+      "starts": 3,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Tuku Hau Tapuha",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 3,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Hugo Peel",
+      "club_2026": "Melbourne Storm",
+      "games": 3,
+      "starts": 2,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jared Haywood",
+      "club_2026": "Wests Tigers",
+      "games": 3,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Bodhi Sharpley",
+      "club_2026": "Gold Coast Titans",
+      "games": 3,
+      "starts": 0,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Rex Bassingthwaighte",
+      "club_2026": "Sydney Roosters",
+      "games": 3,
+      "starts": 2,
+      "tries": 3,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Dayne Jennings",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 3,
+      "starts": 2,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Brian Pouniu",
+      "club_2026": "Dolphins",
+      "games": 3,
+      "starts": 3,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Antonio Verhoeven",
+      "club_2026": "Brisbane Broncos",
+      "games": 3,
+      "starts": 2,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jai Arrow",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 2,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Connor Muhleisen",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 2,
+      "starts": 0,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "J'maine Hopgood",
+      "club_2026": "Parramatta Eels",
+      "games": 2,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Riley Jones",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 2,
+      "starts": 2,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Fletcher Baker",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 2,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Moala Graham-Taufa",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 2,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Charlie Murray",
+      "club_2026": "Wests Tigers",
+      "games": 2,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jett Liu",
+      "club_2026": "Gold Coast Titans",
+      "games": 2,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Tukimihia Simpkins",
+      "club_2026": "Gold Coast Titans",
+      "games": 2,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Robert Derby",
+      "club_2026": "North Queensland Cowboys",
+      "games": 2,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Paul Bryan",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 2,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Wilson De Courcey",
+      "club_2026": "Newcastle Knights",
+      "games": 2,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Kade Reed",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 2,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Toby Rodwell",
+      "club_2026": "Sydney Roosters",
+      "games": 2,
+      "starts": 1,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jed Reardon",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 2,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "David Fale",
+      "club_2026": "St. George Illawarra Dragons",
+      "games": 2,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Elijah Salesa-Leaumoana",
+      "club_2026": "Newcastle Knights",
+      "games": 2,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Kaiden Lahrs",
+      "club_2026": "North Queensland Cowboys",
+      "games": 2,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Reece Foley",
+      "club_2026": "Sydney Roosters",
+      "games": 2,
+      "starts": 2,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Hayden Watson",
+      "club_2026": "Melbourne Storm",
+      "games": 2,
+      "starts": 2,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Taylor Losalu",
+      "club_2026": "Sydney Roosters",
+      "games": 2,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Vena Patuki-Case",
+      "club_2026": "Canberra Raiders",
+      "games": 2,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Marion Seve",
+      "club_2026": "Melbourne Storm",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Aaron Schoupp",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Bayleigh Bentley-Hape",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 1,
+      "starts": 1,
+      "tries": 1,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Brent Woolf",
+      "club_2026": "Dolphins",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Tyson Gamble",
+      "club_2026": "Newcastle Knights",
+      "games": 1,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Zach Dockar-Clay",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 1,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Peter Hola",
+      "club_2026": "Newcastle Knights",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Gordon Chan Kum Tong",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Joshua Coric",
+      "club_2026": "Brisbane Broncos",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Riley Price",
+      "club_2026": "Warriors",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Vaka Aho",
+      "club_2026": "Wests Tigers",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Talanoa Penitani",
+      "club_2026": "South Sydney Rabbitohs",
+      "games": 1,
+      "starts": 1,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Hayden Barton",
+      "club_2026": "Sydney Roosters",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "James Schiller",
+      "club_2026": "Newcastle Knights",
+      "games": 1,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Adam Christensen",
+      "club_2026": "Gold Coast Titans",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Aston Warwick",
+      "club_2026": "Sydney Roosters",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Keagan Russell-Smith",
+      "club_2026": "Melbourne Storm",
+      "games": 1,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Cooper Toy",
+      "club_2026": "Canterbury-Bankstown Bulldogs",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Preston Conn",
+      "club_2026": "Melbourne Storm",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Chevy Stewart",
+      "club_2026": "Canberra Raiders",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Josiah Pahulu",
+      "club_2026": "Melbourne Storm",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jett Cleary",
+      "club_2026": "Warriors",
+      "games": 1,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "De La Salle Va'a",
+      "club_2026": "Sydney Roosters",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Michael Gabrael",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 1,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Jordan Uta",
+      "club_2026": "Canberra Raiders",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Riley Pollard",
+      "club_2026": "Cronulla-Sutherland Sharks",
+      "games": 1,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Malachi Smith",
+      "club_2026": "Canberra Raiders",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Lewis Symonds",
+      "club_2026": "Dolphins",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Cameron Bukowski",
+      "club_2026": "Brisbane Broncos",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Xavier Kerrisk",
+      "club_2026": "North Queensland Cowboys",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Gabriel Satrick",
+      "club_2026": "Melbourne Storm",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Luke Gale",
+      "club_2026": "Brisbane Broncos",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Onitoni Large",
+      "club_2026": "Manly-Warringah Sea Eagles",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "John Fineanganofo",
+      "club_2026": "Dolphins",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Phillip Coates",
+      "club_2026": "Brisbane Broncos",
+      "games": 1,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=5&season=30&sort=Apps"
+    },
+    {
+      "player": "Coby Black",
+      "club_2026": "Canberra Raiders",
+      "games": 1,
+      "starts": 1,
+      "tries": 2,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=6&season=30&sort=Apps"
+    },
+    {
+      "player": "Jai Bowden",
+      "club_2026": "Melbourne Storm",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=6&season=30&sort=Apps"
+    },
+    {
+      "player": "Sebastian Su'a",
+      "club_2026": "Dolphins",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=6&season=30&sort=Apps"
+    },
+    {
+      "player": "Javon Andrews",
+      "club_2026": "Wests Tigers",
+      "games": 1,
+      "starts": 1,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=6&season=30&sort=Apps"
+    },
+    {
+      "player": "Jezaiah Funa-Iuta",
+      "club_2026": "Parramatta Eels",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=6&season=30&sort=Apps"
+    },
+    {
+      "player": "Toby Winter",
+      "club_2026": "Newcastle Knights",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=6&season=30&sort=Apps"
+    },
+    {
+      "player": "Ryda Talagi",
+      "club_2026": "Parramatta Eels",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=6&season=30&sort=Apps"
+    },
+    {
+      "player": "Tom Rodwell",
+      "club_2026": "Sydney Roosters",
+      "games": 1,
+      "starts": 0,
+      "tries": 0,
+      "season": 2026,
+      "source": "https://leagueunlimited.com/stats/players/?competition=1&page=6&season=30&sort=Apps"
+    }
+  ]
+}
