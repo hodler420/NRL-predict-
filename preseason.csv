@@ -1,0 +1,125 @@
+date,home,away,pick,chance
+2027-02-28,Eels,Titans,Eels,0.71178
+2027-02-28,Storm,Tigers,Storm,0.80653
+2027-03-04,Roosters,Broncos,Roosters,0.75980
+2027-03-05,Warriors,Bulldogs,Warriors,0.65095
+2027-03-06,Knights,Panthers,Panthers,0.61648
+2027-03-07,Raiders,Rabbitohs,Raiders,0.61234
+2027-03-12,Dragons,Dolphins,Dolphins,0.66385
+2027-03-13,Storm,Knights,Storm,0.63517
+2027-03-13,Broncos,Tigers,Broncos,0.68662
+2027-03-14,Cowboys,Titans,Cowboys,0.71662
+2027-03-19,Roosters,Eels,Roosters,0.75493
+2027-03-20,Rabbitohs,Sea Eagles,Rabbitohs,0.60042
+2027-03-20,Titans,Bulldogs,Bulldogs,0.67369
+2027-03-20,Raiders,Panthers,Panthers,0.60872
+2027-03-21,Sharks,Dragons,Sharks,0.76441
+2027-03-26,Bulldogs,Rabbitohs,Bulldogs,0.61265
+2027-03-26,Sea Eagles,Titans,Sea Eagles,0.73356
+2027-03-26,Panthers,Dolphins,Panthers,0.69619
+2027-04-02,Dolphins,Rabbitohs,Dolphins,0.65014
+2027-04-03,Panthers,Sharks,Panthers,0.70656
+2027-04-03,Tigers,Bulldogs,Bulldogs,0.66878
+2027-04-04,Eels,Dragons,Eels,0.66892
+2027-04-09,Dolphins,Broncos,Dolphins,0.69581
+2027-04-10,Sharks,Tigers,Sharks,0.78567
+2027-04-10,Rabbitohs,Dragons,Rabbitohs,0.71693
+2027-04-10,Bulldogs,Cowboys,Bulldogs,0.65099
+2027-04-15,Broncos,Roosters,Roosters,0.63706
+2027-04-16,Dolphins,Bulldogs,Dolphins,0.60691
+2027-04-17,Sharks,Eels,Sharks,0.67692
+2027-04-17,Rabbitohs,Titans,Rabbitohs,0.75599
+2027-04-18,Tigers,Warriors,Warriors,0.73208
+2027-04-18,Dragons,Panthers,Panthers,0.77947
+2027-04-23,Titans,Raiders,Raiders,0.65438
+2027-04-24,Cowboys,Tigers,Cowboys,0.70053
+2027-04-24,Panthers,Sea Eagles,Panthers,0.77695
+2027-04-25,Warriors,Sharks,Warriors,0.63043
+2027-04-25,Roosters,Dragons,Roosters,0.82679
+2027-04-25,Storm,Rabbitohs,Storm,0.66528
+2027-04-30,Knights,Tigers,Knights,0.76137
+2027-04-30,Eels,Panthers,Panthers,0.69179
+2027-05-01,Dragons,Raiders,Raiders,0.61205
+2027-05-01,Titans,Roosters,Roosters,0.76287
+2027-05-02,Storm,Sea Eagles,Storm,0.68664
+2027-05-07,Sharks,Titans,Sharks,0.79844
+2027-05-07,Panthers,Bulldogs,Panthers,0.72447
+2027-05-08,Tigers,Dolphins,Dolphins,0.69852
+2027-05-09,Dragons,Storm,Storm,0.68060
+2027-05-13,Panthers,Broncos,Panthers,0.79580
+2027-05-14,Tigers,Raiders,Raiders,0.64767
+2027-05-14,Roosters,Dolphins,Roosters,0.65034
+2027-05-15,Rabbitohs,Cowboys,Rabbitohs,0.61654
+2027-05-16,Titans,Sea Eagles,Sea Eagles,0.60826
+2027-05-16,Warriors,Dragons,Warriors,0.80673
+2027-05-23,Warriors,Broncos,Warriors,0.73421
+2027-05-28,Knights,Eels,Knights,0.64597
+2027-05-29,Raiders,Titans,Raiders,0.78218
+2027-05-29,Cowboys,Panthers,Panthers,0.68561
+2027-06-03,Tigers,Knights,Knights,0.65657
+2027-06-04,Sea Eagles,Dragons,Sea Eagles,0.69250
+2027-06-05,Panthers,Warriors,Panthers,0.65794
+2027-06-05,Broncos,Titans,Broncos,0.70257
+2027-06-06,Storm,Raiders,Storm,0.64008
+2027-06-06,Dolphins,Cowboys,Dolphins,0.68680
+2027-06-11,Dolphins,Sea Eagles,Dolphins,0.67196
+2027-06-12,Sharks,Knights,Sharks,0.60490
+2027-06-12,Panthers,Tigers,Panthers,0.86903
+2027-06-13,Dragons,Warriors,Warriors,0.70056
+2027-06-14,Bulldogs,Eels,Bulldogs,0.65454
+2027-06-18,Raiders,Sea Eagles,Raiders,0.63507
+2027-06-19,Roosters,Storm,Roosters,0.63316
+2027-06-20,Titans,Panthers,Panthers,0.80925
+2027-06-20,Rabbitohs,Broncos,Rabbitohs,0.62635
+2027-06-25,Warriors,Storm,Warriors,0.60110
+2027-06-26,Titans,Dolphins,Dolphins,0.70329
+2027-06-26,Dragons,Bulldogs,Bulldogs,0.63237
+2027-06-27,Raiders,Broncos,Raiders,0.65995
+2027-06-27,Panthers,Roosters,Panthers,0.62767
+2027-07-03,Cowboys,Dragons,Cowboys,0.67437
+2027-07-04,Bulldogs,Tigers,Bulldogs,0.76815
+2027-07-09,Storm,Cowboys,Storm,0.70115
+2027-07-10,Raiders,Dragons,Raiders,0.74581
+2027-07-10,Broncos,Warriors,Warriors,0.60496
+2027-07-11,Titans,Knights,Knights,0.66171
+2027-07-15,Storm,Bulldogs,Storm,0.62293
+2027-07-16,Panthers,Rabbitohs,Panthers,0.75947
+2027-07-17,Roosters,Sea Eagles,Roosters,0.73913
+2027-07-17,Dolphins,Raiders,Dolphins,0.62450
+2027-07-22,Rabbitohs,Eels,Rabbitohs,0.62025
+2027-07-23,Panthers,Storm,Panthers,0.68029
+2027-07-24,Warriors,Knights,Warriors,0.66287
+2027-07-25,Broncos,Dragons,Broncos,0.65952
+2027-07-25,Roosters,Tigers,Roosters,0.84345
+2027-07-29,Titans,Storm,Storm,0.71891
+2027-07-30,Warriors,Sea Eagles,Warriors,0.71234
+2027-08-01,Dragons,Knights,Knights,0.61973
+2027-08-01,Eels,Tigers,Eels,0.69510
+2027-08-05,Bulldogs,Panthers,Panthers,0.60758
+2027-08-06,Sharks,Rabbitohs,Sharks,0.63607
+2027-08-06,Storm,Broncos,Storm,0.70995
+2027-08-07,Eels,Roosters,Roosters,0.63022
+2027-08-13,Warriors,Eels,Warriors,0.72912
+2027-08-13,Broncos,Panthers,Panthers,0.69854
+2027-08-14,Roosters,Raiders,Roosters,0.69709
+2027-08-15,Knights,Titans,Knights,0.77570
+2027-08-15,Dragons,Sharks,Sharks,0.65314
+2027-08-15,Tigers,Sea Eagles,Sea Eagles,0.60298
+2027-08-19,Panthers,Eels,Panthers,0.79121
+2027-08-20,Raiders,Cowboys,Raiders,0.65057
+2027-08-20,Roosters,Bulldogs,Roosters,0.68103
+2027-08-21,Rabbitohs,Tigers,Rabbitohs,0.74064
+2027-08-21,Storm,Sharks,Storm,0.60190
+2027-08-22,Titans,Warriors,Warriors,0.73738
+2027-08-22,Knights,Sea Eagles,Knights,0.62665
+2027-08-26,Sharks,Raiders,Sharks,0.60995
+2027-08-27,Warriors,Rabbitohs,Warriors,0.69207
+2027-08-27,Bulldogs,Broncos,Bulldogs,0.66045
+2027-08-28,Dragons,Titans,Dragons,0.61062
+2027-08-28,Cowboys,Roosters,Roosters,0.62328
+2027-08-28,Tigers,Panthers,Panthers,0.80612
+2027-09-02,Bulldogs,Dragons,Bulldogs,0.74601
+2027-09-03,Raiders,Tigers,Raiders,0.76778
+2027-09-03,Roosters,Rabbitohs,Roosters,0.71994
+2027-09-04,Knights,Cowboys,Knights,0.64238
+2027-09-05,Dolphins,Titans,Dolphins,0.80822
