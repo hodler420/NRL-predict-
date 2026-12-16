@@ -1,22 +1,145 @@
-import streamlit as st, pandas as pd, numpy as np
+import html
+import json
 from pathlib import Path
-from engine import train, simulate, features
-st.set_page_config(page_title='LEAGUE PREDICT AI',layout='wide')
-st.title('🏉 LEAGUE PREDICT AI PRO')
-st.caption('NRL • historical ensemble • held-out testing')
-f=st.file_uploader('Optional historical results CSV',type='csv')
-if not f and not Path('history.csv').exists():
-    st.warning('Historical data not available. Run the GitHub data workflow or upload a CSV. No predictions are fabricated.');st.stop()
+import numpy as np
+import pandas as pd
+import streamlit as st
+from engine import train, features
+
+st.set_page_config(page_title='League Predict • NRL', page_icon='🏉', layout='wide')
+st.markdown('''<style>
+.block-container{max-width:1100px;padding-top:2rem;padding-bottom:3rem}
+[data-testid="stHeader"]{background:transparent}
+[data-testid="stToolbar"]{display:none}
+h1{font-size:2.2rem!important;letter-spacing:-.06rem}
+.eyebrow{color:#39ef87;font-weight:700;letter-spacing:.13rem;font-size:.75rem}
+.match{background:linear-gradient(135deg,#15271e,#121c18);border:1px solid #2b4435;border-radius:18px;padding:20px;margin:10px 0 18px}
+.meta{color:#abbcb1;font-size:.82rem;margin-bottom:18px}
+.scoreboard{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px}
+.team{font-size:1.08rem;font-weight:700}.right{text-align:right}
+.score{font-size:2rem;font-weight:800;white-space:nowrap;color:#f3fff6}
+.sub{font-size:.78rem;color:#b4c3b9;margin-top:5px}.bar{display:flex;height:7px;border-radius:9px;overflow:hidden;margin:17px 0 8px;background:#66776d}
+.chances{display:flex;justify-content:space-between;font-size:.83rem;gap:8px}
+.tip{margin-top:17px;border-top:1px solid #2b4435;padding-top:14px;line-height:1.5}.tag{color:#39ef87;font-weight:700}.muted{color:#b4c3b9}
+@media(max-width:600px){.block-container{padding:1rem}.team{font-size:.9rem}.score{font-size:1.5rem}.match{padding:15px}.chances{font-size:.72rem}}
+</style>''', unsafe_allow_html=True)
+ROOT=Path(__file__).parent
+NAMES={'Brisbane':'Broncos','Canberra':'Raiders','Canterbury':'Bulldogs','Cronulla':'Sharks','Dolphins':'Dolphins','Gold Coast':'Titans','Manly':'Sea Eagles','Melbourne':'Storm','Newcastle':'Knights','North Qld':'Cowboys','Parramatta':'Eels','Penrith':'Panthers','South Sydney':'Rabbitohs','St Geo Illa':'Dragons','Sydney':'Roosters','Warriors':'Warriors','Wests Tigers':'Tigers','Perth':'Bears'}
+KEYS={v:k for k,v in NAMES.items()}
+DISPLAY={'Bears':'Perth Bears','Tigers':'Wests Tigers'}
+def name(t): return DISPLAY.get(t,t)
+def esc(t): return html.escape(str(t))
+
+@st.cache_data(ttl=3600)
+def history():
+    d=pd.read_csv(ROOT/'history.csv').drop_duplicates().dropna()
+    d['date']=pd.to_datetime(d['date'],errors='raise')
+    d=d[d.date.dt.date<=pd.Timestamp.now(tz='Australia/Brisbane').date()].sort_values('date')
+    for c in ['home_score','away_score']:
+        d[c]=pd.to_numeric(d[c],errors='raise')
+        if (d[c]<0).any(): raise ValueError('Invalid score')
+    return d
+
+@st.cache_resource(show_spinner=False)
+def fitted(d):
+    model,_,metrics=train(d,'rugby league',pd.DataFrame({'home':[d.home.iloc[0]],'away':[d.away.iloc[0]]}))
+    return model,metrics
+
+@st.cache_data(show_spinner=False)
+def forecast(d,pairs):
+    model,metrics=fitted(d)
+    known=set(d.home)|set(d.away)
+    counts=pd.concat([d.home,d.away]).value_counts()
+    valid=[p for p in pairs if all(counts.get(KEYS.get(t),0)>=10 for t in p)]
+    if not valid:return {},metrics
+    f=pd.DataFrame([{'home':KEYS[h],'away':KEYS[a]} for h,a in valid])
+    _,_,_,x=features(d,f)
+    probs=model.predict(x)
+    rates=np.column_stack([r.predict(x) for r in model.reg])
+    return {p:{'p':probs[i].tolist(),'scores':rates[i].tolist()} for i,p in enumerate(valid)},metrics
+
+def pick(h,a,p):
+    idx=0 if p[0]>=p[2] else 2
+    chance=p[idx]; team=h if idx==0 else a
+    if chance<.60:return 'No clear pick', 'This matchup is too close for a supported winner tip.',chance
+    label='Stronger lean' if chance>=.70 else 'Moderate lean'
+    return f'{name(team)} to win',f'{label} · {chance:.0%} model estimate. This is not a guaranteed result.',chance
+
+def card(row, result=None, final=None):
+    h,a=row['home'],row['away']
+    date=pd.Timestamp(row['date']).strftime('%a %d %b')
+    meta=f"{date} · {row.get('venue','')}".strip(' ·')
+    if final is not None:
+        center=f'{int(final[0])} – {int(final[1])}'; detail='<div class="tip"><span class="tag">Full time</span></div>';subtitle='Final score'
+    elif result:
+        p=result['p']; scores=result['scores']
+        center=f'{int(2*round(scores[0]/2))} – {int(2*round(scores[1]/2))}';subtitle='Projected score'
+        title,reason,_=pick(h,a,p)
+        detail=f'''<div class="bar"><div style="width:{100*p[0]:.3f}%;background:#39ef87"></div><div style="width:{100*p[1]:.3f}%;background:#718176"></div><div style="width:{100*p[2]:.3f}%;background:#81abff"></div></div><div class="chances"><span>{esc(name(h))} {p[0]:.0%}</span><span>Draw {p[1]:.1%}</span><span>{esc(name(a))} {p[2]:.0%}</span></div><div class="tip"><span class="tag">{esc(title)}</span><br><span class="muted">{esc(reason)}</span><div class="sub">Expected total: {sum(scores):.0f} points · indicative, not an exact-score tip</div></div>'''
+    else:
+        center='— : —'; subtitle='Forecast unavailable'
+        detail='<div class="tip"><span class="tag">No tip yet</span><br><span class="muted">Not enough NRL history for one of these teams. Perth Bears forecasts will become available once there is match data.</span></div>'
+    st.markdown(f'''<div class="match"><div class="meta">{esc(meta)}</div><div class="scoreboard"><div class="team">{esc(name(h))}<div class="sub">Home</div></div><div style="text-align:center"><div class="score">{center}</div><div class="sub">{subtitle}</div></div><div class="team right">{esc(name(a))}<div class="sub">Away</div></div>{detail}</div>''',unsafe_allow_html=True)
+
+st.markdown('<div class="eyebrow">LEAGUE PREDICT • NRL</div>',unsafe_allow_html=True)
+st.title('Your next game, made clearer.')
+st.write('Pick a round. See projected scores, win chances and the games with a clearer favourite.')
 try:
-    d=pd.read_csv(f or 'history.csv').drop_duplicates().dropna(subset=['date','home','away','home_score','away_score'])
-    d['date']=pd.to_datetime(d.date);d=d[d.date.dt.date<=pd.Timestamp.now(tz='Australia/Brisbane').date()]
-    for c in ['home_score','away_score']: d[c]=pd.to_numeric(d[c],errors='raise'); assert (d[c]>=0).all()
-    teams=sorted(set(d.home)|set(d.away));st.caption(f'{len(d)} completed matches | Latest: {d.date.max().date()}')
-    @st.cache_resource
-    def fit(d): return train(d,'rugby league',pd.DataFrame({'home':[d.home.iloc[0]],'away':[d.away.iloc[0]]}))
-    h=st.selectbox('Home',teams);a=st.selectbox('Away',[t for t in teams if t!=h]);n=st.selectbox('Simulations',[10000,100000,1000000],index=1)
-    if st.button('Train / backtest / predict'):
-        m,_,metrics=fit(d);st.subheader('Held-out historical performance');st.json(metrics)
-        _,_,_,X=features(d,pd.DataFrame({'home':[h],'away':[a]}));p=m.predict(X)[0];r=[float(v.predict(X)[0]) for v in m.reg];s=simulate(*r,'rugby league',n)
-        st.subheader(f'{h} vs {a}');st.write(dict(home_win=float(p[0]),draw=float(p[1]),away_win=float(p[2])));st.write('Simulated mean scores',s['mean']);st.caption('Score simulation is simplified and does not model golden point, injuries or lineups. Ensemble outcome probabilities differ from simulated scores.')
-except Exception as e: st.error(str(e))
+    d=history()
+    fixtures=pd.DataFrame(json.loads((ROOT/'fixtures_2027.json').read_text()))
+except Exception:
+    st.error('Match data is temporarily unavailable. Please try again shortly.');st.stop()
+st.caption(f"{len(d):,} completed matches · Results through {d.date.max():%d %b %Y}")
+tab_draw,tab_builder,tab_results=st.tabs(['2027 draw','Match builder','Results'])
+metrics=None
+with tab_draw:
+    c1,c2=st.columns([1,2])
+    today=pd.Timestamp.now(tz='Australia/Brisbane').date()
+    future=fixtures[pd.to_datetime(fixtures.date).dt.date>=today]
+    next_round=int(future['round'].min()) if len(future) else 27
+    rnd=c1.selectbox('Round',list(range(1,28)),index=next_round-1,format_func=lambda n:f'Round {n}')
+    team=c2.selectbox('Team',['All teams']+sorted(KEYS),format_func=lambda x:name(x))
+    rows=fixtures[fixtures['round']==rnd]
+    if team!='All teams': rows=rows[(rows.home==team)|(rows.away==team)]
+    st.caption('2027 forecasts use the latest completed results, not simulated future form. Dates follow the Australian draw; check the official draw for kickoff times and changes.')
+    st.markdown('[Official NRL draw](https://www.nrl.com/draw/nrl-premiership) · [Published 2027 schedule](https://www.nrl.com/globalassets/2027-nrl-draw.pdf)')
+    if rows.empty:st.info('This team has a bye this round. Choose another round to see its next game.')
+    else:
+        pairs=tuple(zip(rows.home,rows.away))
+        try:
+            with st.spinner('Preparing your match forecasts…'): predictions,metrics=forecast(d,pairs)
+        except Exception:
+            st.error('Forecasts are temporarily unavailable. Results and the draw are still available.');predictions={}
+        supported=[(p,max(v['p'][0],v['p'][2])) for p,v in predictions.items() if max(v['p'][0],v['p'][2])>=.60]
+        if supported:
+            best,_=max(supported,key=lambda x:x[1]); title,_,chance=pick(*best,predictions[best]['p'])
+            st.success(f'Best-supported pick in this view: {title} · {chance:.0%} model estimate')
+        else:st.info('No clear winner tip in this view. A close game is a valid forecast.')
+        for _,row in rows.iterrows():card(row,predictions.get((row.home,row.away)))
+with tab_builder:
+    st.subheader('Compare any two teams')
+    st.caption('A hypothetical matchup, separate from the official draw.')
+    b1,b2=st.columns(2)
+    home=b1.selectbox('Home team',sorted(KEYS),index=sorted(KEYS).index('Broncos'))
+    away=b2.selectbox('Away team',[t for t in sorted(KEYS) if t!=home])
+    if st.button('Show forecast',type='primary',use_container_width=True):
+        try:
+            with st.spinner('Preparing forecast…'): pred,metrics=forecast(d,((home,away),))
+            card({'home':home,'away':away,'date':pd.Timestamp.now(),'venue':'Hypothetical matchup'},pred.get((home,away)))
+        except Exception:st.error('This forecast is temporarily unavailable. Please try again.')
+with tab_results:
+    st.subheader('Recent results')
+    r1,r2=st.columns(2)
+    year=r1.selectbox('Season',sorted(d.date.dt.year.unique(),reverse=True))
+    team_result=r2.selectbox('Results team',['All teams']+sorted(set(d.home)|set(d.away)),format_func=lambda t:name(NAMES.get(t,t)))
+    result=d[d.date.dt.year==year]
+    if team_result!='All teams':result=result[(result.home==team_result)|(result.away==team_result)]
+    st.caption('Showing the latest 20 completed games in this selection.')
+    for _,r in result.tail(20).iloc[::-1].iterrows():card({'home':NAMES.get(r.home,r.home),'away':NAMES.get(r.away,r.away),'date':r.date},final=(r.home_score,r.away_score))
+with st.expander('How to read these forecasts'):
+    st.write('Win chances are model estimates, not verified betting hit rates. A 60% estimate still allows a substantial chance of losing. “Best-supported” compares only games in your selected view.')
+    st.write('Scores are rounded averages from a separate scoring model. They are not exact-score bets and can disagree with the winner model in close games. A tip appears only when a team reaches a 60% estimated win chance; 70% is labelled a stronger lean.')
+    st.write('These are early form-based forecasts. Team lists, injuries, transfers, weather, venue advantage, golden point and bookmaker prices are not separately modelled. No player or try-scorer tips are offered without player data. No odds comparison means no claim of betting value.')
+    if metrics:
+        st.write(f"Historical check: {metrics['accuracy']:.1%} correct winners across {metrics['test_matches']} held-out matches. This is past overall performance, not a tested hit rate for the tips above or a guarantee for 2027.")
+    st.caption('Draw snapshot: official NRL 2027 schedule, checked 16 Dec 2026. Fixtures may change. Tips are optional research, never guaranteed wins.')
